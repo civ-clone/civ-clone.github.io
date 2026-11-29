@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@4efe3906","date":"2026-11-29T20:41:15.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 with less motion asked for, a series of battles keeps its square lit, in two tones seen on any land (#1461)"],"externalChanges":{}}
+,
 {"version":"0.1.0@b5e026f5","date":"2026-11-29T19:03:46.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a bomber flies over what it attacks, bombing it, and home again, its stand staying where it stood (#1459)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@e16da32d","date":"2026-11-29T17:19:22.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 with less motion asked for, a battle lights the square attacked once, softly, rather than showing nothing (#1456)"],"externalChanges":{}}
