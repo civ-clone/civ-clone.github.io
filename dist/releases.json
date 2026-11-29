@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ccc584d2","date":"2026-11-29T07:51:04.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 your capital's palace stands behind its plaza, a hall and a domed or pitched tower in its era, or a chief's great round hall (#1440)"],"externalChanges":{}}
+,
 {"version":"0.1.0@fd688f7f","date":"2026-11-29T02:42:15.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a walled city's walls stand round its buildings, in stone with towers, gated where its streets leave and open in front of its units (#1437)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@209caa93","date":"2026-11-28T23:49:20.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 with the realistic sets, Crusaders stand, trot under their horses' caparisons, cut with their swords and go over with their horses with their own clips (#1436)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["The Crusaders are rigged, horse and rider together: they idle, trot under their caparisons, cut down and forward with their swords (a strike at 0.55 s) and bring them back to a guard, and fall with their horses, the caparison draping over the legs as they land."]}}}
