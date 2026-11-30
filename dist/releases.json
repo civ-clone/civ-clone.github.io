@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ef74dfe6","date":"2026-11-30T09:41:04.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 your cities' Wonders stand on squares round them, each a plain stone monument for now (#1470)"],"externalChanges":{}}
+,
 {"version":"0.1.0@9bb786e8","date":"2026-11-30T07:03:25.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 your cities with a Harbour have docks, a pier out into the sea built in their era (#1466)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@b0e44fb0","date":"2026-11-29T21:33:38.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 resting the mouse on one of your cities lights the squares it works and shows what its squares yield it (#1464)"],"externalChanges":{}}
