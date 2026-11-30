@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@84cce4d9","date":"2026-11-30T18:21:53.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the Pyramids are a realistic model, the first Wonder drawn from a set of models (#1487)"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["A set can now name Wonders (`wonders` in the roster, `names.wonder` in the manifest, by the engine's names for them). A Wonder's model draws nothing else and has no scale, owner's colour, stance, rig or animations of its own, as the map sizes it to its site and draws it still and as it is. It stands on the middle of its footprint, or floats at a draught for the three the map lays at sea, and one model doesn't draw both.","The Pyramids are Chenzoss's three pyramids of Giza (CC BY 4.0), rewrapped and cut to 1,500 triangles."]}}}
+,
 {"version":"0.1.0@7e7ff236","date":"2026-11-30T15:45:56.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the Great Wall runs along its city's edge for a few squares, open where units walk through (#1484)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@762dc841","date":"2026-11-30T14:43:03.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the Wonders at sea stand in the water near their shore (#1482)"],"externalChanges":{}}
