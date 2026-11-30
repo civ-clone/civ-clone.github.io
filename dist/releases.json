@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@762dc841","date":"2026-11-30T14:43:03.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the Wonders at sea stand in the water near their shore (#1482)"],"externalChanges":{}}
+,
 {"version":"0.1.0@ebed25c4","date":"2026-11-30T14:06:40.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 each Wonder has a look of its own, made by code until there's a model of it (#1481)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@570a7524","date":"2026-11-30T13:31:07.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a Wonder stands clear of the ways units walk off its square where it has room (#1479)"],"externalChanges":{}}
