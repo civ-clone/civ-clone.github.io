@@ -333,12 +333,30 @@
         "name": "CC BY 4.0",
         "url": "https://creativecommons.org/licenses/by/4.0/"
       }
+    },
+    {
+      "work": "Swedish Hemmema Styrbjörn",
+      "author": "Museovirasto Museiverket Finnish Heritage Agency",
+      "url": "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "work": "Eiffel Tower (night lit)",
+      "author": "Dimiter (@Dimitera)",
+      "url": "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
     }
   ],
   "scale": 0.093333,
   "models": {
     "diplomat": {
-      "file": "realistic-by.d684413542fe.diplomat.glb",
+      "file": "realistic-by.c24f68bebdfc.diplomat.glb",
       "sha256": "d93da9f6fa8937bbffa72a96ed7f7001aa41f227671ef91440abd1941d4653fc",
       "extent": {
         "across": [
@@ -359,7 +377,7 @@
       "made": "simplified; frozen in the first frame of its idle; the top hat put on his head; the owner's colour on the jacket and tie"
     },
     "paratrooper": {
-      "file": "realistic-by.d684413542fe.paratrooper.glb",
+      "file": "realistic-by.c24f68bebdfc.paratrooper.glb",
       "scale": 0.045,
       "sha256": "cb2a15cd7de28c7b2c65f737b61b9be89e9698c9e6b028eb62c3b1998a387afd",
       "extent": {
@@ -380,7 +398,7 @@
       ],
       "made": "generated soldier, rewrapped; the parachute, simplified, over him; the owner's colour on the parachute; posed, his right hand on the SMG slung at his hip and his left on his riser",
       "rigged": {
-        "file": "realistic-by.d684413542fe.paratrooper.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.paratrooper.rigged.glb",
         "sha256": "9e4f8b310e1b811ba8687f6d1bc66c479dff963bfb7466a1b8c274804fe422e0",
         "clips": {
           "idle": "idle",
@@ -410,7 +428,7 @@
       }
     },
     "fanatic": {
-      "file": "realistic-by.d684413542fe.fanatic.glb",
+      "file": "realistic-by.c24f68bebdfc.fanatic.glb",
       "sha256": "f2ce3d72734c51861fb3a369578851bae4f8ba71e183b3eacab884674784742d",
       "extent": {
         "across": [
@@ -430,7 +448,7 @@
       ],
       "made": "simplified; the torch, simplified, put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the torch held upright, the left at his side",
       "rigged": {
-        "file": "realistic-by.d684413542fe.fanatic.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.fanatic.rigged.glb",
         "sha256": "e53eb74a44859738246c633f4c74f5e750264e9e742cf5219bdcc0fd0045a192",
         "clips": {
           "idle": "idle",
@@ -444,7 +462,7 @@
       }
     },
     "mech-inf": {
-      "file": "realistic-by.d684413542fe.mech-inf.glb",
+      "file": "realistic-by.c24f68bebdfc.mech-inf.glb",
       "scale": 0.02987,
       "sha256": "a9783b822da50411a623d697e11c9467a0f6c08dcbf469b87c1fffdef2732fbe",
       "extent": {
@@ -465,7 +483,7 @@
       "made": "simplified; the owner's colour on the hull"
     },
     "cannon": {
-      "file": "realistic-by.d684413542fe.cannon.glb",
+      "file": "realistic-by.c24f68bebdfc.cannon.glb",
       "scale": 0.04,
       "sha256": "d3c8ad1aa61e6368a4d75e906cb29350adfcd33e6b90367c9b37b77137409d65",
       "extent": {
@@ -486,7 +504,7 @@
       "made": "simplified; the owner's colour on the carriage and wheels"
     },
     "artillery": {
-      "file": "realistic-by.d684413542fe.artillery.glb",
+      "file": "realistic-by.c24f68bebdfc.artillery.glb",
       "scale": 0.04,
       "sha256": "1a68d362f322ffc57dd603fd374a05f4fd0f2fa7397c3dae60440487646e00f4",
       "extent": {
@@ -507,7 +525,7 @@
       "made": "the second gun in the file left out; simplified; the owner's colour on the gun's paint"
     },
     "howitzer": {
-      "file": "realistic-by.d684413542fe.howitzer.glb",
+      "file": "realistic-by.c24f68bebdfc.howitzer.glb",
       "scale": 0.0225,
       "sha256": "53b38db5c63f2978db8f6199ca93f034ab68340baf02a358058a9f5eebae0709",
       "extent": {
@@ -528,7 +546,7 @@
       "made": "simplified; the owner's colour on the gun's paint"
     },
     "tank": {
-      "file": "realistic-by.d684413542fe.tank.glb",
+      "file": "realistic-by.c24f68bebdfc.tank.glb",
       "scale": 0.038983,
       "sha256": "5536cffaedaded62980215cf02fb951c36cfc9e42b1e0117d9ca53150ff3c3e0",
       "extent": {
@@ -549,7 +567,7 @@
       "made": "rebaked; the owner's colour on the upper hull and turret"
     },
     "freight": {
-      "file": "realistic-by.d684413542fe.freight.glb",
+      "file": "realistic-by.c24f68bebdfc.freight.glb",
       "scale": 0.031081,
       "sha256": "903eaa6142a3f4acbdee77c5e5be6c76898b151a566cd257fb06bdbdda39920b",
       "extent": {
@@ -570,7 +588,7 @@
       "made": "simplified; the owner's colour on the canvas cover"
     },
     "nuclear": {
-      "file": "realistic-by.d684413542fe.nuclear.glb",
+      "file": "realistic-by.c24f68bebdfc.nuclear.glb",
       "scale": 0.006471,
       "sha256": "559c6172fae3d5ec8f88f2c5ad9d9a28f838d96d03efeb16f1af2e9c9dd3467c",
       "extent": {
@@ -591,7 +609,7 @@
       "made": "simplified; stands upright; the owner's colour on the green bands"
     },
     "cruise-missile": {
-      "file": "realistic-by.d684413542fe.cruise-missile.glb",
+      "file": "realistic-by.c24f68bebdfc.cruise-missile.glb",
       "scale": 0.019277,
       "sha256": "e0e97112f87c48c148b3c39d63babc41de1b86c4f663a67944895ea18d468856",
       "extent": {
@@ -612,7 +630,7 @@
       "made": "simplified; the owner's colour on the wings"
     },
     "fighter": {
-      "file": "realistic-by.d684413542fe.fighter.glb",
+      "file": "realistic-by.c24f68bebdfc.fighter.glb",
       "scale": 0.016176,
       "sha256": "20958987bdb41e0e06569e4778984adce352bf338d271e50e657e79920fc7be0",
       "extent": {
@@ -637,7 +655,7 @@
       ]
     },
     "helicopter": {
-      "file": "realistic-by.d684413542fe.helicopter.glb",
+      "file": "realistic-by.c24f68bebdfc.helicopter.glb",
       "scale": 0.011429,
       "sha256": "7cd569af348025c28aecd507a63ce853b9dd04e3d56be45b07f87f59a87355c9",
       "extent": {
@@ -661,7 +679,7 @@
       ]
     },
     "stealth-fighter": {
-      "file": "realistic-by.d684413542fe.stealth-fighter.glb",
+      "file": "realistic-by.c24f68bebdfc.stealth-fighter.glb",
       "scale": 0.0085,
       "sha256": "e170cecf0d23cc0db39a8d9145194d03f34f1dbd3f5edf21d0b5bcddd3615967",
       "extent": {
@@ -682,7 +700,7 @@
       "made": "rebaked; the owner's colour on the wingtips"
     },
     "galleon": {
-      "file": "realistic-by.d684413542fe.galleon.glb",
+      "file": "realistic-by.c24f68bebdfc.galleon.glb",
       "scale": 0.00825,
       "sha256": "d35e589fccea5e0cc120dc785652a4ed7e598e3ec08bdc676e9750da346f3956",
       "extent": {
@@ -704,7 +722,7 @@
       "made": "simplified; the owner's colour on a band along the hull"
     },
     "destroyer": {
-      "file": "realistic-by.d684413542fe.destroyer.glb",
+      "file": "realistic-by.c24f68bebdfc.destroyer.glb",
       "scale": 0.003423,
       "sha256": "c8a7e849b25c1cec136b2dbcb0603f70e4739cfd7616cfe74c94f94764f2ed1f",
       "extent": {
@@ -726,7 +744,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "cruiser": {
-      "file": "realistic-by.d684413542fe.cruiser.glb",
+      "file": "realistic-by.c24f68bebdfc.cruiser.glb",
       "scale": 0.002204,
       "sha256": "e2a71bb28ab71c22fe8ef92a576af0dd1ee69c7a67a9aed099858fc499f595e3",
       "extent": {
@@ -748,7 +766,7 @@
       "made": "simplified; the owner's colour on a band along the hull"
     },
     "missile-cruiser": {
-      "file": "realistic-by.d684413542fe.missile-cruiser.glb",
+      "file": "realistic-by.c24f68bebdfc.missile-cruiser.glb",
       "scale": 0.002662,
       "sha256": "20b5a85fb7be2fd59f16e131b1aafc319d28cca4384ae4f476e03da499d86660",
       "extent": {
@@ -770,7 +788,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "battleship": {
-      "file": "realistic-by.d684413542fe.battleship.glb",
+      "file": "realistic-by.c24f68bebdfc.battleship.glb",
       "scale": 0.001673,
       "sha256": "e441e0aba21f76d1fe670e2f0a30e15db6c2a896418d24038a4bd8e546badd9c",
       "extent": {
@@ -792,7 +810,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "submarine": {
-      "file": "realistic-by.d684413542fe.submarine.glb",
+      "file": "realistic-by.c24f68bebdfc.submarine.glb",
       "scale": 0.005357,
       "sha256": "2115af2476038550401804bb52b427ff4a2d7ae10cc905cbea28830afc7b05b9",
       "extent": {
@@ -814,7 +832,7 @@
       "made": "simplified; the owner's colour on the conning tower"
     },
     "carrier": {
-      "file": "realistic-by.d684413542fe.carrier.glb",
+      "file": "realistic-by.c24f68bebdfc.carrier.glb",
       "scale": 0.001351,
       "sha256": "8bf564f047dce73c9f41ba9dbddedcfcce5e3439c2605344495753fd6899649b",
       "extent": {
@@ -836,7 +854,7 @@
       "made": "rebaked; the owner's colour on a band along the hull, and the island"
     },
     "elephant": {
-      "file": "realistic-by.d684413542fe.elephant.glb",
+      "file": "realistic-by.c24f68bebdfc.elephant.glb",
       "sha256": "6b58c83a63582af55f2058120aa5375a80653e07038f06c92345520f77349d6c",
       "extent": {
         "across": [
@@ -855,7 +873,7 @@
       ],
       "made": "simplified; standing as its idle clip begins",
       "rigged": {
-        "file": "realistic-by.d684413542fe.elephant.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.elephant.rigged.glb",
         "sha256": "5a6f12f09a26678e7d9ff8581ea46ce470f5a492e24319d13f14c8ad20fc3b4e",
         "clips": {
           "idle": "idle"
@@ -863,7 +881,7 @@
       }
     },
     "elk": {
-      "file": "realistic-by.d684413542fe.elk.glb",
+      "file": "realistic-by.c24f68bebdfc.elk.glb",
       "sha256": "679a581f865e94b7e112a169c9072020f8132cbcda2d3c1998974b3a41f40014",
       "extent": {
         "across": [
@@ -882,7 +900,7 @@
       ],
       "made": "rewrapped; standing as its grazing begins",
       "rigged": {
-        "file": "realistic-by.d684413542fe.elk.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.elk.rigged.glb",
         "sha256": "d9493ee0ee221ab92a9fe65ebca514f6ca74434a113aa95af45ea411b1d7a385",
         "clips": {
           "idle": "idle"
@@ -890,7 +908,7 @@
       }
     },
     "seal": {
-      "file": "realistic-by.d684413542fe.seal.glb",
+      "file": "realistic-by.c24f68bebdfc.seal.glb",
       "sha256": "1a651604153baa02f645f4000a302886ce71fe0f4796cc997d23653ee48ee15c",
       "extent": {
         "across": [
@@ -910,7 +928,7 @@
       "made": "simplified"
     },
     "pheasant": {
-      "file": "realistic-by.d684413542fe.pheasant.glb",
+      "file": "realistic-by.c24f68bebdfc.pheasant.glb",
       "sha256": "9b1343d7dfaa816c243301ff556a3a29531e609476cc72ecb760ccab542a3063",
       "extent": {
         "across": [
@@ -929,7 +947,7 @@
       ],
       "made": "simplified; standing as its walk begins",
       "rigged": {
-        "file": "realistic-by.d684413542fe.pheasant.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.pheasant.rigged.glb",
         "sha256": "05756042962b8f6ea9bdb001d0839ea0757b0adc068c73b138d55d32b71d94a2",
         "clips": {
           "idle": "idle"
@@ -937,7 +955,7 @@
       }
     },
     "blue-whale": {
-      "file": "realistic-by.d684413542fe.blue-whale.glb",
+      "file": "realistic-by.c24f68bebdfc.blue-whale.glb",
       "sha256": "56d2b9f0514774d4bebcda8e10cbbe19dbd61be4f0fde96aeea63d225b43885c",
       "extent": {
         "across": [
@@ -957,7 +975,7 @@
       ],
       "made": "simplified; swimming as its swim begins",
       "rigged": {
-        "file": "realistic-by.d684413542fe.blue-whale.rigged.glb",
+        "file": "realistic-by.c24f68bebdfc.blue-whale.rigged.glb",
         "sha256": "de8561af76d047a0fce6011052c92230b903540719ac3de209b0fc636a118fbf",
         "clips": {
           "idle": "idle"
@@ -965,7 +983,7 @@
       }
     },
     "pyramids": {
-      "file": "realistic-by.d684413542fe.pyramids.glb",
+      "file": "realistic-by.c24f68bebdfc.pyramids.glb",
       "sha256": "016b295dc0669225f39beee0fed2f7844488509d1eca587963c169b9a80a09ed",
       "extent": {
         "across": [
@@ -985,7 +1003,7 @@
       "made": "rewrapped and simplified"
     },
     "liberty": {
-      "file": "realistic-by.d684413542fe.liberty.glb",
+      "file": "realistic-by.c24f68bebdfc.liberty.glb",
       "sha256": "fb47412f6396e53c1755a42647eba8185da2c45eace7599ef9297e1a2ec6a189",
       "extent": {
         "across": [
@@ -1005,7 +1023,7 @@
       "made": "simplified"
     },
     "globe-theatre": {
-      "file": "realistic-by.d684413542fe.globe-theatre.glb",
+      "file": "realistic-by.c24f68bebdfc.globe-theatre.glb",
       "sha256": "f88e6964459ae465b66449845036ca010e8c1eb9b607e3df943d512a44e8f8b6",
       "extent": {
         "across": [
@@ -1025,7 +1043,7 @@
       "made": "rewrapped and simplified"
     },
     "capitol": {
-      "file": "realistic-by.d684413542fe.capitol.glb",
+      "file": "realistic-by.c24f68bebdfc.capitol.glb",
       "sha256": "546dc8ba8569674b5d44c8188879c5dfdbe8550342731a1c65cd28272aeb62ea",
       "extent": {
         "across": [
@@ -1045,7 +1063,7 @@
       "made": "simplified"
     },
     "dam": {
-      "file": "realistic-by.d684413542fe.dam.glb",
+      "file": "realistic-by.c24f68bebdfc.dam.glb",
       "sha256": "34d7b635608fc9f2baea60dee42e23a978b863f2cc157141ac953a641ba11d41",
       "extent": {
         "across": [
@@ -1065,7 +1083,7 @@
       "made": "rewrapped and simplified"
     },
     "castle": {
-      "file": "realistic-by.d684413542fe.castle.glb",
+      "file": "realistic-by.c24f68bebdfc.castle.glb",
       "sha256": "8b94cda8432030106aaefcfa3c60c097d453e52c9b0339b8f356f05c45ae4cd9",
       "extent": {
         "across": [
@@ -1085,7 +1103,7 @@
       "made": "rewrapped and simplified"
     },
     "nao-victoria": {
-      "file": "realistic-by.d684413542fe.nao-victoria.glb",
+      "file": "realistic-by.c24f68bebdfc.nao-victoria.glb",
       "sha256": "f03c83b4855e14f703d6b5f43b315be416d5735eaa0f358d22ce9e8f1db81faa",
       "extent": {
         "across": [
@@ -1102,6 +1120,47 @@
       "triangles": 5994,
       "from": [
         "https://sketchfab.com/3d-models/nao-victoria-galleon-ship-4b4d85651cde46478fc70177d30be296"
+      ],
+      "made": "rewrapped and simplified"
+    },
+    "hemmema": {
+      "file": "realistic-by.c24f68bebdfc.hemmema.glb",
+      "sha256": "0abead3915320d1f6345d60c54e8a42872ee66f96f9bb9eba9145adf83251e6c",
+      "extent": {
+        "across": [
+          -19.693,
+          19.693
+        ],
+        "along": [
+          -4.67,
+          4.67
+        ],
+        "height": 28.2,
+        "draught": 1.8
+      },
+      "triangles": 5720,
+      "from": [
+        "https://sketchfab.com/3d-models/swedish-hemmema-styrbjorn-cb2b17c7a84747449ebe68326beb9fca"
+      ],
+      "made": "rewrapped and simplified"
+    },
+    "eiffel": {
+      "file": "realistic-by.c24f68bebdfc.eiffel.glb",
+      "sha256": "97e23d02bcd18797a776c5d0ed788610e3dbf42e6c169081d05bd2104a13ea55",
+      "extent": {
+        "across": [
+          -70.346,
+          70.346
+        ],
+        "along": [
+          -70.301,
+          70.301
+        ],
+        "height": 300
+      },
+      "triangles": 7998,
+      "from": [
+        "https://sketchfab.com/3d-models/eiffel-tower-night-lit-ba8a39a7219447a0b734a3d17b076d4f"
       ],
       "made": "rewrapped and simplified"
     }
@@ -1144,7 +1203,9 @@
       "WomensSuffrage": "capitol",
       "HooverDam": "dam",
       "KingRichardsCrusade": "castle",
-      "MagellansExpedition": "nao-victoria"
+      "MagellansExpedition": "nao-victoria",
+      "DarwinsVoyage": "hemmema",
+      "EiffelTower": "eiffel"
     }
   }
 }
