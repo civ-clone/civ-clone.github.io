@@ -7,7 +7,7 @@
   "licence": {
     "name": "CC0 1.0",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "attribution": "Models generated for civ.one by dom111 with Meshy, three Meshy community models, Lucian Pavel's Lowpoly Molotov, Ulan Cabanilla's Wooden Handle Saber (Poly Haven) and ffish.asia's scan of a yellowfin tuna, all CC0 1.0: reduced, rebaked, recoloured and converted by dom111. All but the molotov, the sabre and the tuna are made with AI. Credits: https://github.com/civ-clone/models-realistic-cc0/blob/main/CREDITS.md"
+    "attribution": "Models generated for civ.one by dom111 with Meshy, three Meshy community models, Lucian Pavel's Lowpoly Molotov, Ulan Cabanilla's Wooden Handle Saber (Poly Haven) and ffish.asia's scan of a yellowfin tuna, all CC0 1.0, and five Wonders dom111 made in Blender, one of them on NASA's Saturn V (NASA/Michael D. Carbajal, NASA 3D Resources, free of copyright in the US): reduced, rebaked, recoloured and converted by dom111. All but the molotov, the sabre, the tuna and the five Wonders made in Blender are made with AI. Credits: https://github.com/civ-clone/models-realistic-cc0/blob/main/CREDITS.md"
   },
   "credits": [
     {
@@ -72,12 +72,21 @@
         "name": "CC0 1.0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
+    },
+    {
+      "work": "A Saturn V on its pad for the Apollo Program (made for civ.one, with NASA's Saturn V)",
+      "author": "dom111, with NASA's Saturn V (NASA/Michael D. Carbajal, NASA 3D Resources)",
+      "url": "https://science.nasa.gov/3d-resources/saturn-v/",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
     }
   ],
   "scale": 0.093333,
   "models": {
     "settlers": {
-      "file": "realistic-cc0.738c432e4849.settlers.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.settlers.glb",
       "sha256": "1d35e8adafab94051816b6020c4929a2a26f6ce77bc3c89436c644b76cc34f25",
       "extent": {
         "across": [
@@ -98,7 +107,7 @@
       ],
       "made": "generated; the man, the woman and the boy taken from the three, the cart cut free of the old Settlers and its wheel split off; rewrapped; the owner's colour on the cart's load; posed, the man with a shovel to dig; joined, the wheel rounded and put on both sides",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.settlers.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.settlers.rigged.glb",
         "sha256": "9c5e047d342c6f87b278ba01ced005ceaa4bbe5cae64c780e4551c4761e3dd37",
         "clips": {
           "idle": "idle",
@@ -110,7 +119,7 @@
       }
     },
     "warrior": {
-      "file": "realistic-cc0.738c432e4849.warrior.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.warrior.glb",
       "sha256": "a898e7cb500879e9ded952a1e00b5ca1c3f4ff27d2d7c8ef54dcdf6c8f148951",
       "extent": {
         "across": [
@@ -129,7 +138,7 @@
       ],
       "made": "generated; rewrapped; the owner's colour on the cloak; posed, his club and shield held whole",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.warrior.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.warrior.rigged.glb",
         "sha256": "6ea67e877ebf31b1c72b886efa0a9d072fb0ca3b01dc5e0b65a0ebe730232494",
         "clips": {
           "idle": "idle",
@@ -143,7 +152,7 @@
       }
     },
     "knight": {
-      "file": "realistic-cc0.738c432e4849.knight.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.knight.glb",
       "scale": 0.0875,
       "sha256": "ce1ae1776683788dd114bb52978240ddb9fbe7c9ec966f3f051a1ed2654b867d",
       "extent": {
@@ -163,7 +172,7 @@
       ],
       "made": "generated; his lance's foot dropped; rewrapped; the owner's colour on the caparison; posed, on his horse, his lance held whole",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.knight.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.knight.rigged.glb",
         "sha256": "376b3b4404532c50451e5c1e477406f338568114e391e88c870817f40422a458",
         "clips": {
           "idle": "idle",
@@ -177,7 +186,7 @@
       }
     },
     "explorer": {
-      "file": "realistic-cc0.738c432e4849.explorer.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.explorer.glb",
       "sha256": "73ab988771fb457136e13ccfa06b21936a14ff75e2e51ce42709d4ddad97b39b",
       "extent": {
         "across": [
@@ -196,7 +205,7 @@
       ],
       "made": "generated; his coil of rope dropped; rewrapped; the owner's colour on the jacket; posed, his arms at his sides",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.explorer.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.explorer.rigged.glb",
         "sha256": "5c5c3e5b350e7c72109822f916359faae5bfadf3e1b69116d1b64322c765cd80",
         "clips": {
           "idle": "idle",
@@ -206,7 +215,7 @@
       }
     },
     "sail": {
-      "file": "realistic-cc0.738c432e4849.sail.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.sail.glb",
       "scale": 0.013636,
       "sha256": "aa81c2f273f580d0e60b0278c5a3785d94f88471e67acb2542d9a046a800c750",
       "extent": {
@@ -228,7 +237,7 @@
       "made": "generated; sails thickened, rewrapped; the owner's colour on the sails"
     },
     "rifleman": {
-      "file": "realistic-cc0.738c432e4849.rifleman.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.rifleman.glb",
       "sha256": "a2e2bd28bf39484fa928f5692e0de4292a1dd9df5ac0396fd221e45942f10cdb",
       "extent": {
         "across": [
@@ -247,7 +256,7 @@
       ],
       "made": "generated; simplified; the rifle split off, made whole from its mirror image and put in his right hand; the owner's colour on the tunic; posed, his arms at his sides and his rifle grounded by his right foot",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.rifleman.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.rifleman.rigged.glb",
         "sha256": "5c62b34fefba58114fee69a8f0dbfafce746c7ea5ec5311eb72b750c21447c41",
         "clips": {
           "idle": "idle",
@@ -267,7 +276,7 @@
       }
     },
     "cavalry": {
-      "file": "realistic-cc0.738c432e4849.cavalry.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.cavalry.glb",
       "scale": 0.090284,
       "sha256": "6d24932653341f231708eaabb5c4102f0a4f3840d0d163cfbb04223ec7b695d7",
       "extent": {
@@ -288,7 +297,7 @@
       ],
       "made": "generated; mirrored; his sabre's hilt dropped; rewrapped; a sabre put in his right hand; the owner's colour on the uniform and saddle cloth; posed, on his horse, his sabre at the carry",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.cavalry.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.cavalry.rigged.glb",
         "sha256": "d84a5c6ee33dc0450e65b442fe1a96703f794a1538c341d7b249ad748884cded",
         "clips": {
           "idle": "idle",
@@ -302,7 +311,7 @@
       }
     },
     "alpine-trooper": {
-      "file": "realistic-cc0.738c432e4849.alpine-trooper.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.alpine-trooper.glb",
       "sha256": "bae3cdd8b97f33ea31c039c09ebca5e6fe04ab1147c1cdf62448aced5db40173",
       "extent": {
         "across": [
@@ -322,7 +331,7 @@
       ],
       "made": "generated; rewrapped; his rifle generated apart and put in his right hand; the owner's colour on the smock; posed, his arms at his sides and his rifle at the trail in his right hand",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.alpine-trooper.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.alpine-trooper.rigged.glb",
         "sha256": "93dd411ae49eb0380ddd2ac0f7e9b193fa3c322fc126b049567162187870e395",
         "clips": {
           "idle": "idle",
@@ -342,7 +351,7 @@
       }
     },
     "partisan": {
-      "file": "realistic-cc0.738c432e4849.partisan.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.partisan.glb",
       "sha256": "0a9aa0efd230733c67b0b708c44879eb5a6411815ac0be4ddc488a664545b4c6",
       "extent": {
         "across": [
@@ -362,7 +371,7 @@
       ],
       "made": "generated figure, simplified; the molotov put in his right hand; the owner's colour on the hoodie; posed, his arms at his sides and the molotov held low",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.partisan.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.partisan.rigged.glb",
         "sha256": "1db485da883d63564021aaddc4ce8d2b7317f38d098bddcebfdee1305366c46e",
         "clips": {
           "idle": "idle",
@@ -381,7 +390,7 @@
       }
     },
     "spy": {
-      "file": "realistic-cc0.738c432e4849.spy.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.spy.glb",
       "sha256": "57dfe832fe74bb0afc12dbc44b2525198a6851553f2bfa3efd83d9d967d9bec5",
       "extent": {
         "across": [
@@ -400,7 +409,7 @@
       ],
       "made": "generated; rewrapped; the owner's colour on the coat; posed, her arms at her sides",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.spy.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.spy.rigged.glb",
         "sha256": "c07d08bf093f2ecdd2eb1a0f3a7c7ef9b146bfab409fd164da5bbe05da820053",
         "clips": {
           "idle": "idle",
@@ -410,7 +419,7 @@
       }
     },
     "bomber": {
-      "file": "realistic-cc0.738c432e4849.bomber.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.bomber.glb",
       "scale": 0.008095,
       "sha256": "fd6fcf56fb5199981864eca508d0bcb8ed727812bfeff1f8c6b6791c37d80fe4",
       "extent": {
@@ -431,7 +440,7 @@
       "made": "generated; simplified; the owner's colour on the wingtips"
     },
     "ironclad": {
-      "file": "realistic-cc0.738c432e4849.ironclad.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.ironclad.glb",
       "scale": 0.005167,
       "sha256": "ffc35a9d4627c3694000ba6d07fa5a13b7b1c77118a5b5071f3e4431691835d0",
       "extent": {
@@ -453,7 +462,7 @@
       "made": "generated; rewrapped; the owner's colour on a band along the hull"
     },
     "crusader": {
-      "file": "realistic-cc0.738c432e4849.crusader.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.crusader.glb",
       "scale": 0.087866,
       "sha256": "db5ce64700fd6767dbb162df99413039639b33358d7965e30f9965cba99cc849",
       "extent": {
@@ -473,7 +482,7 @@
       ],
       "made": "generated; rewrapped; the owner's colour on the surcoat, caparison and shield; posed, on his horse, his sword held whole",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.crusader.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.crusader.rigged.glb",
         "sha256": "006a52057bf4f13ac621e17a7545baad1ff927159a6a39fa897fce8e99dba4dd",
         "clips": {
           "idle": "idle",
@@ -487,7 +496,7 @@
       }
     },
     "musketman": {
-      "file": "realistic-cc0.738c432e4849.musketman.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.musketman.glb",
       "sha256": "695c91c1b691e0a7fdcc1fbd55dfe723ec970140bbc55bff2baa20b323fa3a7b",
       "extent": {
         "across": [
@@ -507,7 +516,7 @@
       ],
       "made": "generated; rewrapped; his musket generated apart and put in his right hand; the owner's colour on the coat; posed, his arms at his sides and his musket grounded by his right foot",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.musketman.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.musketman.rigged.glb",
         "sha256": "3cf6291807a99118558bd0d92c73f63edbb93c5f7c81ddb1f61c1c90d6ceb284",
         "clips": {
           "idle": "idle",
@@ -527,7 +536,7 @@
       }
     },
     "dragoon": {
-      "file": "realistic-cc0.738c432e4849.dragoon.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.dragoon.glb",
       "scale": 0.094,
       "sha256": "833780f54cc8a2d51384f7b253f3376fbf7e0aea9d9e99dbffe67598083043b7",
       "extent": {
@@ -548,7 +557,7 @@
       ],
       "made": "generated; rewrapped; a carbine (the Musketmen's musket, scaled down) put in his right hand; the owner's colour on the coat and saddle cloth; posed, on his horse, his carbine at the advance",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.dragoon.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.dragoon.rigged.glb",
         "sha256": "528b575417b0d81f16707d3b6c6f070b03217e6a4ee36bb5ba1dd7a495fb5ada",
         "clips": {
           "idle": "idle",
@@ -568,7 +577,7 @@
       }
     },
     "frigate": {
-      "file": "realistic-cc0.738c432e4849.frigate.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.frigate.glb",
       "scale": 0.007778,
       "sha256": "cd44a195c2748acdd698e533a51658cd333c40d577ab2097773604e472d94374",
       "extent": {
@@ -590,7 +599,7 @@
       "made": "simplified; the owner's colour on the sails"
     },
     "marine": {
-      "file": "realistic-cc0.738c432e4849.marine.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.marine.glb",
       "sha256": "daa89400d96283d3546602f721018573d052b05684849efb7d3af09ebfae82c8",
       "extent": {
         "across": [
@@ -610,7 +619,7 @@
       ],
       "made": "generated; rewrapped; his rifle generated apart and put in his right hand; the owner's colour on the shirt and vest; posed, his arms at his sides and his rifle held by its grip, muzzle down",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.marine.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.marine.rigged.glb",
         "sha256": "74ab525394b7d482a78d21b96be985f399ecfde6d7a918ab3bad119e3dfc3961",
         "clips": {
           "idle": "idle",
@@ -640,7 +649,7 @@
       }
     },
     "engineer": {
-      "file": "realistic-cc0.738c432e4849.engineer.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.engineer.glb",
       "sha256": "777c2d43479784a518f6cbd5f2717adfb9812222f198da8190e9aecacd416cfe",
       "extent": {
         "across": [
@@ -659,7 +668,7 @@
       ],
       "made": "generated; rewrapped; the owner's colour on the vest; posed, his rolled drawing held whole",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.engineer.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.engineer.rigged.glb",
         "sha256": "8ee1e4046cfdc855b2a281f49d70a274bbbcdfc8b4cc69361553c541a8aac523",
         "clips": {
           "idle": "idle",
@@ -669,7 +678,7 @@
       }
     },
     "stealth-bomber": {
-      "file": "realistic-cc0.738c432e4849.stealth-bomber.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.stealth-bomber.glb",
       "scale": 0.004743,
       "sha256": "e95ef3fff76ec76ce6bf196ce01fe0a92a93de55769b8b32b7c7539791fb7658",
       "extent": {
@@ -690,7 +699,7 @@
       "made": "generated; simplified; the owner's colour on the wingtips"
     },
     "transport": {
-      "file": "realistic-cc0.738c432e4849.transport.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.transport.glb",
       "scale": 0.002815,
       "sha256": "5855c8355385cfabace142dc7dc70d9ace6f167851b20372a2a8a02f945eec55",
       "extent": {
@@ -712,7 +721,7 @@
       "made": "generated; rewrapped; the owner's colour on a band along the hull"
     },
     "horse-bay": {
-      "file": "realistic-cc0.738c432e4849.horse-bay.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.horse-bay.glb",
       "sha256": "8fc0f56049e1d0dd8776e736b2095a948b43da1c070aeb106a0ed3d39f2102b8",
       "extent": {
         "across": [
@@ -731,7 +740,7 @@
       ],
       "made": "generated; simplified; recoloured a bay; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.horse-bay.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.horse-bay.rigged.glb",
         "sha256": "e9e1fdadde938407feca8044217083c45e3b594e83de48cbe78c5bd1f7580a55",
         "clips": {
           "idle": "idle"
@@ -739,7 +748,7 @@
       }
     },
     "horse-chestnut": {
-      "file": "realistic-cc0.738c432e4849.horse-chestnut.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.horse-chestnut.glb",
       "sha256": "171de97be3504ce944c14be8b53b0f40b068f27b7f299c01225746088ecdfc75",
       "extent": {
         "across": [
@@ -758,7 +767,7 @@
       ],
       "made": "generated; simplified; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.horse-chestnut.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.horse-chestnut.rigged.glb",
         "sha256": "74f77d765c8a35404f182d6e432df0ede03228ee7730dfff182b64b6409abcaa",
         "clips": {
           "idle": "idle"
@@ -766,7 +775,7 @@
       }
     },
     "horse-grey": {
-      "file": "realistic-cc0.738c432e4849.horse-grey.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.horse-grey.glb",
       "sha256": "42b51f95d6ca77b5da92217e6dec652044dc5bd76bb1d3104d6cca9765626dfc",
       "extent": {
         "across": [
@@ -785,7 +794,7 @@
       ],
       "made": "generated; simplified; recoloured a grey; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.horse-grey.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.horse-grey.rigged.glb",
         "sha256": "7b45e9e3d03f67d4abb0f8377f706a73a2f4d85dc117fb08b3ef0112f702072f",
         "clips": {
           "idle": "idle"
@@ -793,7 +802,7 @@
       }
     },
     "bison": {
-      "file": "realistic-cc0.738c432e4849.bison.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.bison.glb",
       "sha256": "aedc48b44fc35ccb9747fa8b840cadf9b2a3e40b82af753bc117a4bf7f1fe4a8",
       "extent": {
         "across": [
@@ -812,7 +821,7 @@
       ],
       "made": "simplified; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.bison.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.bison.rigged.glb",
         "sha256": "2d51cd7000b585305be4d3942560c4a30d9a48476c26cbd2b80d2cf890145644",
         "clips": {
           "idle": "idle"
@@ -820,7 +829,7 @@
       }
     },
     "caribou": {
-      "file": "realistic-cc0.738c432e4849.caribou.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.caribou.glb",
       "sha256": "220e0fd25e4174deaafbbc7eaadd6a752be9481460fdf422bff609af6f7fce00",
       "extent": {
         "across": [
@@ -839,7 +848,7 @@
       ],
       "made": "generated; simplified; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.caribou.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.caribou.rigged.glb",
         "sha256": "c6b753aa9a4e6118550875dce260032b7283bac732ef0a45f0cc172b991577cf",
         "clips": {
           "idle": "idle"
@@ -847,7 +856,7 @@
       }
     },
     "fox": {
-      "file": "realistic-cc0.738c432e4849.fox.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.fox.glb",
       "sha256": "e1bd8d7cc00ef5aea593ca69a5a770b2cb30aed4ff0db2b7aa8619f2e930d450",
       "extent": {
         "across": [
@@ -866,7 +875,7 @@
       ],
       "made": "generated; simplified; posed as it stands",
       "rigged": {
-        "file": "realistic-cc0.738c432e4849.fox.rigged.glb",
+        "file": "realistic-cc0.b8e6eeba5e0c.fox.rigged.glb",
         "sha256": "18a93e531fa9952ed22f9b40835e2ddc69be5e24d999cb0b2815715b14d996dc",
         "clips": {
           "idle": "idle"
@@ -874,7 +883,7 @@
       }
     },
     "tuna": {
-      "file": "realistic-cc0.738c432e4849.tuna.glb",
+      "file": "realistic-cc0.b8e6eeba5e0c.tuna.glb",
       "sha256": "56256da92e3dcdcccf92cd70714960cd86a9614ff5d6019aee9eee4857339d7e",
       "extent": {
         "across": [
@@ -893,6 +902,166 @@
         "https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547"
       ],
       "made": "a stray cube dropped; rewrapped"
+    },
+    "st-peters": {
+      "file": "realistic-cc0.b8e6eeba5e0c.st-peters.glb",
+      "sha256": "6b6279b7328f644fa2958ec053724d4535810270d8011abbd144f14eb6990334",
+      "extent": {
+        "across": [
+          -62.816,
+          62.816
+        ],
+        "along": [
+          -66.033,
+          66.033
+        ],
+        "height": 136.6
+      },
+      "triangles": 8000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "doges-palace": {
+      "file": "realistic-cc0.b8e6eeba5e0c.doges-palace.glb",
+      "sha256": "1e9ea6a815458f9da8510925d70fee99306e7b2a6948314619ad358577f0477b",
+      "extent": {
+        "across": [
+          -25.891,
+          25.891
+        ],
+        "along": [
+          -8.503,
+          8.503
+        ],
+        "height": 25
+      },
+      "triangles": 7938,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "thomaskirche": {
+      "file": "realistic-cc0.b8e6eeba5e0c.thomaskirche.glb",
+      "sha256": "bdef3359035dde558c0d27aedded2c423c0f2fedc7fb116d11321d2d449e0e2c",
+      "extent": {
+        "across": [
+          -33.846,
+          33.846
+        ],
+        "along": [
+          -16.521,
+          16.521
+        ],
+        "height": 68
+      },
+      "triangles": 7997,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "dna": {
+      "file": "realistic-cc0.b8e6eeba5e0c.dna.glb",
+      "sha256": "198224690bd4d83186b4b09cba7932c408ef43dda444bb4dba4a1db3ea07f5ec",
+      "extent": {
+        "across": [
+          -3.5,
+          3.5
+        ],
+        "along": [
+          -2.7,
+          2.7
+        ],
+        "height": 9.87
+      },
+      "triangles": 4180,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "trinity": {
+      "file": "realistic-cc0.b8e6eeba5e0c.trinity.glb",
+      "sha256": "5bfc93716d9d34c6d5bc0d47cf72d05a24a9fb3d8d6edd7203df7a5850208301",
+      "extent": {
+        "across": [
+          -30,
+          30
+        ],
+        "along": [
+          -23,
+          23
+        ],
+        "height": 11.325
+      },
+      "triangles": 742,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "seti": {
+      "file": "realistic-cc0.b8e6eeba5e0c.seti.glb",
+      "sha256": "642d211748f5ec774c3a4af49fe5a351f42a52d6722637eafe1c3506ad9f456c",
+      "extent": {
+        "across": [
+          -50,
+          50
+        ],
+        "along": [
+          -53.078,
+          53.078
+        ],
+        "height": 117.426
+      },
+      "triangles": 3072,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "un": {
+      "file": "realistic-cc0.b8e6eeba5e0c.un.glb",
+      "sha256": "f60306fac1922a3d88a9ef979945f3d78aa35962c27b5cb71f99f77ae8d2026e",
+      "extent": {
+        "across": [
+          -95,
+          95
+        ],
+        "along": [
+          -60,
+          60
+        ],
+        "height": 158
+      },
+      "triangles": 860,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "apollo": {
+      "file": "realistic-cc0.b8e6eeba5e0c.apollo.glb",
+      "sha256": "6820eb648da43318d561830db858e19284e22f0dbdd51bfd38992f28740469b6",
+      "extent": {
+        "across": [
+          -55,
+          55
+        ],
+        "along": [
+          -45,
+          45
+        ],
+        "height": 149.6
+      },
+      "triangles": 6927,
+      "from": [
+        "https://science.nasa.gov/3d-resources/saturn-v/"
+      ],
+      "made": "made in Blender; baked"
     }
   },
   "names": {
@@ -928,6 +1097,16 @@
       "Tundra:Game": "caribou",
       "Furs": "fox",
       "Fish": "tuna"
+    },
+    "wonder": {
+      "MichelangelosChapel": "st-peters",
+      "MarcoPolosEmbassy": "doges-palace",
+      "JsBachsCathedral": "thomaskirche",
+      "CureForCancer": "dna",
+      "ManhattanProject": "trinity",
+      "SetiProgram": "seti",
+      "UnitedNations": "un",
+      "ApolloProgram": "apollo"
     }
   }
 }
