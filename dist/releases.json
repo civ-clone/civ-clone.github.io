@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@f65eed26","date":"2026-12-02T09:03:05.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 long straight roads are spaced evenly round the world, and a city fought over keeps its roads (#1503)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c7605bc7","date":"2026-12-02T08:51:02.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 rivers flow through each square in one curve, sweeping round corners and merging like forks (#1502)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@106ebf90","date":"2026-12-02T07:48:00.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 oil's pumpjacks nod near the camera (#1501)"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["Parts a source moves by morph targets become nodes (`rigid`), and their clips a rigged copy (closes #44)."]},"models-realistic-cc0":{"status":"updated","log":["feat: clips that move a model's parts as nodes (rigid), as models-realistic-by's tools (#73)"]}}}
