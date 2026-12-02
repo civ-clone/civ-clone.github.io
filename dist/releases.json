@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@56d5bedd","date":"2026-12-02T11:32:21.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 roads and railroads go round a mountain's peak rather than over it (#1505)"],"externalChanges":{}}
+,
 {"version":"0.1.0@f65eed26","date":"2026-12-02T09:03:05.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 long straight roads are spaced evenly round the world, and a city fought over keeps its roads (#1503)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@c7605bc7","date":"2026-12-02T08:51:02.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 rivers flow through each square in one curve, sweeping round corners and merging like forks (#1502)"],"externalChanges":{}}
