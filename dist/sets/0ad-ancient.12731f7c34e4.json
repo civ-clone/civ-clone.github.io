@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "kind": "models",
+  "id": "0ad-ancient",
+  "name": "0 A.D.: ancient units and Wonders",
+  "source": "hosted",
+  "licence": {
+    "name": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Copyright (C) 2009 Wildfire Games. Adapted from 0 A.D. by Wildfire Games (https://www.wildfiregames.com/), CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/): posed, put together, converted and atlased by dom111, some turned and cut at the ground, and some simplified, their textures baked afresh."
+  },
+  "credits": [
+    {
+      "work": "0 A.D.",
+      "author": "Wildfire Games",
+      "url": "https://www.wildfiregames.com/",
+      "licence": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "from": "https://gitea.wildfiregames.com/0ad/0ad at e63c57188860336a93d2fa253fac6a34ee324d28"
+    }
+  ],
+  "scale": 0.039,
+  "models": {
+    "hoplite": {
+      "file": "0ad-ancient.12731f7c34e4.hoplite.glb",
+      "sha256": "8f2e0294abed3d984d698f6ff0f6c5adef3eb4390bcb5790627c561271490ab3",
+      "extent": {
+        "across": [
+          -0.87,
+          1.059
+        ],
+        "along": [
+          -1.016,
+          0.897
+        ],
+        "height": 5.906
+      },
+      "from": {
+        "actor": "units/athenians/infantry_spearman_b.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "archer": {
+      "file": "0ad-ancient.12731f7c34e4.archer.glb",
+      "sha256": "85d177c42d44de4ede39acf931fa5f067012b8d86547f48a481c0ba2fdb32ca0",
+      "extent": {
+        "across": [
+          -1.515,
+          1.199
+        ],
+        "along": [
+          -0.876,
+          1.251
+        ],
+        "height": 4.163
+      },
+      "from": {
+        "actor": "units/athenians/infantry_archer_b.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "legionary": {
+      "file": "0ad-ancient.12731f7c34e4.legionary.glb",
+      "sha256": "f6cb406b8a8c73354aed8048bcab254c922c0216c79a6b303afc1012875333aa",
+      "extent": {
+        "across": [
+          -0.925,
+          0.832
+        ],
+        "along": [
+          -1.137,
+          0.555
+        ],
+        "height": 4.424
+      },
+      "from": {
+        "actor": "units/romans/infantry_swordsman_b.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "pikeman": {
+      "file": "0ad-ancient.12731f7c34e4.pikeman.glb",
+      "sha256": "c3dfde858a42e9da1644405f9351d3b447de741c260b0c63d79d4450d5266a5d",
+      "extent": {
+        "across": [
+          -0.87,
+          0.854
+        ],
+        "along": [
+          -0.661,
+          0.722
+        ],
+        "height": 8.219
+      },
+      "from": {
+        "actor": "units/macedonians/infantry_pikeman_b.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "horseman": {
+      "file": "0ad-ancient.12731f7c34e4.horseman.glb",
+      "scale": 0.02925,
+      "sha256": "3492e24c4d27e5f0e0f3d5b632fa336afb60d4ad39a83118b3ffae9ea29c91e1",
+      "extent": {
+        "across": [
+          -1.259,
+          1.079
+        ],
+        "along": [
+          -2.797,
+          4.11
+        ],
+        "height": 6.191
+      },
+      "from": {
+        "actor": "units/athenians/cavalry_swordsman_b_m.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "chariot": {
+      "file": "0ad-ancient.12731f7c34e4.chariot.glb",
+      "scale": 0.02925,
+      "sha256": "dd55c776198e2d79bf0d1f1c944be993629a32a9befd813b5e9013dd6828f474",
+      "extent": {
+        "across": [
+          -1.903,
+          1.912
+        ],
+        "along": [
+          -3.851,
+          5.794
+        ],
+        "height": 5.572
+      },
+      "from": {
+        "actor": "units/britons/chariot_javelinist_c_m.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "elephant": {
+      "file": "0ad-ancient.12731f7c34e4.elephant.glb",
+      "sha256": "22e17cd8cb8ac8f860a5e52997daaeb017a37c7328b794f1a2b0aa21d324fc98",
+      "extent": {
+        "across": [
+          -2.845,
+          2.713
+        ],
+        "along": [
+          -2.771,
+          5.55
+        ],
+        "height": 7.743
+      },
+      "from": {
+        "actor": "units/carthaginians/elephantry_c_m.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "onager": {
+      "file": "0ad-ancient.12731f7c34e4.onager.glb",
+      "scale": 0.03,
+      "sha256": "e397e645d94add02442c3fa1b53ae6d1bb7d7f35c7ebd191266829fb0709a81e",
+      "extent": {
+        "across": [
+          -3.419,
+          3.384
+        ],
+        "along": [
+          -6.094,
+          5.404
+        ],
+        "height": 5.245
+      },
+      "from": {
+        "actor": "units/romans/siege_onager.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "trader": {
+      "file": "0ad-ancient.12731f7c34e4.trader.glb",
+      "scale": 0.03,
+      "sha256": "c63e09fea55a39e46b012ec556403859566951c477cb0c6de301a7c018458cd4",
+      "extent": {
+        "across": [
+          -1.879,
+          3.369
+        ],
+        "along": [
+          -4.927,
+          6.137
+        ],
+        "height": 5.123
+      },
+      "from": {
+        "actor": "units/athenians/trader.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "trireme": {
+      "file": "0ad-ancient.12731f7c34e4.trireme.glb",
+      "scale": 0.0067,
+      "sha256": "384ea876274bf2e35963fa26fcd779285f7a2f75356e6dcb18a20a925fff6294",
+      "extent": {
+        "across": [
+          -12.35,
+          12.411
+        ],
+        "along": [
+          -23.023,
+          23.193
+        ],
+        "height": 20.068
+      },
+      "from": {
+        "actor": "structures/hellenes/trireme.xml",
+        "pose": [
+          "Idle",
+          0
+        ]
+      }
+    },
+    "pine": {
+      "file": "0ad-ancient.12731f7c34e4.pine.glb",
+      "sha256": "48527fe11a99077e96182a53cbc910f5554aa79ef72d804e221a950347318c64",
+      "extent": {
+        "across": [
+          -8.141,
+          8.148
+        ],
+        "along": [
+          -8.082,
+          8.264
+        ],
+        "height": 19.066
+      },
+      "from": {
+        "actor": "flora/trees/pine.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "beech": {
+      "file": "0ad-ancient.12731f7c34e4.beech.glb",
+      "sha256": "e529193d94dee8da1277d6946e34662faf65546f64059e5f41e269acba4a67c7",
+      "extent": {
+        "across": [
+          -5.321,
+          4.843
+        ],
+        "along": [
+          -5.585,
+          4.803
+        ],
+        "height": 19.378
+      },
+      "from": {
+        "actor": "flora/trees/european_beech.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "teak": {
+      "file": "0ad-ancient.12731f7c34e4.teak.glb",
+      "sha256": "03a27ed11d61651f190d824fc4168f8e3f4eebd3db8de0969588381efc0ccae7",
+      "extent": {
+        "across": [
+          -12.789,
+          12.866
+        ],
+        "along": [
+          -11.54,
+          13.574
+        ],
+        "height": 30.902
+      },
+      "from": {
+        "actor": "flora/trees/teak.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "date-palm": {
+      "file": "0ad-ancient.12731f7c34e4.date-palm.glb",
+      "sha256": "33907afee646c2bbd3cddc9807be62c11b3ad39c5e067524c10528b7faa7779c",
+      "extent": {
+        "across": [
+          -6.591,
+          6.101
+        ],
+        "along": [
+          -6.38,
+          6.571
+        ],
+        "height": 22.681
+      },
+      "from": {
+        "actor": "flora/trees/palm_date.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "dead-tree": {
+      "file": "0ad-ancient.12731f7c34e4.dead-tree.glb",
+      "sha256": "3da8efe468e40408bfb9fa1084fca1d71da5c6f7358a9f9021d1fc42e4ecd6f0",
+      "extent": {
+        "across": [
+          -7.612,
+          7.356
+        ],
+        "along": [
+          -6.756,
+          7.817
+        ],
+        "height": 21.042
+      },
+      "from": {
+        "actor": "flora/trees/tree_dead.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "fir": {
+      "file": "0ad-ancient.12731f7c34e4.fir.glb",
+      "sha256": "34a4691e58fb909338f9394e3fe0b34330d79856494431630f2bfdc62b904e12",
+      "extent": {
+        "across": [
+          -4.57,
+          3.993
+        ],
+        "along": [
+          -4.262,
+          4.571
+        ],
+        "height": 9.805
+      },
+      "from": {
+        "actor": "flora/trees/fir_sapling.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "large-oak": {
+      "file": "0ad-ancient.12731f7c34e4.large-oak.glb",
+      "sha256": "65bd5b2ab9fac1eac1fd293e0c8a85687fd637a27d71957b04d602108885b2c4",
+      "extent": {
+        "across": [
+          -9.852,
+          8.723
+        ],
+        "along": [
+          -7.699,
+          8.772
+        ],
+        "height": 20.78
+      },
+      "from": {
+        "actor": "flora/trees/oak_large.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "holm-oak": {
+      "file": "0ad-ancient.12731f7c34e4.holm-oak.glb",
+      "sha256": "ec9b3ec1f51ada8739b91f88cc8cc38e16412ad71a138343dd609d42789a287f",
+      "extent": {
+        "across": [
+          -9.356,
+          7.62
+        ],
+        "along": [
+          -7.799,
+          9.379
+        ],
+        "height": 18.992
+      },
+      "from": {
+        "actor": "flora/trees/oak_holly.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "tropical-tree": {
+      "file": "0ad-ancient.12731f7c34e4.tropical-tree.glb",
+      "sha256": "7936b868d931eb7451d4f2a0501a860fb2e2fbfffa97aed823e17f4208c1c2b1",
+      "extent": {
+        "across": [
+          -13.535,
+          11.906
+        ],
+        "along": [
+          -13.878,
+          12.439
+        ],
+        "height": 22.414
+      },
+      "from": {
+        "actor": "flora/trees/tree_tropic.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "banana": {
+      "file": "0ad-ancient.12731f7c34e4.banana.glb",
+      "sha256": "939839915f76b025e1226857d1bbc0d98127f6c29019f16a56ae5e830aa3e38c",
+      "extent": {
+        "across": [
+          -4.223,
+          5.012
+        ],
+        "along": [
+          -4.539,
+          4.596
+        ],
+        "height": 11.058
+      },
+      "from": {
+        "actor": "flora/trees/banana.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "colossus": {
+      "file": "0ad-ancient.12731f7c34e4.colossus.glb",
+      "sha256": "cf0c324b454242417ea21d49df364723db746aeb096aaf951fff711959735219",
+      "extent": {
+        "across": [
+          -7.572,
+          8.452
+        ],
+        "along": [
+          -7.572,
+          7.572
+        ],
+        "height": 38.537
+      },
+      "from": {
+        "actor": "structures/wonders/colossus_of_rhodes_covered.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "lighthouse": {
+      "file": "0ad-ancient.12731f7c34e4.lighthouse.glb",
+      "sha256": "1c392afe624556a488232bfdf0b3864ce49c9df56ae503fb461557ae9b41dc3a",
+      "extent": {
+        "across": [
+          -19.912,
+          8.932
+        ],
+        "along": [
+          -8.755,
+          9.108
+        ],
+        "height": 37.654
+      },
+      "from": {
+        "actor": "structures/ptolemies/lighthouse.xml",
+        "pose": [
+          "none",
+          0
+        ],
+        "turn": 90
+      }
+    },
+    "library": {
+      "file": "0ad-ancient.12731f7c34e4.library.glb",
+      "sha256": "5924ac87055d2987359284976f220420c73923e7ba9b9c24f7bf968277819a6f",
+      "extent": {
+        "across": [
+          -11.745,
+          11.745
+        ],
+        "along": [
+          -16.988,
+          13.018
+        ],
+        "height": 17.659
+      },
+      "from": {
+        "actor": "structures/ptolemies/library.xml",
+        "pose": [
+          "none",
+          0
+        ],
+        "drop": [
+          "flora/trees/palm_date_new.xml",
+          "flora/trees/palm_date_new_2.xml",
+          "flora/trees/palm_date_new_3.xml",
+          "flora/trees/palm_date_new_4.xml"
+        ]
+      }
+    },
+    "academy": {
+      "file": "0ad-ancient.12731f7c34e4.academy.glb",
+      "sha256": "3bfae4973921ecea5727448b7352a84bf78feb26226bd4f912825bd6d94218a5",
+      "extent": {
+        "across": [
+          -10.83,
+          10.83
+        ],
+        "along": [
+          -10.216,
+          12.185
+        ],
+        "height": 16.559
+      },
+      "from": {
+        "actor": "structures/han/academy.xml",
+        "pose": [
+          "none",
+          0
+        ]
+      }
+    },
+    "gardens": {
+      "file": "0ad-ancient.12731f7c34e4.gardens.glb",
+      "sha256": "5e7d2b97c697a5588144ed9dfbc4d6d3e674c306820cc8a753716be52883108b",
+      "extent": {
+        "across": [
+          -29.377,
+          30.118
+        ],
+        "along": [
+          -29.438,
+          30.42
+        ],
+        "height": 32.521
+      },
+      "from": {
+        "actor": "structures/achaemenids/gardens_struct.xml",
+        "pose": [
+          "none",
+          0
+        ],
+        "drop": [
+          "props/structures/achaemenids/gardens_log_b.xml"
+        ],
+        "decimate": {
+          "props/structures/achaemenids/gardens_bush_lush_a.xml": 0.1,
+          "props/structures/achaemenids/gardens_grass_field.xml": 0.3,
+          "props/structures/achaemenids/gardens_struct_nature.xml": 0.12,
+          "props/structures/achaemenids/gardens_tree_baobab_a.xml": 0.3,
+          "props/structures/achaemenids/gardens_tree_euro_beech_a_aut.xml": 0.25,
+          "props/structures/achaemenids/gardens_tree_palmdate_b.xml": 0.5,
+          "props/structures/achaemenids/gardens_wrld_bush_b_2.xml": 0.5,
+          "structures/achaemenids/gardens_struct.xml": 0.27
+        },
+        "bake": 496
+      }
+    },
+    "oracle": {
+      "file": "0ad-ancient.12731f7c34e4.oracle.glb",
+      "sha256": "fe32311ced62a9755d9241faf0d8c416e99f76623f7e2a8e4d9c9fa4ae24ccec",
+      "extent": {
+        "across": [
+          -32.032,
+          30.639
+        ],
+        "along": [
+          -13.783,
+          13.295
+        ],
+        "height": 22.983
+      },
+      "from": {
+        "actor": "structures/seleucids/wonder.xml",
+        "pose": [
+          "none",
+          0
+        ],
+        "drop": [
+          "flora/trees/mediterranean_cypress.xml",
+          "props/flora/grass_soft_small_tall.xml",
+          "props/structures/seleucids/wonder_relief.xml",
+          "props/structures/seleucids/wonder_statue.xml"
+        ],
+        "turn": 90,
+        "decimate": {
+          "structures/seleucids/wonder.xml": 0.55
+        },
+        "bake": 640
+      }
+    }
+  },
+  "names": {
+    "unit": {
+      "Spearman": "hoplite",
+      "Archer": "archer",
+      "Swordman": "legionary",
+      "Pikeman": "pikeman",
+      "Horseman": "horseman",
+      "Chariot": "chariot",
+      "Elephant": "elephant",
+      "Catapult": "onager",
+      "Caravan": "trader",
+      "Trireme": "trireme"
+    },
+    "plant": {
+      "conifer": "pine",
+      "birch": "beech",
+      "Jungle:broadleaf": "teak",
+      "palm": "date-palm",
+      "deadTree": "dead-tree",
+      "fir": "fir",
+      "broadleaf": "large-oak",
+      "oak": "holm-oak",
+      "tropical": "tropical-tree",
+      "banana": "banana"
+    },
+    "wonder": {
+      "Colossus": "colossus",
+      "Lighthouse": "lighthouse",
+      "GreatLibrary": "library",
+      "SunTzusWarAcademy": "academy",
+      "HangingGardens": "gardens",
+      "Oracle": "oracle"
+    }
+  }
+}

@@ -1,0 +1,1280 @@
+{
+  "schema": 1,
+  "kind": "models",
+  "id": "realistic-cc0",
+  "name": "Realistic: CC0",
+  "source": "hosted",
+  "licence": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Models generated for civ.one by dom111 with Meshy, three Meshy community models, Lucian Pavel's Lowpoly Molotov, Ulan Cabanilla's Wooden Handle Saber (Poly Haven) and ffish.asia's scan of a yellowfin tuna, all CC0 1.0; five Wonders dom111 made in Blender, one of them on NASA's Saturn V (NASA/Michael D. Carbajal, NASA 3D Resources, free of copyright in the US); and five specials dom111 made in Blender, one of them on Poly Haven's shrub_04 by Rico Cilliers (CC0): reduced, rebaked, recoloured and converted by dom111. All but the molotov, the sabre, the tuna and the ten made in Blender are made with AI. Credits: https://github.com/civ-clone/models-realistic-cc0/blob/main/CREDITS.md"
+  },
+  "credits": [
+    {
+      "work": "Models generated for civ.one",
+      "author": "dom111",
+      "url": "https://github.com/civ-clone/models-realistic-cc0",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "Worn Iron Digging Shovel",
+      "author": "Nope (Meshy community)",
+      "url": "https://www.meshy.ai/posts/worn-iron-digging-shovel-01a08c1f-d234-72f3-aced-7adf157ef2af",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "Wooden Handle Saber",
+      "author": "Ulan Cabanilla (Poly Haven)",
+      "url": "https://polyhaven.com/a/wooden_handle_saber",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "Lowpoly Molotov",
+      "author": "Lucian Pavel",
+      "url": "https://opengameart.org/content/lowpoly-molotov",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "A Spanish treasure galleon",
+      "author": "acaley",
+      "url": "https://www.meshy.ai/posts/019caa3e-aa4e-7bf8-8a8c-5bdb282295bf",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "Hyper-realistic 3D model of an American bison",
+      "author": "miguel.parra2000.mp (Meshy community)",
+      "url": "https://www.meshy.ai/posts/019691d1-dd2d-7b9c-b3fa-a0b6a22337fa",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "CC0 キハダ 🐟 Yellowfin Tuna, Thunnus albacares",
+      "author": "ffish.asia / floraZia.com",
+      "url": "https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "A Saturn V on its pad for the Apollo Program (made for civ.one, with NASA's Saturn V)",
+      "author": "dom111 (CC0), with NASA's Saturn V (NASA/Michael D. Carbajal, NASA 3D Resources, free of copyright in the US)",
+      "url": "https://science.nasa.gov/3d-resources/saturn-v/",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    }
+  ],
+  "scale": 0.093333,
+  "models": {
+    "settlers": {
+      "file": "realistic-cc0.80bfa00a7cdf.settlers.glb",
+      "sha256": "1d35e8adafab94051816b6020c4929a2a26f6ce77bc3c89436c644b76cc34f25",
+      "extent": {
+        "across": [
+          -1.213,
+          1.253
+        ],
+        "along": [
+          -1.39,
+          0.736
+        ],
+        "height": 1.962
+      },
+      "triangles": 4476,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://www.meshy.ai/posts/worn-iron-digging-shovel-01a08c1f-d234-72f3-aced-7adf157ef2af",
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; the man, the woman and the boy taken from the three, the cart cut free of the old Settlers and its wheel split off; rewrapped; the owner's colour on the cart's load; posed, the man with a shovel to dig; joined, the wheel rounded and put on both sides",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.settlers.rigged.glb",
+        "sha256": "9c5e047d342c6f87b278ba01ced005ceaa4bbe5cae64c780e4551c4761e3dd37",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die",
+          "settle": "settle",
+          "work": "work"
+        }
+      }
+    },
+    "warrior": {
+      "file": "realistic-cc0.80bfa00a7cdf.warrior.glb",
+      "sha256": "a898e7cb500879e9ded952a1e00b5ca1c3f4ff27d2d7c8ef54dcdf6c8f148951",
+      "extent": {
+        "across": [
+          -0.553,
+          0.553
+        ],
+        "along": [
+          -0.449,
+          0.449
+        ],
+        "height": 1.8
+      },
+      "triangles": 1977,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on the cloak; posed, his club and shield held whole",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.warrior.rigged.glb",
+        "sha256": "6ea67e877ebf31b1c72b886efa0a9d072fb0ca3b01dc5e0b65a0ebe730232494",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "strikes": {
+          "fight": 0.5
+        }
+      }
+    },
+    "knight": {
+      "file": "realistic-cc0.80bfa00a7cdf.knight.glb",
+      "scale": 0.0875,
+      "sha256": "ce1ae1776683788dd114bb52978240ddb9fbe7c9ec966f3f051a1ed2654b867d",
+      "extent": {
+        "across": [
+          -0.497,
+          0.497
+        ],
+        "along": [
+          -1.2,
+          1.2
+        ],
+        "height": 3.039
+      },
+      "triangles": 2996,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; his lance's foot dropped; rewrapped; the owner's colour on the caparison; posed, on his horse, his lance held whole",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.knight.rigged.glb",
+        "sha256": "376b3b4404532c50451e5c1e477406f338568114e391e88c870817f40422a458",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die",
+          "fight": "fight"
+        },
+        "strikes": {
+          "fight": 0.55
+        }
+      }
+    },
+    "explorer": {
+      "file": "realistic-cc0.80bfa00a7cdf.explorer.glb",
+      "sha256": "73ab988771fb457136e13ccfa06b21936a14ff75e2e51ce42709d4ddad97b39b",
+      "extent": {
+        "across": [
+          -0.395,
+          0.395
+        ],
+        "along": [
+          -0.228,
+          0.228
+        ],
+        "height": 1.8
+      },
+      "triangles": 1985,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; his coil of rope dropped; rewrapped; the owner's colour on the jacket; posed, his arms at his sides",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.explorer.rigged.glb",
+        "sha256": "5c5c3e5b350e7c72109822f916359faae5bfadf3e1b69116d1b64322c765cd80",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die"
+        }
+      }
+    },
+    "sail": {
+      "file": "realistic-cc0.80bfa00a7cdf.sail.glb",
+      "scale": 0.013636,
+      "sha256": "aa81c2f273f580d0e60b0278c5a3785d94f88471e67acb2542d9a046a800c750",
+      "extent": {
+        "across": [
+          -5.085,
+          5.085
+        ],
+        "along": [
+          -11,
+          11
+        ],
+        "height": 15.203,
+        "draught": 2
+      },
+      "triangles": 3499,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; sails thickened, rewrapped; the owner's colour on the sails"
+    },
+    "rifleman": {
+      "file": "realistic-cc0.80bfa00a7cdf.rifleman.glb",
+      "sha256": "a2e2bd28bf39484fa928f5692e0de4292a1dd9df5ac0396fd221e45942f10cdb",
+      "extent": {
+        "across": [
+          -0.393,
+          0.393
+        ],
+        "along": [
+          -0.218,
+          0.218
+        ],
+        "height": 1.798
+      },
+      "triangles": 1932,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; the rifle split off, made whole from its mirror image and put in his right hand; the owner's colour on the tunic; posed, his arms at his sides and his rifle grounded by his right foot",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.rifleman.rigged.glb",
+        "sha256": "5c62b34fefba58114fee69a8f0dbfafce746c7ea5ec5311eb72b750c21447c41",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.541667,
+              "joint": "muzzle",
+              "kind": "bullet"
+            }
+          ]
+        }
+      }
+    },
+    "cavalry": {
+      "file": "realistic-cc0.80bfa00a7cdf.cavalry.glb",
+      "scale": 0.090284,
+      "sha256": "6d24932653341f231708eaabb5c4102f0a4f3840d0d163cfbb04223ec7b695d7",
+      "extent": {
+        "across": [
+          -0.451,
+          0.451
+        ],
+        "along": [
+          -1.183,
+          1.183
+        ],
+        "height": 2.646
+      },
+      "triangles": 2991,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://polyhaven.com/a/wooden_handle_saber"
+      ],
+      "made": "generated; mirrored; his sabre's hilt dropped; rewrapped; a sabre put in his right hand; the owner's colour on the uniform and saddle cloth; posed, on his horse, his sabre at the carry",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.cavalry.rigged.glb",
+        "sha256": "d84a5c6ee33dc0450e65b442fe1a96703f794a1538c341d7b249ad748884cded",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die",
+          "fight": "fight"
+        },
+        "strikes": {
+          "fight": 0.55
+        }
+      }
+    },
+    "alpine-trooper": {
+      "file": "realistic-cc0.80bfa00a7cdf.alpine-trooper.glb",
+      "sha256": "bae3cdd8b97f33ea31c039c09ebca5e6fe04ab1147c1cdf62448aced5db40173",
+      "extent": {
+        "across": [
+          -0.387,
+          0.387
+        ],
+        "along": [
+          -0.506,
+          0.582
+        ],
+        "height": 1.8
+      },
+      "triangles": 1949,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; his rifle generated apart and put in his right hand; the owner's colour on the smock; posed, his arms at his sides and his rifle at the trail in his right hand",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.alpine-trooper.rigged.glb",
+        "sha256": "93dd411ae49eb0380ddd2ac0f7e9b193fa3c322fc126b049567162187870e395",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.541667,
+              "joint": "muzzle",
+              "kind": "bullet"
+            }
+          ]
+        }
+      }
+    },
+    "partisan": {
+      "file": "realistic-cc0.80bfa00a7cdf.partisan.glb",
+      "sha256": "0a9aa0efd230733c67b0b708c44879eb5a6411815ac0be4ddc488a664545b4c6",
+      "extent": {
+        "across": [
+          -0.409,
+          0.409
+        ],
+        "along": [
+          -0.187,
+          0.187
+        ],
+        "height": 1.8
+      },
+      "triangles": 2000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://opengameart.org/content/lowpoly-molotov"
+      ],
+      "made": "generated figure, simplified; the molotov put in his right hand; the owner's colour on the hoodie; posed, his arms at his sides and the molotov held low",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.partisan.rigged.glb",
+        "sha256": "1db485da883d63564021aaddc4ce8d2b7317f38d098bddcebfdee1305366c46e",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.5,
+              "joint": "prop"
+            }
+          ]
+        }
+      }
+    },
+    "spy": {
+      "file": "realistic-cc0.80bfa00a7cdf.spy.glb",
+      "sha256": "57dfe832fe74bb0afc12dbc44b2525198a6851553f2bfa3efd83d9d967d9bec5",
+      "extent": {
+        "across": [
+          -0.376,
+          0.376
+        ],
+        "along": [
+          -0.186,
+          0.186
+        ],
+        "height": 1.75
+      },
+      "triangles": 1993,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on the coat; posed, her arms at her sides",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.spy.rigged.glb",
+        "sha256": "c07d08bf093f2ecdd2eb1a0f3a7c7ef9b146bfab409fd164da5bbe05da820053",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die"
+        }
+      }
+    },
+    "bomber": {
+      "file": "realistic-cc0.80bfa00a7cdf.bomber.glb",
+      "scale": 0.008095,
+      "sha256": "fd6fcf56fb5199981864eca508d0bcb8ed727812bfeff1f8c6b6791c37d80fe4",
+      "extent": {
+        "across": [
+          -14.969,
+          14.969
+        ],
+        "along": [
+          -10.5,
+          10.5
+        ],
+        "height": 5.727
+      },
+      "triangles": 2498,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; the owner's colour on the wingtips"
+    },
+    "ironclad": {
+      "file": "realistic-cc0.80bfa00a7cdf.ironclad.glb",
+      "scale": 0.005167,
+      "sha256": "ffc35a9d4627c3694000ba6d07fa5a13b7b1c77118a5b5071f3e4431691835d0",
+      "extent": {
+        "across": [
+          -7.719,
+          7.719
+        ],
+        "along": [
+          -30,
+          30
+        ],
+        "height": 15.471,
+        "draught": 4
+      },
+      "triangles": 3163,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on a band along the hull"
+    },
+    "crusader": {
+      "file": "realistic-cc0.80bfa00a7cdf.crusader.glb",
+      "scale": 0.087866,
+      "sha256": "db5ce64700fd6767dbb162df99413039639b33358d7965e30f9965cba99cc849",
+      "extent": {
+        "across": [
+          -0.491,
+          0.491
+        ],
+        "along": [
+          -1.196,
+          1.196
+        ],
+        "height": 2.6
+      },
+      "triangles": 2996,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on the surcoat, caparison and shield; posed, on his horse, his sword held whole",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.crusader.rigged.glb",
+        "sha256": "006a52057bf4f13ac621e17a7545baad1ff927159a6a39fa897fce8e99dba4dd",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die",
+          "fight": "fight"
+        },
+        "strikes": {
+          "fight": 0.55
+        }
+      }
+    },
+    "musketman": {
+      "file": "realistic-cc0.80bfa00a7cdf.musketman.glb",
+      "sha256": "695c91c1b691e0a7fdcc1fbd55dfe723ec970140bbc55bff2baa20b323fa3a7b",
+      "extent": {
+        "across": [
+          -0.385,
+          0.385
+        ],
+        "along": [
+          -0.233,
+          0.221
+        ],
+        "height": 1.8
+      },
+      "triangles": 1944,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; his musket generated apart and put in his right hand; the owner's colour on the coat; posed, his arms at his sides and his musket grounded by his right foot",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.musketman.rigged.glb",
+        "sha256": "3cf6291807a99118558bd0d92c73f63edbb93c5f7c81ddb1f61c1c90d6ceb284",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.541667,
+              "joint": "muzzle",
+              "kind": "bullet"
+            }
+          ]
+        }
+      }
+    },
+    "dragoon": {
+      "file": "realistic-cc0.80bfa00a7cdf.dragoon.glb",
+      "scale": 0.094,
+      "sha256": "833780f54cc8a2d51384f7b253f3376fbf7e0aea9d9e99dbffe67598083043b7",
+      "extent": {
+        "across": [
+          -0.422,
+          0.422
+        ],
+        "along": [
+          -1.136,
+          1.136
+        ],
+        "height": 2.686
+      },
+      "triangles": 2973,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; a carbine (the Musketmen's musket, scaled down) put in his right hand; the owner's colour on the coat and saddle cloth; posed, on his horse, his carbine at the advance",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.dragoon.rigged.glb",
+        "sha256": "528b575417b0d81f16707d3b6c6f070b03217e6a4ee36bb5ba1dd7a495fb5ada",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die",
+          "fight": "fight"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.541667,
+              "joint": "muzzle",
+              "kind": "bullet"
+            }
+          ]
+        }
+      }
+    },
+    "frigate": {
+      "file": "realistic-cc0.80bfa00a7cdf.frigate.glb",
+      "scale": 0.007778,
+      "sha256": "cd44a195c2748acdd698e533a51658cd333c40d577ab2097773604e472d94374",
+      "extent": {
+        "across": [
+          -9.16,
+          9.16
+        ],
+        "along": [
+          -22.5,
+          22.5
+        ],
+        "height": 31.345,
+        "draught": 3
+      },
+      "triangles": 3497,
+      "from": [
+        "https://www.meshy.ai/posts/019caa3e-aa4e-7bf8-8a8c-5bdb282295bf"
+      ],
+      "made": "simplified; the owner's colour on the sails"
+    },
+    "marine": {
+      "file": "realistic-cc0.80bfa00a7cdf.marine.glb",
+      "sha256": "daa89400d96283d3546602f721018573d052b05684849efb7d3af09ebfae82c8",
+      "extent": {
+        "across": [
+          -0.313,
+          0.313
+        ],
+        "along": [
+          -0.216,
+          0.328
+        ],
+        "height": 1.8
+      },
+      "triangles": 1949,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0",
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; his rifle generated apart and put in his right hand; the owner's colour on the shirt and vest; posed, his arms at his sides and his rifle held by its grip, muzzle down",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.marine.rigged.glb",
+        "sha256": "74ab525394b7d482a78d21b96be985f399ecfde6d7a918ab3bad119e3dfc3961",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "fight": "fight",
+          "die": "die"
+        },
+        "shots": {
+          "fight": [
+            {
+              "at": 0.5,
+              "joint": "muzzle",
+              "kind": "bullet"
+            },
+            {
+              "at": 0.666667,
+              "joint": "muzzle",
+              "kind": "bullet"
+            },
+            {
+              "at": 0.833333,
+              "joint": "muzzle",
+              "kind": "bullet"
+            }
+          ]
+        }
+      }
+    },
+    "engineer": {
+      "file": "realistic-cc0.80bfa00a7cdf.engineer.glb",
+      "sha256": "777c2d43479784a518f6cbd5f2717adfb9812222f198da8190e9aecacd416cfe",
+      "extent": {
+        "across": [
+          -0.353,
+          0.353
+        ],
+        "along": [
+          -0.276,
+          0.276
+        ],
+        "height": 1.8
+      },
+      "triangles": 2000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on the vest; posed, his rolled drawing held whole",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.engineer.rigged.glb",
+        "sha256": "8ee1e4046cfdc855b2a281f49d70a274bbbcdfc8b4cc69361553c541a8aac523",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die"
+        }
+      }
+    },
+    "stealth-bomber": {
+      "file": "realistic-cc0.80bfa00a7cdf.stealth-bomber.glb",
+      "scale": 0.004743,
+      "sha256": "e95ef3fff76ec76ce6bf196ce01fe0a92a93de55769b8b32b7c7539791fb7658",
+      "extent": {
+        "across": [
+          -25.285,
+          25.285
+        ],
+        "along": [
+          -10.5,
+          10.5
+        ],
+        "height": 4.488
+      },
+      "triangles": 2500,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; the owner's colour on the wingtips"
+    },
+    "transport": {
+      "file": "realistic-cc0.80bfa00a7cdf.transport.glb",
+      "scale": 0.002815,
+      "sha256": "5855c8355385cfabace142dc7dc70d9ace6f167851b20372a2a8a02f945eec55",
+      "extent": {
+        "across": [
+          -10.093,
+          10.093
+        ],
+        "along": [
+          -67.5,
+          67.5
+        ],
+        "height": 32.688,
+        "draught": 8.5
+      },
+      "triangles": 3377,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped; the owner's colour on a band along the hull"
+    },
+    "horse-bay": {
+      "file": "realistic-cc0.80bfa00a7cdf.horse-bay.glb",
+      "sha256": "8fc0f56049e1d0dd8776e736b2095a948b43da1c070aeb106a0ed3d39f2102b8",
+      "extent": {
+        "across": [
+          -0.315,
+          0.315
+        ],
+        "along": [
+          -1.209,
+          1.209
+        ],
+        "height": 2
+      },
+      "triangles": 1000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; recoloured a bay; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.horse-bay.rigged.glb",
+        "sha256": "e9e1fdadde938407feca8044217083c45e3b594e83de48cbe78c5bd1f7580a55",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "horse-chestnut": {
+      "file": "realistic-cc0.80bfa00a7cdf.horse-chestnut.glb",
+      "sha256": "171de97be3504ce944c14be8b53b0f40b068f27b7f299c01225746088ecdfc75",
+      "extent": {
+        "across": [
+          -0.315,
+          0.315
+        ],
+        "along": [
+          -1.209,
+          1.209
+        ],
+        "height": 2
+      },
+      "triangles": 1000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.horse-chestnut.rigged.glb",
+        "sha256": "74f77d765c8a35404f182d6e432df0ede03228ee7730dfff182b64b6409abcaa",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "horse-grey": {
+      "file": "realistic-cc0.80bfa00a7cdf.horse-grey.glb",
+      "sha256": "42b51f95d6ca77b5da92217e6dec652044dc5bd76bb1d3104d6cca9765626dfc",
+      "extent": {
+        "across": [
+          -0.315,
+          0.315
+        ],
+        "along": [
+          -1.209,
+          1.209
+        ],
+        "height": 2
+      },
+      "triangles": 1000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; recoloured a grey; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.horse-grey.rigged.glb",
+        "sha256": "7b45e9e3d03f67d4abb0f8377f706a73a2f4d85dc117fb08b3ef0112f702072f",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "bison": {
+      "file": "realistic-cc0.80bfa00a7cdf.bison.glb",
+      "sha256": "aedc48b44fc35ccb9747fa8b840cadf9b2a3e40b82af753bc117a4bf7f1fe4a8",
+      "extent": {
+        "across": [
+          -0.522,
+          0.522
+        ],
+        "along": [
+          -1.295,
+          1.295
+        ],
+        "height": 1.85
+      },
+      "triangles": 1000,
+      "from": [
+        "https://www.meshy.ai/posts/019691d1-dd2d-7b9c-b3fa-a0b6a22337fa"
+      ],
+      "made": "simplified; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.bison.rigged.glb",
+        "sha256": "2d51cd7000b585305be4d3942560c4a30d9a48476c26cbd2b80d2cf890145644",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "caribou": {
+      "file": "realistic-cc0.80bfa00a7cdf.caribou.glb",
+      "sha256": "220e0fd25e4174deaafbbc7eaadd6a752be9481460fdf422bff609af6f7fce00",
+      "extent": {
+        "across": [
+          -0.409,
+          0.409
+        ],
+        "along": [
+          -1,
+          1
+        ],
+        "height": 2.2
+      },
+      "triangles": 1000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.caribou.rigged.glb",
+        "sha256": "c6b753aa9a4e6118550875dce260032b7283bac732ef0a45f0cc172b991577cf",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "fox": {
+      "file": "realistic-cc0.80bfa00a7cdf.fox.glb",
+      "sha256": "e1bd8d7cc00ef5aea593ca69a5a770b2cb30aed4ff0db2b7aa8619f2e930d450",
+      "extent": {
+        "across": [
+          -0.143,
+          0.143
+        ],
+        "along": [
+          -0.415,
+          0.415
+        ],
+        "height": 0.55
+      },
+      "triangles": 800,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; simplified; posed as it stands",
+      "rigged": {
+        "file": "realistic-cc0.80bfa00a7cdf.fox.rigged.glb",
+        "sha256": "18a93e531fa9952ed22f9b40835e2ddc69be5e24d999cb0b2815715b14d996dc",
+        "clips": {
+          "idle": "idle"
+        }
+      }
+    },
+    "tuna": {
+      "file": "realistic-cc0.80bfa00a7cdf.tuna.glb",
+      "sha256": "56256da92e3dcdcccf92cd70714960cd86a9614ff5d6019aee9eee4857339d7e",
+      "extent": {
+        "across": [
+          -0.287,
+          0.287
+        ],
+        "along": [
+          -0.75,
+          0.75
+        ],
+        "height": 0.225,
+        "draught": 0.225
+      },
+      "triangles": 300,
+      "from": [
+        "https://sketchfab.com/3d-models/cc0-yellowfin-tuna-thunnus-albacares-d4eeea976932414d91fc786ce6cec547"
+      ],
+      "made": "a stray cube dropped; rewrapped"
+    },
+    "st-peters": {
+      "file": "realistic-cc0.80bfa00a7cdf.st-peters.glb",
+      "sha256": "6b6279b7328f644fa2958ec053724d4535810270d8011abbd144f14eb6990334",
+      "extent": {
+        "across": [
+          -62.816,
+          62.816
+        ],
+        "along": [
+          -66.033,
+          66.033
+        ],
+        "height": 136.6
+      },
+      "triangles": 8000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "doges-palace": {
+      "file": "realistic-cc0.80bfa00a7cdf.doges-palace.glb",
+      "sha256": "1e9ea6a815458f9da8510925d70fee99306e7b2a6948314619ad358577f0477b",
+      "extent": {
+        "across": [
+          -25.891,
+          25.891
+        ],
+        "along": [
+          -8.503,
+          8.503
+        ],
+        "height": 25
+      },
+      "triangles": 7938,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "thomaskirche": {
+      "file": "realistic-cc0.80bfa00a7cdf.thomaskirche.glb",
+      "sha256": "bdef3359035dde558c0d27aedded2c423c0f2fedc7fb116d11321d2d449e0e2c",
+      "extent": {
+        "across": [
+          -33.846,
+          33.846
+        ],
+        "along": [
+          -16.521,
+          16.521
+        ],
+        "height": 68
+      },
+      "triangles": 7997,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "dna": {
+      "file": "realistic-cc0.80bfa00a7cdf.dna.glb",
+      "sha256": "198224690bd4d83186b4b09cba7932c408ef43dda444bb4dba4a1db3ea07f5ec",
+      "extent": {
+        "across": [
+          -3.5,
+          3.5
+        ],
+        "along": [
+          -2.7,
+          2.7
+        ],
+        "height": 9.87
+      },
+      "triangles": 4180,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "trinity": {
+      "file": "realistic-cc0.80bfa00a7cdf.trinity.glb",
+      "sha256": "9872358b29b7ff12f8daced49d8db1fa04d2f511fec84df29b04af835f0c9b59",
+      "extent": {
+        "across": [
+          -30,
+          30
+        ],
+        "along": [
+          -23,
+          23
+        ],
+        "height": 11.325
+      },
+      "triangles": 742,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "seti": {
+      "file": "realistic-cc0.80bfa00a7cdf.seti.glb",
+      "sha256": "642d211748f5ec774c3a4af49fe5a351f42a52d6722637eafe1c3506ad9f456c",
+      "extent": {
+        "across": [
+          -50,
+          50
+        ],
+        "along": [
+          -53.078,
+          53.078
+        ],
+        "height": 117.426
+      },
+      "triangles": 3072,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "un": {
+      "file": "realistic-cc0.80bfa00a7cdf.un.glb",
+      "sha256": "f60306fac1922a3d88a9ef979945f3d78aa35962c27b5cb71f99f77ae8d2026e",
+      "extent": {
+        "across": [
+          -95,
+          95
+        ],
+        "along": [
+          -60,
+          60
+        ],
+        "height": 158
+      },
+      "triangles": 860,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "apollo": {
+      "file": "realistic-cc0.80bfa00a7cdf.apollo.glb",
+      "sha256": "cb6a7efb738d20fa503a84bf4e95b6ef8262f823ee713b06ad0bb5a721c56599",
+      "extent": {
+        "across": [
+          -55,
+          55
+        ],
+        "along": [
+          -45,
+          45
+        ],
+        "height": 149.6
+      },
+      "triangles": 6859,
+      "from": [
+        "https://science.nasa.gov/3d-resources/saturn-v/"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "leonardos-workshop": {
+      "file": "realistic-cc0.80bfa00a7cdf.leonardos-workshop.glb",
+      "sha256": "ef582f179a7afb0b1df5daabbf7d44561c68bcec19605df9b0fc93265f14bb6a",
+      "extent": {
+        "across": [
+          -7.589,
+          7.589
+        ],
+        "along": [
+          -5.453,
+          5.453
+        ],
+        "height": 16
+      },
+      "triangles": 8000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped, its specks dropped"
+    },
+    "great-gate": {
+      "file": "realistic-cc0.80bfa00a7cdf.great-gate.glb",
+      "sha256": "d63da4b3c90d8ed5fd10e9d74ee13df9f9e5229b3bf38151b568ab66ec46d25f",
+      "extent": {
+        "across": [
+          -13.835,
+          13.835
+        ],
+        "along": [
+          -5.86,
+          5.86
+        ],
+        "height": 21
+      },
+      "triangles": 8000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped"
+    },
+    "trading-house": {
+      "file": "realistic-cc0.80bfa00a7cdf.trading-house.glb",
+      "sha256": "c137bdb30cc51612d701401e171e0330e35bc88e7578fff720838ce7f2d442ce",
+      "extent": {
+        "across": [
+          -15.276,
+          15.276
+        ],
+        "along": [
+          -7.446,
+          7.446
+        ],
+        "height": 24
+      },
+      "triangles": 8000,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "generated; rewrapped, its specks dropped"
+    },
+    "gold-quartz": {
+      "file": "realistic-cc0.80bfa00a7cdf.gold-quartz.glb",
+      "sha256": "9109f4012e2b025df2fd7fa3de420dbc713e1b497a7b12bdac87d5cac65339af",
+      "extent": {
+        "across": [
+          -2.071,
+          2.071
+        ],
+        "along": [
+          -1.3,
+          1.3
+        ],
+        "height": 1.889
+      },
+      "triangles": 799,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "ironstone": {
+      "file": "realistic-cc0.80bfa00a7cdf.ironstone.glb",
+      "sha256": "d9438218634ff63089fcdb6cb5d02b1d80048b358a6c91c13009662660d1634e",
+      "extent": {
+        "across": [
+          -2.113,
+          2.113
+        ],
+        "along": [
+          -1.3,
+          1.3
+        ],
+        "height": 2.065
+      },
+      "triangles": 798,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "mulberry": {
+      "file": "realistic-cc0.80bfa00a7cdf.mulberry.glb",
+      "sha256": "a9ab47f3f9341f1e9e329dde4c0325e641e65d478150f73d43f341dc14568933",
+      "extent": {
+        "across": [
+          -1.185,
+          1.185
+        ],
+        "along": [
+          -0.604,
+          0.604
+        ],
+        "height": 1.8
+      },
+      "triangles": 1500,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; simplified"
+    },
+    "grapevine": {
+      "file": "realistic-cc0.80bfa00a7cdf.grapevine.glb",
+      "sha256": "4a1b3f379dcf7229d3e380413a31e66cdca7d0c1da3818c8b327c6b376508972",
+      "extent": {
+        "across": [
+          -1.129,
+          1.129
+        ],
+        "along": [
+          -0.285,
+          0.285
+        ],
+        "height": 1.3
+      },
+      "triangles": 1479,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    },
+    "swamp-derrick": {
+      "file": "realistic-cc0.80bfa00a7cdf.swamp-derrick.glb",
+      "sha256": "5231a68fc45115f166ed28843dddf3c562acb2630554cd1a493f0870bcff7d1b",
+      "extent": {
+        "across": [
+          -2.708,
+          2.708
+        ],
+        "along": [
+          -2.388,
+          2.388
+        ],
+        "height": 6.8
+      },
+      "triangles": 1503,
+      "from": [
+        "https://github.com/civ-clone/models-realistic-cc0"
+      ],
+      "made": "made in Blender; baked"
+    }
+  },
+  "names": {
+    "unit": {
+      "Settlers": "settlers",
+      "Warrior": "warrior",
+      "Knight": "knight",
+      "Explorer": "explorer",
+      "Sail": "sail",
+      "Rifleman": "rifleman",
+      "Cavalry": "cavalry",
+      "AlpineTrooper": "alpine-trooper",
+      "Partisan": "partisan",
+      "Spy": "spy",
+      "Bomber": "bomber",
+      "Ironclad": "ironclad",
+      "Crusader": "crusader",
+      "Musketman": "musketman",
+      "Dragoon": "dragoon",
+      "Frigate": "frigate",
+      "Marine": "marine",
+      "Engineer": "engineer",
+      "StealthBomber": "stealth-bomber",
+      "Transport": "transport"
+    },
+    "special": {
+      "Horse": [
+        "horse-bay",
+        "horse-chestnut",
+        "horse-grey"
+      ],
+      "Buffalo": "bison",
+      "Tundra:Game": "caribou",
+      "Furs": "fox",
+      "Fish": "tuna",
+      "Gold": "gold-quartz",
+      "Iron": "ironstone",
+      "Silk": "mulberry",
+      "Wine": "grapevine",
+      "Swamp:Oil": "swamp-derrick"
+    },
+    "wonder": {
+      "MichelangelosChapel": "st-peters",
+      "MarcoPolosEmbassy": "doges-palace",
+      "JsBachsCathedral": "thomaskirche",
+      "CureForCancer": "dna",
+      "ManhattanProject": "trinity",
+      "SetiProgram": "seti",
+      "UnitedNations": "un",
+      "ApolloProgram": "apollo",
+      "LeonardosWorkshop": "leonardos-workshop",
+      "IsaacNewtonsCollege": "great-gate",
+      "AdamSmithsTradingCompany": "trading-house"
+    }
+  }
+}
