@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@5effd094","date":"2026-12-02T13:21:26.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a coast is its own land down to the water, not a dark band (#1514)"],"externalChanges":{}}
+,
 {"version":"0.1.0@8fe5da93","date":"2026-12-02T11:47:16.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 irrigated fields grow crops that suit the land and the climate, from wheat and rice to olives and date palms (#1504)"],"externalChanges":{"models-0ad":{"status":"updated","log":["Wheat, barley and millet (crossed cards of stalks, 12 triangles each), rice shoots, vegetables (a small leafy bush), a vine row (0 A.D.'s hedge, which reads as a trained vine from above), and olive and apple trees for groves and orchards, each its own kind of plant (names.plant: wheat, barley, millet, rice, vegetables, vines, olive, apple)."]}}}
 ,
 {"version":"0.1.0@56d5bedd","date":"2026-12-02T11:32:21.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 roads and railroads go round a mountain's peak rather than over it (#1505)"],"externalChanges":{}}
