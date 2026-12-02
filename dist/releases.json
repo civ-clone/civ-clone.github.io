@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@799c5ffe","date":"2026-12-02T19:01:14.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 whales are seen through the water, and a shoal of fish splashes at the surface (#1518)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c6062db2","date":"2026-12-02T13:44:34.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the sea's foam is a thin line along every shore, and only the land at the water's edge is wet (#1515)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@5effd094","date":"2026-12-02T13:21:26.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a coast is its own land down to the water, not a dark band (#1514)"],"externalChanges":{}}
