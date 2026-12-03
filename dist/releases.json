@@ -1,4 +1,8 @@
 [
+{"version":"0.1.0@217ae3e5","date":"2026-12-03T20:25:37.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 goody huts are overgrown ruins, easier to spot (#1535)"],"externalChanges":{}}
+,
+{"version":"0.1.0@6421e48d","date":"2026-12-03T19:33:52.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 rivers flow, their ripples and white water carried down towards the sea (#1534)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c73f2266","date":"2026-12-03T18:29:25.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a lake is drawn in the same water as rivers and ponds, shelving to a deep middle with a soft shore, and a river fades into it (#1529)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@b2679db8","date":"2026-12-03T14:23:47.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river's mouth opens out into the coast like a trumpet and meets the sea along the shore (#1527)"],"externalChanges":{}}
