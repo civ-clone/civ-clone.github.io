@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@baa411a7","date":"2026-12-03T12:10:40.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 rivers and ponds are silty and shallow at their banks with the sky in them, and a river's mouth fades into the sea (#1524)"],"externalChanges":{}}
+,
 {"version":"0.1.0@3a3eb521","date":"2026-12-03T09:46:03.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a pond's ducks are realistic mallards with the realistic models (#1523)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["feat: a mallard drake for the 3D map's ponds (names.pond), cut flat at the waterline (#74)"]}}}
 ,
 {"version":"0.1.0@0ba63998","date":"2026-12-03T07:22:56.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river on its own is a pond, with reeds, bulrushes and ducks (#1521)"],"externalChanges":{}}
