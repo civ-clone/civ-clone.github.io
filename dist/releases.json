@@ -1,4 +1,8 @@
 [
+{"version":"0.1.0@c73f2266","date":"2026-12-03T18:29:25.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a lake is drawn in the same water as rivers and ponds, shelving to a deep middle with a soft shore, and a river fades into it (#1529)"],"externalChanges":{}}
+,
+{"version":"0.1.0@b2679db8","date":"2026-12-03T14:23:47.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river's mouth opens out into the coast like a trumpet and meets the sea along the shore (#1527)"],"externalChanges":{}}
+,
 {"version":"0.1.0@baa411a7","date":"2026-12-03T12:10:40.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 rivers and ponds are silty and shallow at their banks with the sky in them, and a river's mouth fades into the sea (#1524)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@3a3eb521","date":"2026-12-03T09:46:03.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a pond's ducks are realistic mallards with the realistic models (#1523)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["feat: a mallard drake for the 3D map's ponds (names.pond), cut flat at the waterline (#74)"]}}}
