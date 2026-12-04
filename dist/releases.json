@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@61935749","date":"2026-12-04T21:56:41.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a road beside a river keeps to one bank, and crosses it on a bridge only where it has to (#1553)"],"externalChanges":{}}
+,
 {"version":"0.1.0@7a6465fc","date":"2026-12-04T18:45:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 crops and other plants sway in the wind (#1550)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@4cc6acea","date":"2026-12-04T17:38:30.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a field's ditches are flowing water, fed from a river or the sea beside it (#1547)"],"externalChanges":{}}
