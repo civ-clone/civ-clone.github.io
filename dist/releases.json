@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@3bdd379f","date":"2026-12-04T10:57:41.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 fields are textured along their rows, with furrows, streaks and patches (#1543)"],"externalChanges":{}}
+,
 {"version":"0.1.0@926de18f","date":"2026-12-04T08:58:34.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 irrigated fields are a patchwork of plots, along the contours on a slope (#1539)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@7f2f8e2f","date":"2026-12-03T21:48:02.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river runs out into the sea at its mouth, without sharp edges (#1537)"],"externalChanges":{}}
