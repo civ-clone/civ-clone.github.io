@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e6ee9d68","date":"2026-12-04T23:53:13.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river mouth's water and bed stay the river's where its course dips under the sea's level before the coast (#1559)"],"externalChanges":{}}
+,
 {"version":"0.1.0@7157e52f","date":"2026-12-04T23:21:07.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river's water stops at the coast and takes the sea's colour as it meets it, rather than lying on the sea as a wedge (#1556)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@61935749","date":"2026-12-04T21:56:41.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a road beside a river keeps to one bank, and crosses it on a bridge only where it has to (#1553)"],"externalChanges":{}}
