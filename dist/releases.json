@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@7a6465fc","date":"2026-12-04T18:45:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 crops and other plants sway in the wind (#1550)"],"externalChanges":{}}
+,
 {"version":"0.1.0@4cc6acea","date":"2026-12-04T17:38:30.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a field's ditches are flowing water, fed from a river or the sea beside it (#1547)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@93245c82","date":"2026-12-04T12:27:24.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 irrigated fields run on into their neighbours', their plots lining up across the edge (#1545)"],"externalChanges":{}}
