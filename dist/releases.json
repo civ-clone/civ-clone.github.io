@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@eb15a490","date":"2026-12-05T00:20:47.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 fish and whales on a lake are tinted towards a lake's colour, deeper in its middle (#1562)"],"externalChanges":{}}
+,
 {"version":"0.1.0@5ad5b3bd","date":"2026-12-05T00:12:42.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a bigger lake is deeper in its middle (#1561)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@485a9a23","date":"2026-12-05T00:03:28.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river's water at its mouth catches the sun as the sea does, so the two meet without a seam (#1560)"],"externalChanges":{}}
