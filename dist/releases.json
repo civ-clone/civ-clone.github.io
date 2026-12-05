@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@cc47c551","date":"2026-12-05T14:40:08.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a ruin with a goody hut has a slowly pulsing glow round it (#1569)"],"externalChanges":{}}
+,
 {"version":"0.1.0@0dbd4bf2","date":"2026-12-05T13:14:05.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 hills run in long, low ridges across their squares that wander, branch and now and then break, as Civ1's do (#1558)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@cabe7b0d","date":"2026-12-05T11:17:11.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 irrigated squares' fields are whole plots at their edges, carrying on into fields like their own across them (#1568)"],"externalChanges":{}}
