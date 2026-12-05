@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@af99eeb1","date":"2026-12-05T00:39:38.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a farm's buildings are square with its fields' rows, and rows on a coast stop at the shore (#1564)"],"externalChanges":{}}
+,
 {"version":"0.1.0@e119895c","date":"2026-12-05T00:31:01.000Z","localChanges":["test: a ruin's dry claim and its fallback, on the 3D map (#1563)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@eb15a490","date":"2026-12-05T00:20:47.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 fish and whales on a lake are tinted towards a lake's colour, deeper in its middle (#1562)"],"externalChanges":{}}
