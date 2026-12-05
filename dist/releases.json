@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@cabe7b0d","date":"2026-12-05T11:17:11.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 irrigated squares' fields are whole plots at their edges, carrying on into fields like their own across them (#1568)"],"externalChanges":{}}
+,
 {"version":"0.1.0@eb18b273","date":"2026-12-05T01:17:23.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 where a mountain's roads meet beside its peak is worked out in half the time, and a railroad's sleepers lie evenly along its bends (#1567)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@e6b1aa5e","date":"2026-12-05T01:05:51.000Z","localChanges":["test: a river mouth's share of the land up its square, a pond's none, and where hidden rivers meet the sea, on the 3D map (#1566)"],"externalChanges":{}}
