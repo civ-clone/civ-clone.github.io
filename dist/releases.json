@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ddbc7af5","date":"2026-12-05T23:06:05.000Z","localChanges":["chore: the 3D map and the test suites that take in none of the engine are built without keeping names, so they run faster (#1602)"],"externalChanges":{}}
+,
 {"version":"0.1.0@851baab6","date":"2026-12-05T22:54:06.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a map with a great clump of river squares no longer stalls while it counts how much water runs through each (#1601)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@894ad483","date":"2026-12-05T22:37:36.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 roads beside a river meet where none has to cross its water to reach its bank (#1598)"],"externalChanges":{}}
