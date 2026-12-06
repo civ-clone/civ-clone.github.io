@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@beae94e4","date":"2026-12-06T22:50:31.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a lighthouse stands on a city's docks (#1654)"],"externalChanges":{}}
+,
 {"version":"0.1.0@662d8675","date":"2026-12-06T22:42:47.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a city's barracks, courthouse and bank stand among its houses (#1651)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@d4b55286","date":"2026-12-06T21:40:16.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a city's aqueduct runs to it on arches from a spring in the hills, or a river (#1645)"],"externalChanges":{}}
