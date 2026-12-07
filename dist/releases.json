@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@3feb0658","date":"2026-12-07T16:27:17.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a road built into a city moves as few of its landmarks as it can (#1688)"],"externalChanges":{}}
+,
 {"version":"0.1.0@37d5da28","date":"2026-12-07T14:15:16.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a coastal city on Hills or Mountains has its harbour cut into the slope, so it has docks (#1681)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@5e746643","date":"2026-12-07T14:03:04.000Z","localChanges":["chore: the Science report reads your research as it opens, as it did before (#1683)"],"externalChanges":{}}
