@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@768ea7cc","date":"2026-12-07T10:21:24.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a destroyed city leaves rubble, which breaks down over the next 10 to 20 turns until it's gone (#1669)"],"externalChanges":{}}
+,
 {"version":"0.1.0@dca683b8","date":"2026-12-07T08:44:31.000Z","localChanges":["test: the 3D map's city walls are checked on slopes and shores every way round, and on the diamond grid (closes #1439) (#1667)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@f56737b7","date":"2026-12-07T08:21:22.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a city of size 10 or more lines the roads two squares out with houses (#1664)"],"externalChanges":{}}
