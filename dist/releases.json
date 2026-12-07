@@ -1,4 +1,8 @@
 [
+{"version":"0.1.0@308b185c","date":"2026-12-07T20:28:19.000Z","localChanges":["test: the 3D map's sprawl suite finishes in a third of the time, so a deploy no longer times out on it (#1696)"],"externalChanges":{}}
+,
+{"version":"0.1.0@942ab9b3","date":"2026-12-07T18:14:14.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the new interface's city screen opens onto the map, which shows the city and the squares it works (#1693)"],"externalChanges":{}}
+,
 {"version":"0.1.0@3feb0658","date":"2026-12-07T16:27:17.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a road built into a city moves as few of its landmarks as it can (#1688)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@37d5da28","date":"2026-12-07T14:15:16.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a coastal city on Hills or Mountains has its harbour cut into the slope, so it has docks (#1681)"],"externalChanges":{}}
