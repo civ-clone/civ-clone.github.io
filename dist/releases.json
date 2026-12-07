@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@4c123eff","date":"2026-12-07T07:50:02.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a city the land hides from the camera has its banner faded (#1661)"],"externalChanges":{}}
+,
 {"version":"0.1.0@cc678c6b","date":"2026-12-07T00:21:10.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a city's barracks fly its owner's colours (#1660)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@f40d65f5","date":"2026-12-07T00:12:08.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 each civilization's cities are built in its own tradition before the industrial age (#1659)"],"externalChanges":{}}
