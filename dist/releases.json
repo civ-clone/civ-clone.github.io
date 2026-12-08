@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@f618ed5c","date":"2026-12-08T18:05:36.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 Options has how much detail the map draws, Low, Medium or High, for machines that can't keep up (#1783)"],"externalChanges":{}}
+,
 {"version":"0.1.0@b23aa7be","date":"2026-12-08T17:20:29.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the units and cities to draw are found without going through every part of each one every frame (#1779)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@4db3bfa1","date":"2026-12-08T16:59:12.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 units and cities standing still aren't worked out again every frame, so a late game zoomed right out is smoother (#1778)"],"externalChanges":{}}
