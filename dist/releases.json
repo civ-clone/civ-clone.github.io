@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@31f68cd6","date":"2026-12-08T04:35:50.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a small rioting capital whose landmarks stand behind its plaza burns to one side of them (#1740)"],"externalChanges":{}}
+,
 {"version":"0.1.0@111ef903","date":"2026-12-08T04:23:05.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the land under a city lost in a battle stays as it was till the blow falls (#1739)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@563759d7","date":"2026-12-08T04:11:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a fortress's gate towers no longer stand in a river that leaves the way its road does (#1737)"],"externalChanges":{}}
