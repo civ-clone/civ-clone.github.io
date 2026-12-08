@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@563759d7","date":"2026-12-08T04:11:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a fortress's gate towers no longer stand in a river that leaves the way its road does (#1737)"],"externalChanges":{}}
+,
 {"version":"0.1.0@e5d78c63","date":"2026-12-08T03:59:45.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a battle that reshapes the land under a city has the banners read the land again (#1735)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@953ba4fe","date":"2026-12-08T03:47:41.000Z","localChanges":["When watching a game and changing whose view you're watching, the map's tooltips now say which of that player's cities works a square, and a click on their units offers them, rather than the first player's you watched (closes #1239)."],"externalChanges":{}}
