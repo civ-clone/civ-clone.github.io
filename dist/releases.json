@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@aca32278","date":"2026-12-08T12:37:46.000Z","localChanges":["On Chieftain, a computer player's advance is no longer held back because a civilization that has been destroyed never learned it (closes #1672).","On Chieftain, your research towards the next Future Technology now counts double once you have discovered one, as it does for any advance that is already known (closes #1674)."],"externalChanges":{"civ1-science":{"status":"updated","log":["On Chieftain, an advance is no longer held back because of a civilization that has been destroyed (civ-clone/web-renderer#1672).","Future Technology is no longer held back on Chieftain for want of another civilization knowing it (civ-clone/web-renderer#1674)."]}}}
+,
 {"version":"0.1.0@9a2cafca","date":"2026-12-08T11:39:37.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 land never explored takes far less to draw (#1757)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@fd8d85d3","date":"2026-12-08T08:53:10.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 G shows or hides the grid's lines (#1753)"],"externalChanges":{}}
