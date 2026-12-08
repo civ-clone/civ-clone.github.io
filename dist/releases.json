@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@b7316bce","date":"2026-12-08T00:33:39.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a river rises from a spring, a small pool at its head (#1719)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c51ebc7c","date":"2026-12-08T00:29:17.000Z","localChanges":["A loading bar now shows while a saved game is loaded, a new world is built or artwork is fetched, when that takes more than a moment, filling up where there is something to count (#1715)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@473ed8b6","date":"2026-12-08T00:25:10.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a rioting city's flames flicker (#1718)"],"externalChanges":{}}
