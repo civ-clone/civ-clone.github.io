@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@c51ebc7c","date":"2026-12-08T00:29:17.000Z","localChanges":["A loading bar now shows while a saved game is loaded, a new world is built or artwork is fetched, when that takes more than a moment, filling up where there is something to count (#1715)."],"externalChanges":{}}
+,
 {"version":"0.1.0@473ed8b6","date":"2026-12-08T00:25:10.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a rioting city's flames flicker (#1718)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@80519cb7","date":"2026-12-07T23:52:37.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a rioting city's fires are tongues of flame that glow, not cones (#1714)"],"externalChanges":{}}
