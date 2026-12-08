@@ -1,4 +1,8 @@
 [
+{"version":"0.1.0@cd47b507","date":"2026-12-08T22:07:12.000Z","localChanges":["docs: the 3D map has no ambient occlusion, as tried and decided (#1792)"],"externalChanges":{}}
+,
+{"version":"0.1.0@7179b6e0","date":"2026-12-08T21:51:15.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 Options has how the map's colours are drawn, Neutral, Filmic or Soft (#1791)"],"externalChanges":{}}
+,
 {"version":"0.1.0@5cd742b0","date":"2026-12-08T21:23:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the map's colours are truer to its art, and the sea lighter (#1787)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@b98a62bd","date":"2026-12-08T20:37:27.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 shadows' edges keep still as the view moves, not crawling (#1786)"],"externalChanges":{}}
