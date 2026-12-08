@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@9d9cb58d","date":"2026-12-08T14:01:27.000Z","localChanges":["Behind the scenes: the arena that pits two versions of the computer players against each other runs again, each side under its own rules."],"externalChanges":{}}
+,
 {"version":"0.1.0@10dd8536","date":"2026-12-08T13:43:39.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 units too small on the screen to make out aren't drawn, only their flags and labels (#1768)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@e1ad37ec","date":"2026-12-08T13:30:33.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 plants, units and cities too small on the screen for their shadows to be seen cast none (#1766)"],"externalChanges":{}}
