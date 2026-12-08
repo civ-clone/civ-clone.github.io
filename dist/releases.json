@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@adc2bd9f","date":"2026-12-08T02:57:13.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the wheel over a city screen's view of the map zooms it (#1728)"],"externalChanges":{}}
+,
 {"version":"0.1.0@3837c704","date":"2026-12-08T02:42:46.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 t hides the unit awaiting orders with the rest, and its mark on the minimap blinks with it (#1726)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@621738ea","date":"2026-12-08T02:26:35.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the land at the edge of what's been seen keeps its rock and snow as it slopes under the cloud, with no dark strip beside it (#1724)"],"externalChanges":{}}
