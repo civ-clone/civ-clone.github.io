@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@953ba4fe","date":"2026-12-08T03:47:41.000Z","localChanges":["When watching a game and changing whose view you're watching, the map's tooltips now say which of that player's cities works a square, and a click on their units offers them, rather than the first player's you watched (closes #1239)."],"externalChanges":{}}
+,
 {"version":"0.1.0@3097d49c","date":"2026-12-08T03:40:05.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 units idle again as soon as their moves are turned back on, or less motion is no longer asked for (#1732)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@e54bdb4f","date":"2026-12-08T03:31:28.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 no lily pads float at the edge of what's been seen, where a swamp's water isn't drawn (#1731)"],"externalChanges":{}}
