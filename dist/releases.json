@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@fd8d85d3","date":"2026-12-08T08:53:10.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 G shows or hides the grid's lines (#1753)"],"externalChanges":{}}
+,
 {"version":"0.1.0@8b5c1284","date":"2026-12-08T08:27:39.000Z","localChanges":["The page no longer shows scrollbars along its right and bottom edges where the browser always shows them, so the game fills the whole window and the menu button isn't cut off (closes #1315).","Under the classic interface, the Game menu's rows scroll within it where the window is too short to show them all."],"externalChanges":{}}
 ,
 {"version":"0.1.0@47557dfe","date":"2026-12-08T08:09:37.000Z","localChanges":["test: a civil war in your own empire is checked on the page as your game shows it (#1751)"],"externalChanges":{}}
