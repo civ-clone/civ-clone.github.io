@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@621738ea","date":"2026-12-08T02:26:35.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the land at the edge of what's been seen keeps its rock and snow as it slopes under the cloud, with no dark strip beside it (#1724)"],"externalChanges":{}}
+,
 {"version":"0.1.0@521aedd0","date":"2026-12-08T01:38:11.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 a road or railroad crosses a swamp's pool on a low causeway (#1722)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@1376a387","date":"2026-12-08T01:33:21.000Z","localChanges":["After you import a game's files, what they add is used straight away, without the page reloading (#673)."],"externalChanges":{}}
