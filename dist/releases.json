@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@5cd742b0","date":"2026-12-08T21:23:54.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the map's colours are truer to its art, and the sea lighter (#1787)"],"externalChanges":{}}
+,
 {"version":"0.1.0@b98a62bd","date":"2026-12-08T20:37:27.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 shadows' edges keep still as the view moves, not crawling (#1786)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@957fbbdf","date":"2026-12-08T20:30:34.000Z","localChanges":["When a game gives your civilization advances as it starts, to make up for a poor start, you are no longer told \"Advance discovered!\" for each of them before your first turn."],"externalChanges":{}}
