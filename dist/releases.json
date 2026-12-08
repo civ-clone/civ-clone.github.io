@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@b19f30be","date":"2026-12-08T14:46:39.000Z","localChanges":["A computer player's idle Settlers no longer join a city that would run short of food with one more citizen: they pass it for one that can feed them, or wait (closes #1015)."],"externalChanges":{"simple-ai-client":{"status":"updated","log":["A computer player's idle Settlers no longer join a city that would run short of food with one more citizen: they pass it for one that can feed them, or wait (civ-clone/web-renderer#1015)."]}}}
+,
 {"version":"0.1.0@b3f56aba","date":"2026-12-08T14:41:59.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the land is drawn with a quarter of its triangles when zoomed right out (#1772)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@d75a8871","date":"2026-12-08T14:12:39.000Z","localChanges":["Behind the scenes: a test for a computer player with no city that is defeated by the peace it makes on Chieftain, checking its meeting and its turn end cleanly (closes #1686)."],"externalChanges":{}}
