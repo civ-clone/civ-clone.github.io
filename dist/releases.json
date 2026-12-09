@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@5385147c","date":"2026-12-09T22:05:27.000Z","localChanges":["chore: the city screen takes sections a game's plugins add (#166) (#1867)"],"externalChanges":{}}
+,
 {"version":"0.1.0@8559e2c7","date":"2026-12-09T21:20:42.000Z","localChanges":["chore: the top bar's stats are a registry a game's plugins can add to (#166) (#1866)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@18ba94b8","date":"2026-12-09T20:45:19.000Z","localChanges":["chore: the reports, their Game menu items and their keys are a registry a game's plugins can add to (#166) (#1865)"],"externalChanges":{}}
