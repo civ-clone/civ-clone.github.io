@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ff7f439f","date":"2026-12-09T14:38:33.000Z","localChanges":["A unit sent to a square further on no longer takes an empty city on its way there: it stops beside it, so the talks with its owner come first (closes #1804).","When one of your units meets another civilization and talks begin, an order you send another unit meanwhile now waits until the talks are over, as it already did for talks at the start of a turn."],"externalChanges":{"base-unit-action-goto":{"status":"updated","log":["A unit sent somewhere no longer takes an empty city that lies on its route: it stops beside it, so it isn't taken before any talks (civ-clone/web-renderer#1804)."]}}}
+,
 {"version":"0.1.0@5cea027d","date":"2026-12-09T14:33:27.000Z","localChanges":["Choosing something else for a city to build now takes off its production lock, as it already takes the city off Auto. Confirming what it's already building leaves the lock on, and the lock's tooltip now says what it does: when the city runs out of things to build, it starts the last thing it finished again, if it's a unit it can still build (closes #1833)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@e32ce417","date":"2026-12-09T14:24:49.000Z","localChanges":["docs: how network play between browsers connects, a room joined from a link, is written up (#162) (#1755)"],"externalChanges":{}}
