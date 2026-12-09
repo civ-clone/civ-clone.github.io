@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@90a93b06","date":"2026-12-09T23:12:02.000Z","localChanges":["chore: a game's plugins can bring sprites for the packs, and a unit with no picture is drawn as a marker (#1822) (#1871)"],"externalChanges":{}}
+,
 {"version":"0.1.0@537b76d5","date":"2026-12-09T23:02:17.000Z","localChanges":["chore: a game's plugins can add Civilopedia pages, concepts and kinds of their own (#1821) (#1870)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@ada8fc16","date":"2026-12-09T22:37:37.000Z","localChanges":["chore: yields a game's plugins add are shown in the city screen, on the map and in the top bar (#1820) (#1869)"],"externalChanges":{}}
