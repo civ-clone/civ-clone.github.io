@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e32ce417","date":"2026-12-09T14:24:49.000Z","localChanges":["docs: how network play between browsers connects, a room joined from a link, is written up (#162) (#1755)"],"externalChanges":{}}
+,
 {"version":"0.1.0@a7c4ff87","date":"2026-12-09T14:20:15.000Z","localChanges":["docs: a design for plugins that add a whole mechanic, with Religion as the first (#1825) (#1829)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@9be59cec","date":"2026-12-09T13:33:00.000Z","localChanges":["In a city that's building a unit, you can now lock its production with the padlock beside Auto, or by pressing L. Each time the unit is finished, the city starts another without asking, so it can keep turning out Tanks in wartime without your going back to it. Locking takes the city off Auto, and a lock marker shows beside what it's building (closes #1815).","When a city carries on building Settlers, Diplomats or Caravans, you're now told so, as each Settlers costs the city a citizen. Repeated military units stay quiet (#1826)."],"externalChanges":{}}
