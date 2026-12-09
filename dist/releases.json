@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@badb3438","date":"2026-12-09T12:48:06.000Z","localChanges":["chore: work towards network play, not offered yet: under ?p2p=1 a game has a link to send, and whoever opens it plays in a computer player's place from their own browser (#162) (#1798)"],"externalChanges":{}}
+,
 {"version":"0.1.0@6ba64213","date":"2026-12-09T12:30:36.000Z","localChanges":["You can now play on a 3D map: choose 3D under Map in Options. It shows the same game on land you can turn and tilt, with units that walk, sail and fight, and cities that grow from huts to towers. It needs a browser with WebGL 2, and the 2D map is still there as it was.","Changing the map during a game reloads the page and carries on with the game on the other map. If you change it while you're waiting for your turn, or watching a game, it changes the next time the page loads.","Options is now in tabs, so what you're looking for is easier to find: Game, Map, Interface and Sound, and 3D map when you're playing on the 3D map.","The unit awaiting orders now has a ring round its square and blinks, in every theme, unless you choose otherwise under Unit awaiting orders in Options."],"externalChanges":{}}
 ,
 {"version":"0.1.0@2b3f5038","date":"2026-12-09T12:25:35.000Z","localChanges":["test: first contact on a GoTo waits for talks to be held, not a fixed time (#1827)"],"externalChanges":{}}
