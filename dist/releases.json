@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@055fbd08","date":"2026-12-09T07:42:16.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the realistic units and Wonders take less to download and much less of the graphics card's memory, looking the same (#1807)"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["Every model's baked texture halved (1024 px to 512, 512 to 256), with its owner's colour and any prop texture over 256 px, by tools/halve.py, run once (closes #10)."]},"models-realistic-cc0":{"status":"updated","log":["Every model's baked texture halved (1024 px to 512, 512 to 256), with its owner's colour and any prop texture over 256 px, by tools/halve.py, run once (closes #8)."]}}}
+,
 {"version":"0.1.0@9868168a","date":"2026-12-09T07:31:28.000Z","localChanges":["While pollution is warming the world, a sun beside your research shows how near it is to warming, in four stages, as the original's status window did (closes #365)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@a89b186f","date":"2026-12-09T00:38:43.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 the map moves more smoothly while a large stretch of land is being drawn (#1803)"],"externalChanges":{}}
