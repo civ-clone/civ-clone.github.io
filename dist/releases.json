@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ada8fc16","date":"2026-12-09T22:37:37.000Z","localChanges":["chore: yields a game's plugins add are shown in the city screen, on the map and in the top bar (#1820) (#1869)"],"externalChanges":{}}
+,
 {"version":"0.1.0@d8be4089","date":"2026-12-09T22:18:23.000Z","localChanges":["chore: the 2D map takes layers a game's plugins add (#166) (#1868)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@5385147c","date":"2026-12-09T22:05:27.000Z","localChanges":["chore: the city screen takes sections a game's plugins add (#166) (#1867)"],"externalChanges":{}}
