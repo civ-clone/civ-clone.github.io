@@ -65,6 +65,33 @@
       }
     },
     {
+      "work": "Walking stick",
+      "author": "Virtual Museums of Małopolska (District Museum in Tarnów, MT-E/3569)",
+      "url": "https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712",
+      "licence": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "work": "ancient biblical/talmudic person",
+      "author": "menlewis",
+      "url": "https://sketchfab.com/3d-models/ancient-biblicaltalmudic-person-36fae3f083a842fab1c5580f18004a90",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "work": "Base Male Body",
+      "author": "MikeMoore",
+      "url": "https://sketchfab.com/3d-models/base-male-body-10d68a40e4684c7289354a56e5ef1675",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
       "work": "BTR 80",
       "author": "Brout",
       "url": "https://sketchfab.com/3d-models/btr-80-004c8509eb1e4aad8093eba9b4707e79",
@@ -362,6 +389,15 @@
       }
     },
     {
+      "work": "Stonehenge England - VR",
+      "author": "Graphic solutions",
+      "url": "https://sketchfab.com/3d-models/stonehenge-england-vr-7e7febabef2045a68755cc39c8c7c91f",
+      "licence": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
       "work": "Realistic Wheat",
       "author": "Graphetta",
       "url": "https://sketchfab.com/3d-models/realistic-wheat-50270968690441d3ad9d2a8924c7338b",
@@ -437,7 +473,7 @@
   "scale": 0.093333,
   "models": {
     "diplomat": {
-      "file": "realistic-by.c5b858d0fc1b.diplomat.glb",
+      "file": "realistic-by.063ceb9db05b.diplomat.glb",
       "sha256": "56d73e55c201f8c27543ab5b01c0e3c3f58e66bd1685b3ef7968ae93749902ae",
       "extent": {
         "across": [
@@ -458,7 +494,7 @@
       "made": "simplified; frozen in the first frame of its idle; the top hat put on his head; the owner's colour on the jacket and tie"
     },
     "paratrooper": {
-      "file": "realistic-by.c5b858d0fc1b.paratrooper.glb",
+      "file": "realistic-by.063ceb9db05b.paratrooper.glb",
       "scale": 0.045,
       "sha256": "4ae3bb5e262f110d6a744ee8fb3f28b5f366619ebd5d196f22f6bf451b422aae",
       "extent": {
@@ -479,7 +515,7 @@
       ],
       "made": "generated soldier, rewrapped; the parachute, simplified, over him; the owner's colour on the parachute; posed, his right hand on the SMG slung at his hip and his left on his riser",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.paratrooper.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.paratrooper.rigged.glb",
         "sha256": "ec61043f2b0b352e36d155ad6a544aa85939ed4bba22d51745ccc895f25776cc",
         "clips": {
           "idle": "idle",
@@ -509,7 +545,7 @@
       }
     },
     "fanatic": {
-      "file": "realistic-by.c5b858d0fc1b.fanatic.glb",
+      "file": "realistic-by.063ceb9db05b.fanatic.glb",
       "sha256": "2974c9813cff077b911fd560fc58168f8f8fc8c20055ab96363d6f9c5525de8b",
       "extent": {
         "across": [
@@ -529,7 +565,7 @@
       ],
       "made": "simplified; the torch, simplified, put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the torch held upright, the left at his side",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.fanatic.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.fanatic.rigged.glb",
         "sha256": "cea8e596f0f3d1f989bd80568fc05bcf261398a59cb002623675165de9cba3ba",
         "clips": {
           "idle": "idle",
@@ -542,8 +578,68 @@
         }
       }
     },
+    "missionary": {
+      "file": "realistic-by.063ceb9db05b.missionary.glb",
+      "sha256": "8c172de05a7ea69d650dda336221c682b207bc97d0ba65c306075002cd9689ef",
+      "extent": {
+        "across": [
+          -0.356,
+          0.356
+        ],
+        "along": [
+          -0.273,
+          0.395
+        ],
+        "height": 1.8
+      },
+      "triangles": 1949,
+      "from": [
+        "https://sketchfab.com/3d-models/mendicant-monk-low-poly-36e72d20f4354cdc8de26c4aa8ef00bb",
+        "https://sketchfab.com/3d-models/walking-stick-ba1bb103656b455194e059b91012d712"
+      ],
+      "made": "simplified; the little cross on his chest dropped; a walking stick put in his right hand; the owner's colour on the robe; posed, his hands curled, the right a fist round the stick, its foot on the ground, the left at his side",
+      "rigged": {
+        "file": "realistic-by.063ceb9db05b.missionary.rigged.glb",
+        "sha256": "47f532fb88c58fbdf9ee1328fff5da9e41c0ec702941cd64f7a24eb95d9739d4",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die"
+        }
+      }
+    },
+    "great-prophet": {
+      "file": "realistic-by.063ceb9db05b.great-prophet.glb",
+      "sha256": "0d73f55618bf7a7b732791318de6d416e648b96679dc55d90f94f68bc2a66cb8",
+      "extent": {
+        "across": [
+          -0.358,
+          0.358
+        ],
+        "along": [
+          -0.163,
+          0.163
+        ],
+        "height": 1.8
+      },
+      "triangles": 1800,
+      "from": [
+        "https://sketchfab.com/3d-models/ancient-biblicaltalmudic-person-36fae3f083a842fab1c5580f18004a90",
+        "https://sketchfab.com/3d-models/base-male-body-10d68a40e4684c7289354a56e5ef1675"
+      ],
+      "made": "rewrapped and simplified; the owner's colour on the robe; posed, his arms at his sides, his hands curled",
+      "rigged": {
+        "file": "realistic-by.063ceb9db05b.great-prophet.rigged.glb",
+        "sha256": "55d0a5c36e4ef3e67e29c30f080ed7cbcb8e4693dc473cd08109c7e4910ddff2",
+        "clips": {
+          "idle": "idle",
+          "move": "move",
+          "die": "die"
+        }
+      }
+    },
     "mech-inf": {
-      "file": "realistic-by.c5b858d0fc1b.mech-inf.glb",
+      "file": "realistic-by.063ceb9db05b.mech-inf.glb",
       "scale": 0.02987,
       "sha256": "ff233a9fb818c2a3dce5581db7cf38b660bd2c9e6121a27c62831c6f24d94053",
       "extent": {
@@ -564,7 +660,7 @@
       "made": "simplified; the owner's colour on the hull"
     },
     "cannon": {
-      "file": "realistic-by.c5b858d0fc1b.cannon.glb",
+      "file": "realistic-by.063ceb9db05b.cannon.glb",
       "scale": 0.04,
       "sha256": "b5fce826978971f66f722ca721490e695a4a4665d73fe15d3a94d114df64535a",
       "extent": {
@@ -585,7 +681,7 @@
       "made": "simplified; the owner's colour on the carriage and wheels"
     },
     "artillery": {
-      "file": "realistic-by.c5b858d0fc1b.artillery.glb",
+      "file": "realistic-by.063ceb9db05b.artillery.glb",
       "scale": 0.04,
       "sha256": "92b95cf3603c5183544d77f93c9797089780869893815fdc3e15f4bd051190cf",
       "extent": {
@@ -606,7 +702,7 @@
       "made": "the second gun in the file left out; simplified; the owner's colour on the gun's paint"
     },
     "howitzer": {
-      "file": "realistic-by.c5b858d0fc1b.howitzer.glb",
+      "file": "realistic-by.063ceb9db05b.howitzer.glb",
       "scale": 0.0225,
       "sha256": "a38c51bfd9604c77966162022586f56c4c8369f7c339bf16aaeff232e1959b7e",
       "extent": {
@@ -627,7 +723,7 @@
       "made": "simplified; the owner's colour on the gun's paint"
     },
     "tank": {
-      "file": "realistic-by.c5b858d0fc1b.tank.glb",
+      "file": "realistic-by.063ceb9db05b.tank.glb",
       "scale": 0.038983,
       "sha256": "b18712ba36fbaf5313832d2a165c420d35778a1c394f3c53765b6d1791e15925",
       "extent": {
@@ -648,7 +744,7 @@
       "made": "rebaked; the owner's colour on the upper hull and turret"
     },
     "freight": {
-      "file": "realistic-by.c5b858d0fc1b.freight.glb",
+      "file": "realistic-by.063ceb9db05b.freight.glb",
       "scale": 0.031081,
       "sha256": "49873b0f26b248bfbd072d134451390d039b6422e4fd147b45ed1651dc4fec86",
       "extent": {
@@ -669,7 +765,7 @@
       "made": "simplified; the owner's colour on the canvas cover"
     },
     "nuclear": {
-      "file": "realistic-by.c5b858d0fc1b.nuclear.glb",
+      "file": "realistic-by.063ceb9db05b.nuclear.glb",
       "scale": 0.006471,
       "sha256": "e17115c29da5518ee220cef221c8561d47ab31c71b3f1a638e16355fdd743d52",
       "extent": {
@@ -690,7 +786,7 @@
       "made": "simplified; stands upright; the owner's colour on the green bands"
     },
     "cruise-missile": {
-      "file": "realistic-by.c5b858d0fc1b.cruise-missile.glb",
+      "file": "realistic-by.063ceb9db05b.cruise-missile.glb",
       "scale": 0.019277,
       "sha256": "416e420f31562306441dd854665b1b1c684f6802c4993c0d3267e8ffa2e43623",
       "extent": {
@@ -711,7 +807,7 @@
       "made": "simplified; the owner's colour on the wings"
     },
     "fighter": {
-      "file": "realistic-by.c5b858d0fc1b.fighter.glb",
+      "file": "realistic-by.063ceb9db05b.fighter.glb",
       "scale": 0.016176,
       "sha256": "0ec6d997beeedb1a86222cdcb4bf7028b460e959a27afdb4bdb403956789d691",
       "extent": {
@@ -736,7 +832,7 @@
       ]
     },
     "helicopter": {
-      "file": "realistic-by.c5b858d0fc1b.helicopter.glb",
+      "file": "realistic-by.063ceb9db05b.helicopter.glb",
       "scale": 0.011429,
       "sha256": "25bbe5dfa1095fce74f9df2312618a65a6e58e5efead6391d88a67046b77948a",
       "extent": {
@@ -760,7 +856,7 @@
       ]
     },
     "stealth-fighter": {
-      "file": "realistic-by.c5b858d0fc1b.stealth-fighter.glb",
+      "file": "realistic-by.063ceb9db05b.stealth-fighter.glb",
       "scale": 0.0085,
       "sha256": "83b9be8093f05012d55749435d90124338a01bffdecf08765b2e43b7beb7451b",
       "extent": {
@@ -781,7 +877,7 @@
       "made": "rebaked; the owner's colour on the wingtips"
     },
     "galleon": {
-      "file": "realistic-by.c5b858d0fc1b.galleon.glb",
+      "file": "realistic-by.063ceb9db05b.galleon.glb",
       "scale": 0.00825,
       "sha256": "f9ee36bddc7cb4a800022773e01155bb8b7e4110f932ac64490b441ee1e7c578",
       "extent": {
@@ -803,7 +899,7 @@
       "made": "simplified; the owner's colour on a band along the hull"
     },
     "destroyer": {
-      "file": "realistic-by.c5b858d0fc1b.destroyer.glb",
+      "file": "realistic-by.063ceb9db05b.destroyer.glb",
       "scale": 0.003423,
       "sha256": "d511e8555b4eea49dd7115047cdb8c089c80954a845d2120e7d8fff4e2d0e619",
       "extent": {
@@ -825,7 +921,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "cruiser": {
-      "file": "realistic-by.c5b858d0fc1b.cruiser.glb",
+      "file": "realistic-by.063ceb9db05b.cruiser.glb",
       "scale": 0.002204,
       "sha256": "99ac0be494fca9358be32326baa0b538bd27ce22da5ab15de06a418008b7fc30",
       "extent": {
@@ -847,7 +943,7 @@
       "made": "simplified; the owner's colour on a band along the hull"
     },
     "missile-cruiser": {
-      "file": "realistic-by.c5b858d0fc1b.missile-cruiser.glb",
+      "file": "realistic-by.063ceb9db05b.missile-cruiser.glb",
       "scale": 0.002662,
       "sha256": "c8bb911d61f738e5829c0ea28733db253b15753443d166e88bf4843868b45873",
       "extent": {
@@ -869,7 +965,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "battleship": {
-      "file": "realistic-by.c5b858d0fc1b.battleship.glb",
+      "file": "realistic-by.063ceb9db05b.battleship.glb",
       "scale": 0.001673,
       "sha256": "d163ddd273c0a99a0f91bb31bc8b0b90e70f0d39bfea2a1e24c815d33c487e88",
       "extent": {
@@ -891,7 +987,7 @@
       "made": "rewrapped; the owner's colour on a band along the hull"
     },
     "submarine": {
-      "file": "realistic-by.c5b858d0fc1b.submarine.glb",
+      "file": "realistic-by.063ceb9db05b.submarine.glb",
       "scale": 0.005357,
       "sha256": "c1a260857e1c56bf7024775518fb4587c6fdebc308a557009f2dca3afd1b0bd0",
       "extent": {
@@ -913,7 +1009,7 @@
       "made": "simplified; the owner's colour on the conning tower"
     },
     "carrier": {
-      "file": "realistic-by.c5b858d0fc1b.carrier.glb",
+      "file": "realistic-by.063ceb9db05b.carrier.glb",
       "scale": 0.001351,
       "sha256": "d6ed6ec12acd9735e8a646dfdd1f1abd1767db39e387d39cadc1ce9e6c5afb38",
       "extent": {
@@ -935,7 +1031,7 @@
       "made": "rebaked; the owner's colour on a band along the hull, and the island"
     },
     "elephant": {
-      "file": "realistic-by.c5b858d0fc1b.elephant.glb",
+      "file": "realistic-by.063ceb9db05b.elephant.glb",
       "sha256": "6c364a0af72d26485fea5d5a3ad15042f477a8a386844cecf66484044dd85d50",
       "extent": {
         "across": [
@@ -954,7 +1050,7 @@
       ],
       "made": "simplified; standing as its idle clip begins",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.elephant.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.elephant.rigged.glb",
         "sha256": "8564460bf6daeaa511d11b711a536659dfe75ba4005ab3c014ede558f7ce97f9",
         "clips": {
           "idle": "idle"
@@ -962,7 +1058,7 @@
       }
     },
     "elk": {
-      "file": "realistic-by.c5b858d0fc1b.elk.glb",
+      "file": "realistic-by.063ceb9db05b.elk.glb",
       "sha256": "c63f5a1583a0fc41ccfd441aeaf6445c98300344f1c0a7268bc9e787a9a2babe",
       "extent": {
         "across": [
@@ -981,7 +1077,7 @@
       ],
       "made": "rewrapped; standing as its grazing begins",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.elk.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.elk.rigged.glb",
         "sha256": "dff4e25e3c969b235fbc198dcab5388c5809869095c232383a521b37e1f7d846",
         "clips": {
           "idle": "idle"
@@ -989,7 +1085,7 @@
       }
     },
     "seal": {
-      "file": "realistic-by.c5b858d0fc1b.seal.glb",
+      "file": "realistic-by.063ceb9db05b.seal.glb",
       "sha256": "131b2491e79c2a2ac32283fbdd38ef18197894227d53008fe7201d7482213d3e",
       "extent": {
         "across": [
@@ -1009,7 +1105,7 @@
       "made": "simplified"
     },
     "pheasant": {
-      "file": "realistic-by.c5b858d0fc1b.pheasant.glb",
+      "file": "realistic-by.063ceb9db05b.pheasant.glb",
       "sha256": "9a8e1220ee3ec1a9c6c3aad281ede887f24fa49598f4fe85c3d19a405d7c2967",
       "extent": {
         "across": [
@@ -1028,7 +1124,7 @@
       ],
       "made": "simplified; standing as its walk begins",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.pheasant.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.pheasant.rigged.glb",
         "sha256": "b99b66095ae464aa147775a3c80622f9e1441bf04773459fe5a3816892c2c87c",
         "clips": {
           "idle": "idle"
@@ -1036,7 +1132,7 @@
       }
     },
     "blue-whale": {
-      "file": "realistic-by.c5b858d0fc1b.blue-whale.glb",
+      "file": "realistic-by.063ceb9db05b.blue-whale.glb",
       "sha256": "33414a356b99c1a3a28e9e0ff8a1317906778adbb2dd677f15a6f8725882ad56",
       "extent": {
         "across": [
@@ -1056,7 +1152,7 @@
       ],
       "made": "simplified; swimming as its swim begins",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.blue-whale.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.blue-whale.rigged.glb",
         "sha256": "1aacc53a9f2aca9f7a40ef5578e0c63e0c7a9280f01a17da666bc620e09a5906",
         "clips": {
           "idle": "idle"
@@ -1064,7 +1160,7 @@
       }
     },
     "pyramids": {
-      "file": "realistic-by.c5b858d0fc1b.pyramids.glb",
+      "file": "realistic-by.063ceb9db05b.pyramids.glb",
       "sha256": "e34db8c9226e83eb803bd66e89f437f8347b3e6a838d7f54a88a0bfc5a340d4b",
       "extent": {
         "across": [
@@ -1084,7 +1180,7 @@
       "made": "rewrapped and simplified"
     },
     "liberty": {
-      "file": "realistic-by.c5b858d0fc1b.liberty.glb",
+      "file": "realistic-by.063ceb9db05b.liberty.glb",
       "sha256": "80b55ee735867fb0fd3e0e2b3d030a9f1367af36b0604a7adc6e91df84fda7f3",
       "extent": {
         "across": [
@@ -1104,7 +1200,7 @@
       "made": "simplified"
     },
     "globe-theatre": {
-      "file": "realistic-by.c5b858d0fc1b.globe-theatre.glb",
+      "file": "realistic-by.063ceb9db05b.globe-theatre.glb",
       "sha256": "114fd1f15e38c8f20a2d31246a98addbfbfe525b36f74e687e9292b726b2e868",
       "extent": {
         "across": [
@@ -1124,7 +1220,7 @@
       "made": "rewrapped and simplified"
     },
     "capitol": {
-      "file": "realistic-by.c5b858d0fc1b.capitol.glb",
+      "file": "realistic-by.063ceb9db05b.capitol.glb",
       "sha256": "140283a07eaa8fb2afdf60ec09a986ba9882b664ffcab9dd2bb9e337217a723d",
       "extent": {
         "across": [
@@ -1144,7 +1240,7 @@
       "made": "simplified"
     },
     "dam": {
-      "file": "realistic-by.c5b858d0fc1b.dam.glb",
+      "file": "realistic-by.063ceb9db05b.dam.glb",
       "sha256": "a31c1bb9be77d19f3fd7aff95a191a326c4fbcf0f5bd5bb0d3929dfa70676d5a",
       "extent": {
         "across": [
@@ -1164,7 +1260,7 @@
       "made": "rewrapped and simplified"
     },
     "castle": {
-      "file": "realistic-by.c5b858d0fc1b.castle.glb",
+      "file": "realistic-by.063ceb9db05b.castle.glb",
       "sha256": "6b0d9c6d2d72f3ded00139ba8a5007947c259c5e3af6da2b2bafe9af81dab050",
       "extent": {
         "across": [
@@ -1184,7 +1280,7 @@
       "made": "rewrapped and simplified"
     },
     "nao-victoria": {
-      "file": "realistic-by.c5b858d0fc1b.nao-victoria.glb",
+      "file": "realistic-by.063ceb9db05b.nao-victoria.glb",
       "sha256": "dc62ef895c8e6c020bd3d2fc36e817cd1f1dbd2580599ec374f14cb18643a2b5",
       "extent": {
         "across": [
@@ -1205,7 +1301,7 @@
       "made": "rewrapped and simplified"
     },
     "hemmema": {
-      "file": "realistic-by.c5b858d0fc1b.hemmema.glb",
+      "file": "realistic-by.063ceb9db05b.hemmema.glb",
       "sha256": "6cb348a99bb55bc806760e1a13b38b42998ef0f434364c3514cfc4baaca84104",
       "extent": {
         "across": [
@@ -1226,7 +1322,7 @@
       "made": "rewrapped and simplified"
     },
     "eiffel": {
-      "file": "realistic-by.c5b858d0fc1b.eiffel.glb",
+      "file": "realistic-by.063ceb9db05b.eiffel.glb",
       "sha256": "9ce5281bf3233eaa54215d7e8097268542448c9f05828dab69b8198b9af17108",
       "extent": {
         "across": [
@@ -1246,7 +1342,7 @@
       "made": "rewrapped and simplified"
     },
     "observatory": {
-      "file": "realistic-by.c5b858d0fc1b.observatory.glb",
+      "file": "realistic-by.063ceb9db05b.observatory.glb",
       "sha256": "0e369bf81758ea007fe528e394a23c80b8728e606c24136c4e57bd91e12be690",
       "extent": {
         "across": [
@@ -1265,8 +1361,28 @@
       ],
       "made": "rewrapped and simplified"
     },
+    "stonehenge": {
+      "file": "realistic-by.063ceb9db05b.stonehenge.glb",
+      "sha256": "9521a3780fc6e13a5a37df0e820907cd31b5057163f39c674a197f7951c5bb54",
+      "extent": {
+        "across": [
+          -16.478,
+          16.478
+        ],
+        "along": [
+          -16.5,
+          16.5
+        ],
+        "height": 5.945
+      },
+      "triangles": 7999,
+      "from": [
+        "https://sketchfab.com/3d-models/stonehenge-england-vr-7e7febabef2045a68755cc39c8c7c91f"
+      ],
+      "made": "rewrapped and simplified, the field round it dropped"
+    },
     "wheat": {
-      "file": "realistic-by.c5b858d0fc1b.wheat.glb",
+      "file": "realistic-by.063ceb9db05b.wheat.glb",
       "sha256": "37691659d2239d7a986c5f0829d9c998f6b5f85d1eaa4b00a15a435699ff1b16",
       "extent": {
         "across": [
@@ -1286,7 +1402,7 @@
       "made": "simplified"
     },
     "canna": {
-      "file": "realistic-by.c5b858d0fc1b.canna.glb",
+      "file": "realistic-by.063ceb9db05b.canna.glb",
       "sha256": "4b2e49e1dbfa624a92df00dd280cd4727314e5b3e9af9b5cf435107b8a1bca67",
       "extent": {
         "across": [
@@ -1306,7 +1422,7 @@
       "made": "rewrapped"
     },
     "log-pile": {
-      "file": "realistic-by.c5b858d0fc1b.log-pile.glb",
+      "file": "realistic-by.063ceb9db05b.log-pile.glb",
       "sha256": "4b24127d06e4c7a8fd349e04aa0b61e9d6db3ee6837b743a5764420a6289f72e",
       "extent": {
         "across": [
@@ -1326,7 +1442,7 @@
       "made": "simplified"
     },
     "crystals": {
-      "file": "realistic-by.c5b858d0fc1b.crystals.glb",
+      "file": "realistic-by.063ceb9db05b.crystals.glb",
       "sha256": "c2ecaaa290a4730d25cde97ad25677beb8775788a5d5c02c55e39b3c18a64f5c",
       "extent": {
         "across": [
@@ -1346,7 +1462,7 @@
       "made": "simplified"
     },
     "banana": {
-      "file": "realistic-by.c5b858d0fc1b.banana.glb",
+      "file": "realistic-by.063ceb9db05b.banana.glb",
       "sha256": "891b025d685ec14cd917d1fdf637b8acc4100c860f81bb97cf5b91263f02e83c",
       "extent": {
         "across": [
@@ -1366,7 +1482,7 @@
       "made": "leaves cut to their outline; simplified"
     },
     "coal": {
-      "file": "realistic-by.c5b858d0fc1b.coal.glb",
+      "file": "realistic-by.063ceb9db05b.coal.glb",
       "sha256": "331fd4fffd10b499f3b6f015008847ee750f8a0adf55e993b542e9dfc686715c",
       "extent": {
         "across": [
@@ -1386,7 +1502,7 @@
       "made": "rewrapped"
     },
     "date-palm": {
-      "file": "realistic-by.c5b858d0fc1b.date-palm.glb",
+      "file": "realistic-by.063ceb9db05b.date-palm.glb",
       "sha256": "914b5531cb39dbb86c06161323153c2c6852f0e535d8400c36fb1e34a06fb1b1",
       "extent": {
         "across": [
@@ -1406,7 +1522,7 @@
       "made": "leaves cut to their outline; simplified"
     },
     "pumpjack": {
-      "file": "realistic-by.c5b858d0fc1b.pumpjack.glb",
+      "file": "realistic-by.063ceb9db05b.pumpjack.glb",
       "sha256": "ff7010d75728e05b086f91756339d5e1d52cbb39fa470408d79ac8e53856de7a",
       "extent": {
         "across": [
@@ -1425,7 +1541,7 @@
       ],
       "made": "simplified; nodding as its clip runs",
       "rigged": {
-        "file": "realistic-by.c5b858d0fc1b.pumpjack.rigged.glb",
+        "file": "realistic-by.063ceb9db05b.pumpjack.rigged.glb",
         "sha256": "e080666976ac9eb464687fa39d4a8607ab9aaf5f8a978168fb61a836c713322a",
         "clips": {
           "idle": "idle"
@@ -1438,6 +1554,8 @@
       "Diplomat": "diplomat",
       "Paratrooper": "paratrooper",
       "Fanatic": "fanatic",
+      "Missionary": "missionary",
+      "GreatProphet": "great-prophet",
       "MechanizedInfantry": "mech-inf",
       "Cannon": "cannon",
       "Artillery": "artillery",
@@ -1482,7 +1600,8 @@
       "MagellansExpedition": "nao-victoria",
       "DarwinsVoyage": "hemmema",
       "EiffelTower": "eiffel",
-      "CopernicusObservatory": "observatory"
+      "CopernicusObservatory": "observatory",
+      "Stonehenge": "stonehenge"
     }
   }
 }

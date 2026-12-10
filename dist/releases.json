@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@1873536d","date":"2026-12-10T11:02:22.000Z","localChanges":["chore: the 3D map's Missionary model carries a walking stick, not a cross (#1887)"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["feat: the Missionary carries a walking stick, not a cross (#51)"]}}}
+,
 {"version":"0.1.0@9a0fb192","date":"2026-12-10T10:41:06.000Z","localChanges":["chore: the 3D map's model sets with Religion's units and Wonders","chore: release notes for 10cfd1ad"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["feat: the Religion plugin's Missionary, Great Prophet and Stonehenge (#50)"]},"models-realistic-cc0":{"status":"updated","log":["feat: the Religion plugin's Hagia Sophia, Borobudur and Great Mosque of Djenné (#77)"]}}}
 ,
 {"version":"0.1.0@10cfd1ad","date":"2026-12-10T10:27:54.000Z","localChanges":["chore: on the 3D map, a plugin's city building can stand among the houses as a landmark (#1885)"],"externalChanges":{}}
