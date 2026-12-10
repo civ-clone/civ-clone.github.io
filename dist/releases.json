@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@190fa587","date":"2026-12-10T00:19:50.000Z","localChanges":["chore: an installed UI package's worker part written in TypeScript no longer fails the build (#1824) (#1874)"],"externalChanges":{}}
+,
 {"version":"0.1.0@32b5597c","date":"2026-12-09T23:51:40.000Z","localChanges":["chore: the Religion advance is now ReligionAdvance inside, and saves from before still load (#1825) (#1873)"],"externalChanges":{"base-science-advance-religion":{"status":"updated","log":["chore: the Religion advance is now ReligionAdvance, leaving Religion to the faiths (#1)"]},"core-data-object":{"status":"updated","log":["feat: a renamed class can keep its old names for saves made before the rename (#4)"]}}}
 ,
 {"version":"0.1.0@161bbae8","date":"2026-12-09T23:37:07.000Z","localChanges":["chore: UI packages from outside the repository bring page parts, styles and text to the games that have them (#1823) (#1872)"],"externalChanges":{}}
