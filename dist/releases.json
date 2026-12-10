@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@efa7a11d","date":"2026-12-10T06:47:14.000Z","localChanges":["fix: a game's plugin that marks something on other players' cities, such as their religion, redraws the mark when it changes (#1878)"],"externalChanges":{}}
+,
 {"version":"0.1.0@714f7357","date":"2026-12-10T00:38:52.000Z","localChanges":["chore: an installed UI package is bundled from the files it names, not a compiled copy beside them (#1824) (#1876)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@190fa587","date":"2026-12-10T00:19:50.000Z","localChanges":["chore: an installed UI package's worker part written in TypeScript no longer fails the build (#1824) (#1874)"],"externalChanges":{}}
