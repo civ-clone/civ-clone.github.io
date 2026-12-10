@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e18c7d3f","date":"2026-12-10T12:30:13.000Z","localChanges":["chore: worlds get a step for what belongs to the land before anyone is placed, and Civ2's rivers use it","chore: release notes for e4697302"],"externalChanges":{"civ2-world":{"status":"updated","log":["Rivers (and, on Earth, its specials and Grassland shields) are now laid by a `Shaped` rule, so they're always on the land before players pick their start squares, and anything an add-on puts on the land later in that step is never covered by a river."]},"core-world":{"status":"updated","log":["`World.build()` now processes `Shaped(world)` once the land masses are registered and immediately before `Built`, so rivers, natural wonders and the like go on the land before players are seated or huts placed."]}}}
+,
 {"version":"0.1.0@e4697302","date":"2026-12-10T11:47:15.000Z","localChanges":["chore: on the 3D map, a model set can carry its own model of a plugin's tile improvement (#1889)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["feat: a Holy Site for the Religion plugin (names.improvement) (#78)"]}}}
 ,
 {"version":"0.1.0@cd7f7807","date":"2026-12-10T11:26:33.000Z","localChanges":["chore: on the 3D map, a plugin's tile improvement can stand on its square as a small building (#1888)"],"externalChanges":{}}
