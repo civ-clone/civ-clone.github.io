@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e4697302","date":"2026-12-10T11:47:15.000Z","localChanges":["chore: on the 3D map, a model set can carry its own model of a plugin's tile improvement (#1889)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["feat: a Holy Site for the Religion plugin (names.improvement) (#78)"]}}}
+,
 {"version":"0.1.0@cd7f7807","date":"2026-12-10T11:26:33.000Z","localChanges":["chore: on the 3D map, a plugin's tile improvement can stand on its square as a small building (#1888)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@1873536d","date":"2026-12-10T11:02:22.000Z","localChanges":["chore: the 3D map's Missionary model carries a walking stick, not a cross (#1887)"],"externalChanges":{"models-realistic-by":{"status":"updated","log":["feat: the Missionary carries a walking stick, not a cross (#51)"]}}}
