@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@93aeff5a","date":"2026-12-10T21:40:09.000Z","localChanges":["Under ?3d=1, rivers now vary in width, wider round their bends, and the inside of a sharp bend has a sandy bank (closes #1906)."],"externalChanges":{}}
+,
 {"version":"0.1.0@99e40de4","date":"2026-12-10T20:42:02.000Z","localChanges":["Under ?3d=1, rivers that run side by side now join as one river with a single mouth, rather than as a mesh of channels round slivers of land with a mouth into every square of sea beside them (closes #1903)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@cfc2afda","date":"2026-12-10T18:53:09.000Z","localChanges":["On the 3D map, rivers that meet beside the coast now keep their own water, rather than letting the sea run up their channels inland, round a sliver of land or across a neck of land between two coasts (closes #1902)."],"externalChanges":{}}
