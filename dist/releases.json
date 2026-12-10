@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@555cff3a","date":"2026-12-10T10:10:03.000Z","localChanges":["chore: on the 2D map, a plugin's tile improvement is drawn from its pack's sprite (#1884)"],"externalChanges":{}}
+,
 {"version":"0.1.0@339b420c","date":"2026-12-10T10:06:44.000Z","localChanges":["fix: an add-on's yield keeps its initial where the art has no icon for it (#1882)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@869a76a5","date":"2026-12-10T10:02:56.000Z","localChanges":["chore: a plugin can bring its own drawing of a yield's icon for the 3D map (#1880)"],"externalChanges":{}}
