@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@4d165680","date":"2026-12-11T23:34:55.000Z","localChanges":["A city of yours with another player's unit in it now opens, showing that unit by its name (closes #1234).","The active unit's details now show when another player's unit shares its square (closes #1233)."],"externalChanges":{}}
+,
 {"version":"0.1.0@37988ac0","date":"2026-12-11T23:27:13.000Z","localChanges":["Wherever the Civilopedia names a yield, such as what a square gives or what a building costs a turn, its icon now stands beside it, as on the city screen (closes #1936)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@e23b89a5","date":"2026-12-11T23:19:42.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 smoke billows and drifts as it rises from a riot, a volcano and a factory's chimneys, and fires flicker as tongues of flame (#1950)"],"externalChanges":{}}
