@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@3b986586","date":"2026-12-12T00:04:20.000Z","localChanges":["On the city screen, clicking an improvement's or a Wonder's name now opens its Civilopedia entry, in both interfaces (closes #1232).","The Civilopedia has a Yields section, with an entry for each yield that says what it is and lists what changes it. Wherever an entry names a yield, it links there (closes #1276)."],"externalChanges":{}}
+,
 {"version":"0.1.0@4d165680","date":"2026-12-11T23:34:55.000Z","localChanges":["A city of yours with another player's unit in it now opens, showing that unit by its name (closes #1234).","The active unit's details now show when another player's unit shares its square (closes #1233)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@37988ac0","date":"2026-12-11T23:27:13.000Z","localChanges":["Wherever the Civilopedia names a yield, such as what a square gives or what a building costs a turn, its icon now stands beside it, as on the city screen (closes #1936)."],"externalChanges":{}}
