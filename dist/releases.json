@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@06e0b874","date":"2026-12-12T12:24:19.000Z","localChanges":["chore: work towards a 3D map, not offered yet: under ?3d=1 Krakatoa's fire burns in its crater, its smoke rising from it (#1965)"],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["Anak Krakatau's solid smoke is gone. Its crater, placed at the middle of the islands' outline so it's the model's middle once centred, is wider (about 11 m across at its lip, about 3.5 m deep) and red with lava, so the map can lay its own fire in the crater and its moving smoke from it. Its stage height follows, so the islands keep their size."]}}}
+,
 {"version":"0.1.0@4f6f90ca","date":"2026-12-12T12:20:11.000Z","localChanges":["On both maps, a ship at sea is now shown rather than the strongest unit it carries, and where several ships share a square the strongest ship is shown (closes #1962)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@e47d9148","date":"2026-12-12T11:56:38.000Z","localChanges":["chore: release notes for 99bbeb71","chore: a queued question a plugin raises part-way through the turn can open its window at once","chore: a question whose value is an offer is a new item in the Next Turn queue for each new offer"],"externalChanges":{}}
