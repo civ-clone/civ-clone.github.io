@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e47d9148","date":"2026-12-12T11:56:38.000Z","localChanges":["chore: release notes for 99bbeb71","chore: a queued question a plugin raises part-way through the turn can open its window at once","chore: a question whose value is an offer is a new item in the Next Turn queue for each new offer"],"externalChanges":{}}
+,
 {"version":"0.1.0@99bbeb71","date":"2026-12-12T09:01:11.000Z","localChanges":["The routes your units take, by GoTo or when automated, are now planned only over the squares you have discovered, so they no longer give away what is on the rest of the map: a route no longer goes round a rival unit or city you haven't seen, nor round water, mountains or roads you haven't found (closes #396)."],"externalChanges":{"simple-world-path":{"status":"updated","log":["Your routes, for GoTo and for your automated units, now go only by the squares you have discovered, so they no longer give away what is on the rest of the map: a route no longer goes round a rival unit or city you haven't seen, nor round water, mountains or roads you haven't found (civ-clone/web-renderer#396)."]}}}
 ,
 {"version":"0.1.0@3d77147e","date":"2026-12-12T08:15:49.000Z","localChanges":["test: the game check no longer runs out of memory in long games (closes #218) (#1958)"],"externalChanges":{}}
