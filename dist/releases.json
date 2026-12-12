@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@2c00b4fc","date":"2026-12-12T17:57:27.000Z","localChanges":["With Religion, the faith in the top bar has a thousands separator, as your gold does, and faith costs, turns and counts elsewhere in Religion are formatted the same way (closes #1981)."],"externalChanges":{"base-pantheon-beliefs":{"status":"updated","log":[]},"base-religion-beliefs":{"status":"updated","log":[]},"base-religion-world":{"status":"updated","log":[]},"base-yield-faith":{"status":"updated","log":[]},"core-religion":{"status":"updated","log":[]},"religion":{"status":"updated","log":[]},"ui-religion":{"status":"updated","log":[]}}}
+,
 {"version":"0.1.0@d81d503a","date":"2026-12-12T17:43:34.000Z","localChanges":["chore: a yield's pill in the top bar can show what the player has of it, formatted as the treasury is (#1981) (#1984)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@336df25f","date":"2026-12-12T17:35:22.000Z","localChanges":["chore: work towards Culture, not offered yet: each civilization's borders are drawn on the 2D and 3D maps where its land meets another's (#1982)"],"externalChanges":{}}
