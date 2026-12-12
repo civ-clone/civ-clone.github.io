@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@d81d503a","date":"2026-12-12T17:43:34.000Z","localChanges":["chore: a yield's pill in the top bar can show what the player has of it, formatted as the treasury is (#1981) (#1984)"],"externalChanges":{}}
+,
 {"version":"0.1.0@336df25f","date":"2026-12-12T17:35:22.000Z","localChanges":["chore: work towards Culture, not offered yet: each civilization's borders are drawn on the 2D and 3D maps where its land meets another's (#1982)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@beff20c8","date":"2026-12-12T17:05:24.000Z","localChanges":["docs: the conformance fixture's notes say why #1968 moved its hashes (#1980)"],"externalChanges":{}}
