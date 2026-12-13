@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@f7d8023f","date":"2026-12-13T21:38:01.000Z","localChanges":["chore: work towards Culture, not offered yet: in Civ1 without Enhanced, computer players can build a Wonder a plugin adds, and a plugin's borders look up a tile's holder faster (#2030)"],"externalChanges":{"civ1-wonder":{"status":"updated","log":["A Wonder being built can't also be queued (civ-clone/web-renderer#949), so this test now expects the refusal.","feat: a computer player's city builds a Wonder a plugin adds, as only Civ1's own are given instead (#27)"]},"core-territory":{"status":"updated","log":["fix: TileOwnerRegistry uses EntityRegistry.index, and registering the same holding again is skipped","perf: a tile's holding is found without copying the index's bucket (#3)"]}}}
+,
 {"version":"0.1.0@7e4abce6","date":"2026-12-13T20:41:45.000Z","localChanges":["chore: work towards Culture, not offered yet: a city map tile's label and tooltip say a plugin's words without their yields' hidden marks"],"externalChanges":{}}
 ,
 {"version":"0.1.0@a16ce3b4","date":"2026-12-13T20:41:44.000Z","localChanges":["chore: work towards Culture, not offered yet: a plugin's Civilopedia page can say its rules' numbers, and an effect of every Wonder can leave out those with their own"],"externalChanges":{}}
