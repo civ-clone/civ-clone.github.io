@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@dab06cb0","date":"2026-12-13T19:12:14.000Z","localChanges":["chore: work towards Culture, not offered yet: a city's map shades the tiles a plugin marks lighter than the rest beyond the city's own, fading between them, and draws each mark without a box (#1976)"],"externalChanges":{}}
+,
 {"version":"0.1.0@f263fd0b","date":"2026-12-13T18:23:25.000Z","localChanges":["On a phone, City Status and the other wide reports in the new interface now keep each row's name at the left edge as you scroll sideways through their figures (closes #2014)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@1c6ddf22","date":"2026-12-13T17:40:54.000Z","localChanges":["In the new interface, City Status (F1) now shows the research, gold and luxuries each city makes, beside its trade, as the classic report does (closes #821)."],"externalChanges":{}}
