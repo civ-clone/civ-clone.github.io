@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@d224c2a2","date":"2026-12-13T15:17:37.000Z","localChanges":["chore: work towards Culture, not offered yet: a plugin can show tiles beyond a city's own on its map, and offer an action on a click, such as buying a tile (#1976)"],"externalChanges":{}}
+,
 {"version":"0.1.0@edafb257","date":"2026-12-13T15:14:48.000Z","localChanges":["With Religion, Faith now has a page under Yields in the Civilopedia, like Food or Gold, listing what changes it, and the effects that name Faith open that page. It links to Faith's page under Concepts, which links back."],"externalChanges":{}}
 ,
 {"version":"0.1.0@509f07ea","date":"2026-12-13T15:03:42.000Z","localChanges":["With Religion, each belief has its own page in the Civilopedia, and on the city screen and in the Religion report a belief's name opens it; pointing at it, or reaching it with Tab, shows what it does (civ-clone/plugin-religion#63)."],"externalChanges":{"base-pantheon-beliefs":{"status":"updated","log":[]},"base-religion-beliefs":{"status":"updated","log":[]},"base-religion-world":{"status":"updated","log":[]},"base-yield-faith":{"status":"updated","log":[]},"core-religion":{"status":"updated","log":[]},"religion":{"status":"updated","log":[]},"ui-religion":{"status":"updated","log":[]}}}
