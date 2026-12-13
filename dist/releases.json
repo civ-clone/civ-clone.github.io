@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@f263fd0b","date":"2026-12-13T18:23:25.000Z","localChanges":["On a phone, City Status and the other wide reports in the new interface now keep each row's name at the left edge as you scroll sideways through their figures (closes #2014)."],"externalChanges":{}}
+,
 {"version":"0.1.0@1c6ddf22","date":"2026-12-13T17:40:54.000Z","localChanges":["In the new interface, City Status (F1) now shows the research, gold and luxuries each city makes, beside its trade, as the classic report does (closes #821)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@6590ec6e","date":"2026-12-13T17:34:36.000Z","localChanges":["The Military report (F2) now lists each of your units, with its home city, the city it's in, what it's doing, whether it's a veteran and its moves left. Typing a city's name in the filter finds the units there (closes #1074).","Choosing a unit in the Military report shows it on the map. If it can still move this turn, it's woken and made the active unit, as choosing a unit on the City screen does."],"externalChanges":{}}
