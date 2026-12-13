@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@0c79170d","date":"2026-12-13T19:34:20.000Z","localChanges":["chore: work towards Culture, not offered yet: a city's map shades every tile a plugin marks, its own tiles too (#1976)"],"externalChanges":{}}
+,
 {"version":"0.1.0@dab06cb0","date":"2026-12-13T19:12:14.000Z","localChanges":["chore: work towards Culture, not offered yet: a city's map shades the tiles a plugin marks lighter than the rest beyond the city's own, fading between them, and draws each mark without a box (#1976)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@f263fd0b","date":"2026-12-13T18:23:25.000Z","localChanges":["On a phone, City Status and the other wide reports in the new interface now keep each row's name at the left edge as you scroll sideways through their figures (closes #2014)."],"externalChanges":{}}
