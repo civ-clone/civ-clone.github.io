@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@5505e261","date":"2026-12-13T21:03:36.000Z","localChanges":["Clicking an item on the main menu twice, such as New game or Art and sound, or a set's Import in the Art and sound library, no longer opens its window twice, leaving a copy behind once the first is closed (closes #1050).","While you watch a game, the bar to choose whose view to see now starts beside the sidebar rather than under it, so every choice can be clicked (closes #1043)."],"externalChanges":{}}
+,
 {"version":"0.1.0@613ad75c","date":"2026-12-13T20:08:53.000Z","localChanges":["chore: work towards Culture, not offered yet: a plugin can say which of a city's own tiles it can't work, and its map shades them and says so (#1976)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@0c79170d","date":"2026-12-13T19:34:20.000Z","localChanges":["chore: work towards Culture, not offered yet: a city's map shades every tile a plugin marks, its own tiles too (#1976)"],"externalChanges":{}}
