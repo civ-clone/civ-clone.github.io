@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@52412b9c","date":"2026-12-13T22:09:06.000Z","localChanges":["chore: work towards Culture, not offered yet: a plugin can narrow what another player's city shows to what each player it's sent to may know (#2024)"],"externalChanges":{}}
+,
 {"version":"0.1.0@acba894f","date":"2026-12-13T22:00:26.000Z","localChanges":["When you load a game, the list of who plays each civilization shows the ones you haven't met as Unmet player and Unknown leader, so it no longer spoils who else is in the game. You can still hand one of them to a person (#955)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@a775b3fd","date":"2026-12-13T21:53:18.000Z","localChanges":["chore: work towards Culture, not offered yet: in Civ2, a plugin's borders make first contact as a unit is made and at a turn's start, not only on a move (#2032)"],"externalChanges":{"civ2-diplomacy":{"status":"updated","log":["feat: an add-on's MakesContact contact is made as a unit is made and at its player's turn start, as Civ1's is","fix: an add-on's contact as a unit is made or at a turn's start is first contact ever, so it doesn't undo a lapse","fix: an add-on's contact on a move is first contact ever too, and a lapse marks the pair as met, for saves from before the mark"]}}}
