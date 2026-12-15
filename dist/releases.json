@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@9c05671d","date":"2026-12-15T20:00:03.000Z","localChanges":["chore: a notice can make the unit it's about active and give it an order, through the order's own window, for a plugin's notices (#2086)"],"externalChanges":{}}
+,
 {"version":"0.1.0@63fd93e6","date":"2026-12-15T19:56:48.000Z","localChanges":["chore: a player action can say it leaves the Next Turn queue once opened, for a plugin's that doesn't hold up the turn (#2090)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@de408f70","date":"2026-12-15T18:39:07.000Z","localChanges":["With the original rules, when your civilization starts somewhere poorer than the others and is given a second Settlers or advances to make up for it, you're now told what it was given as your first turn opens (closes #1781)."],"externalChanges":{"civ1-player":{"status":"updated","log":["The Seated rule emits `player:start-helped` with `(player, settlers, advances)` for each civilization the start handicap helped, so a client can say what it was given (civ-clone/web-renderer#1781)."]}}}
