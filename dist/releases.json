@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@b4086966","date":"2026-12-15T09:41:08.000Z","localChanges":["chore: a game's add-ons can mark a unit on the map, beside its flag (#2065)"],"externalChanges":{}}
+,
 {"version":"0.1.0@32d20f53","date":"2026-12-15T09:37:44.000Z","localChanges":["chore: the Civilopedia has words for what promotions do, ready for their pages (#2063)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@d7c06287","date":"2026-12-15T09:33:57.000Z","localChanges":["chore: a plugin's line in a unit's details can show a picture or a row of icons, not only words (#2061)"],"externalChanges":{}}
