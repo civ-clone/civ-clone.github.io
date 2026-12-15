@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@0f3605b0","date":"2026-12-15T17:49:56.000Z","localChanges":["chore: update civ1-wonder and civ1-city-disaster, with no change to how games play (#2083)"],"externalChanges":{"civ1-city-disaster":{"status":"updated","log":["Tests only: a disaster frees each lost citizen's tile through civ1-city's own Shrink rules, and RuleIds' comment names civ1-enhanced's NO_CITY_DISASTERS set (civ-clone/web-renderer#1657)."]},"civ1-wonder":{"status":"updated","log":["canBuild in the computer players' Wonder grant judges requirements with met(), as the build rules do; a world-range advance no longer counts when only the barbarians hold it, in the build rule and the grant alike (civ-clone/web-renderer#1694, #1776). Tests pin the Colossus' priority, tile.yields(player), celebration on railroad and pollution, the game's registries, and the grant against real registries (civ-clone/web-renderer#1584). No change to a stock game."]}}}
+,
 {"version":"0.1.0@a3a23d00","date":"2026-12-15T14:52:53.000Z","localChanges":["chore: a plugin can show everyone some of a unit's improvements, its promotions say, where it is active (#2082)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@17705469","date":"2026-12-15T14:49:15.000Z","localChanges":["chore: a unit order's own window can hear the unit's orders once its choice is answered, to open again (#2081)"],"externalChanges":{}}
