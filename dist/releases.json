@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@a3a23d00","date":"2026-12-15T14:52:53.000Z","localChanges":["chore: a plugin can show everyone some of a unit's improvements, its promotions say, where it is active (#2082)"],"externalChanges":{}}
+,
 {"version":"0.1.0@17705469","date":"2026-12-15T14:49:15.000Z","localChanges":["chore: a unit order's own window can hear the unit's orders once its choice is answered, to open again (#2081)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@1955e7ee","date":"2026-12-15T14:45:32.000Z","localChanges":["chore: a list to choose from can show icons under each row's name, with their words as tooltips (#2080)"],"externalChanges":{}}
