@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@043d5e3b","date":"2026-12-15T11:49:28.000Z","localChanges":["When a saved game couldn't be fixed as it loaded, the game said it couldn't start and offered to try again, which failed the same way each time. It now says the save couldn't be fixed, and goes back to the menu (closes #2052)."],"externalChanges":{}}
+,
 {"version":"0.1.0@710b91f0","date":"2026-12-15T11:45:50.000Z","localChanges":["chore: the Civilopedia's effect wording says a scope once whichever wording it takes, and its checks know a kind's own wording (#2074)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@327ec91e","date":"2026-12-15T11:42:13.000Z","localChanges":["test: a plugin's unit marks are checked on the active unit's layer and through the 3D map's wiring (#2072)"],"externalChanges":{}}
