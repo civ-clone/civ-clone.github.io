@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@518571ee","date":"2026-12-15T21:26:16.000Z","localChanges":["chore: in a list's details, an icon and its number sit beside the first line of their words, and a glyph sits level with the number beside it (#2093)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c2067637","date":"2026-12-15T20:48:22.000Z","localChanges":["With the original rules, what your civilization was given to make up for a poor start is now said in the welcome as the game opens, rather than in a window of its own after it (#1781)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@6d5a5fdf","date":"2026-12-15T20:03:50.000Z","localChanges":["chore: a list's icons line up with their numbers and stay beside their words when those wrap, and an icon's initials sit in the middle of their circle (#2089)"],"externalChanges":{}}
