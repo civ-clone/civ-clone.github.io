@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@bbf9d0ca","date":"2026-12-15T09:45:14.000Z","localChanges":["chore: the Heal order has its key, button and name, ready for the Promotions add-on (#2067)"],"externalChanges":{}}
+,
 {"version":"0.1.0@b4086966","date":"2026-12-15T09:41:08.000Z","localChanges":["chore: a game's add-ons can mark a unit on the map, beside its flag (#2065)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@32d20f53","date":"2026-12-15T09:37:44.000Z","localChanges":["chore: the Civilopedia has words for what promotions do, ready for their pages (#2063)"],"externalChanges":{}}
