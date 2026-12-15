@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@710b91f0","date":"2026-12-15T11:45:50.000Z","localChanges":["chore: the Civilopedia's effect wording says a scope once whichever wording it takes, and its checks know a kind's own wording (#2074)"],"externalChanges":{}}
+,
 {"version":"0.1.0@327ec91e","date":"2026-12-15T11:42:13.000Z","localChanges":["test: a plugin's unit marks are checked on the active unit's layer and through the 3D map's wiring (#2072)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@3d085d33","date":"2026-12-15T11:39:08.000Z","localChanges":["chore: an order's mark is tested through its whole picture, and its drawing is checked as a yield's is (#2071)"],"externalChanges":{}}
