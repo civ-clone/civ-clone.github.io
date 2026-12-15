@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@6d5a5fdf","date":"2026-12-15T20:03:50.000Z","localChanges":["chore: a list's icons line up with their numbers and stay beside their words when those wrap, and an icon's initials sit in the middle of their circle (#2089)"],"externalChanges":{}}
+,
 {"version":"0.1.0@9c05671d","date":"2026-12-15T20:00:03.000Z","localChanges":["chore: a notice can make the unit it's about active and give it an order, through the order's own window, for a plugin's notices (#2086)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@63fd93e6","date":"2026-12-15T19:56:48.000Z","localChanges":["chore: a player action can say it leaves the Next Turn queue once opened, for a plugin's that doesn't hold up the turn (#2090)"],"externalChanges":{}}
