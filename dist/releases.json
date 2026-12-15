@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@17705469","date":"2026-12-15T14:49:15.000Z","localChanges":["chore: a unit order's own window can hear the unit's orders once its choice is answered, to open again (#2081)"],"externalChanges":{}}
+,
 {"version":"0.1.0@1955e7ee","date":"2026-12-15T14:45:32.000Z","localChanges":["chore: a list to choose from can show icons under each row's name, with their words as tooltips (#2080)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@acb2393b","date":"2026-12-15T14:41:54.000Z","localChanges":["chore: a plugin can list its own kind of Civilopedia entry in its place in the index (#2079)"],"externalChanges":{}}
