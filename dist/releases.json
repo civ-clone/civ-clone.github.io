@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@b0b64c1b","date":"2026-12-16T14:18:00.000Z","localChanges":["test: suites that send an action wait for it to be handled, rather than for a fixed time (closes #2105) (#2110)"],"externalChanges":{}}
+,
 {"version":"0.1.0@46ece22c","date":"2026-12-16T12:50:35.000Z","localChanges":["With Promotions, a unit with no moves left can now be promoted straight away, so one that wins with its last move doesn't have to wait for the next turn (closes #2088).","A sleeping or fortified unit stays as it was when you promote it, and if your turns end by themselves, the turn now waits for you to choose a promotion you've just earned."],"externalChanges":{"promotions":{"status":"updated","log":[]},"promotions-civ1":{"status":"updated","log":[]},"promotions-civ2":{"status":"updated","log":[]},"ui-promotions":{"status":"updated","log":[]}}}
 ,
 {"version":"0.1.0@9277f10c","date":"2026-12-16T12:46:29.000Z","localChanges":["test: the trade route suite waits for its action to be handled, rather than for a fixed time (closes #2102) (#2104)"],"externalChanges":{}}
