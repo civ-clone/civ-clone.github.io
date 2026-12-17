@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@371580c6","date":"2026-12-17T18:06:22.000Z","localChanges":["When you're asked whether to bribe a unit, Bribe unit is now the default button, on Enter, and Cancel is on Esc."],"externalChanges":{}}
+,
 {"version":"0.1.0@45dd50bc","date":"2026-12-17T17:55:36.000Z","localChanges":["Holding Enter or Space a little too long no longer answers a question such as whether to buy or sell a building, or to retire, as soon as it opens: it waits for you to press the key again."],"externalChanges":{}}
 ,
 {"version":"0.1.0@0ea7bf26","date":"2026-12-17T16:06:02.000Z","localChanges":["When you bribe a unit, its price and what your treasury holds now have their thousands separators, as other amounts do."],"externalChanges":{}}
