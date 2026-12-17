@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@4fcfd6b5","date":"2026-12-17T19:06:48.000Z","localChanges":["With Culture, uncovering new tiles late in a game no longer pauses the 3D map for most of a second."],"externalChanges":{}}
+{"version":"0.1.0@20e01d87","date":"2026-12-17T20:06:30.000Z","localChanges":["docs: the test site's address is beta.civ.one (#2152)"],"externalChanges":{}}
+,
+{"version":"0.1.0@4fcfd6b5","date":"2026-12-17T19:06:48.000Z","localChanges":["chore: work towards Culture, not offered yet: uncovering new tiles late in a game no longer pauses the 3D map"],"externalChanges":{}}
 ,
 {"version":"0.1.0@371580c6","date":"2026-12-17T18:06:22.000Z","localChanges":["When you're asked whether to bribe a unit, Bribe unit is now the default button, on Enter, and Cancel is on Esc."],"externalChanges":{}}
 ,
