@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@a319c05d","date":"2026-12-18T19:17:54.000Z","localChanges":["docs: a design for deals between players, a table of things to trade (#2133) (#2187)"],"externalChanges":{}}
+,
 {"version":"0.1.0@e08ceb51","date":"2026-12-18T19:09:27.000Z","localChanges":["chore: work towards a UI any renderer can reuse: the turn's events and the game's notices need no page (#2179) (#2195)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@01e675f2","date":"2026-12-18T19:04:04.000Z","localChanges":["chore: work towards a UI any renderer can reuse: the active unit and its keys need no page (#2178) (#2194)"],"externalChanges":{}}
