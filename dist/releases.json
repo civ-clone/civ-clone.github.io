@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@1cc36713","date":"2026-12-18T22:46:04.000Z","localChanges":["In the classic interface, the gap above the choices is no longer twice as tall when you choose research or talk to another leader: it's the same as in the other lists."],"externalChanges":{}}
+,
 {"version":"0.1.0@afb3afb0","date":"2026-12-18T22:24:03.000Z","localChanges":["The numeric keypad moves your active unit in every direction while one of the round action buttons has the keyboard's focus. 8, 2, 4 and 6 used to move between the buttons instead, which the arrow keys still do (closes #2221)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@d2af67e2","date":"2026-12-18T21:52:28.000Z","localChanges":["In the modern interface, the question above a list now shows a renamed city's name as it was typed. Taking an advance from a city called O'Brien, for instance, used to show a code in place of the apostrophe (closes #2222)."],"externalChanges":{}}
