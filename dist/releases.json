@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@6059a676","date":"2026-12-18T21:01:30.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what the Game menu offers, and the saves it takes, are data (#2184) (#2213)"],"externalChanges":{}}
+,
 {"version":"0.1.0@43b10921","date":"2026-12-18T20:57:04.000Z","localChanges":["chore: work towards a UI any renderer can reuse: an interface's reports and lists give back a handle, not a window (#2184) (#2212)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@af9544e3","date":"2026-12-18T20:52:20.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a click on the map does, and what its tooltips say, are data (#2183) (#2211)"],"externalChanges":{}}
