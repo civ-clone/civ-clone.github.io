@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@dd64a174","date":"2026-12-18T21:28:19.000Z","localChanges":["chore: work towards a UI any renderer can reuse: both maps share one tile queue, and the city screen's parts need no 2D map (#2185) (#2217)"],"externalChanges":{}}
+,
 {"version":"0.1.0@20259e96","date":"2026-12-18T21:22:42.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a map needn't answer for the 2D art's sizes (#2185) (#2216)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@d0742852","date":"2026-12-18T21:13:43.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a city's label on the map says is data (#2185) (#2215)"],"externalChanges":{}}
