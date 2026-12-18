@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@033896a8","date":"2026-12-18T20:39:11.000Z","localChanges":["chore: work towards a UI any renderer can reuse: the options a player can choose are declared as data (#2183) (#2208)"],"externalChanges":{}}
+,
 {"version":"0.1.0@6b3dc270","date":"2026-12-18T20:26:29.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a press on either map is followed by one shared piece (#2183) (#2207)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@104f5023","date":"2026-12-18T20:22:24.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a list to choose from says and offers is worked out apart from its window (#2183) (#2205)"],"externalChanges":{}}
