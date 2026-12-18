@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@ceb32205","date":"2026-12-18T14:51:55.000Z","localChanges":["fix: games with Upgrades on pixel art no longer log a console error about Leonardo's Workshop (#2174)"],"externalChanges":{"base-leonardos-workshop":{"status":"updated","log":[]},"base-unit-action-upgrade":{"status":"updated","log":[]},"leonardos-workshop":{"status":"updated","log":[]},"ui-upgrades":{"status":"updated","log":[]},"upgrades":{"status":"updated","log":[]},"upgrades-civ1":{"status":"updated","log":[]}}}
+,
 {"version":"0.1.0@5c4b906d","date":"2026-12-18T14:35:38.000Z","localChanges":["docs: the README shows a few screenshots from civ-clone's shared gallery (#2173)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@858d7641","date":"2026-12-18T14:20:30.000Z","localChanges":["The main menu has an About link beside the release notes, saying what civ.one is for and how it got here, from its first experiments in 2016 to today."],"externalChanges":{}}
