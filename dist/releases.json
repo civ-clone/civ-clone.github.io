@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@8c423d5b","date":"2026-12-18T19:53:00.000Z","localChanges":["chore: work towards a UI any renderer can reuse: both maps ask one place what's on a tile, and how its roads join (#2182) (#2201)"],"externalChanges":{}}
+,
 {"version":"0.1.0@00718322","date":"2026-12-18T19:42:17.000Z","localChanges":["chore: work towards a UI any renderer can reuse: game setup keeps its choices, and switches games, in one place (#2181) (#2199)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@68ead994","date":"2026-12-18T19:34:41.000Z","localChanges":["chore: work towards a UI any renderer can reuse: reports, build lists and names are worked out once, for both interfaces (#2181) (#2198)"],"externalChanges":{}}
