@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@43b10921","date":"2026-12-18T20:57:04.000Z","localChanges":["chore: work towards a UI any renderer can reuse: an interface's reports and lists give back a handle, not a window (#2184) (#2212)"],"externalChanges":{}}
+,
 {"version":"0.1.0@af9544e3","date":"2026-12-18T20:52:20.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a click on the map does, and what its tooltips say, are data (#2183) (#2211)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@f117a491","date":"2026-12-18T20:47:23.000Z","localChanges":["chore: work towards a UI any renderer can reuse: text shown as text is worded through one helper (#2183) (#2210)"],"externalChanges":{}}
