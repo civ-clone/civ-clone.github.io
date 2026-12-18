@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@c7990e70","date":"2026-12-18T18:44:49.000Z","localChanges":["chore: work towards a UI any renderer can reuse: when the trade rates can be sent is decided apart from their window (#2177) (#2193)"],"externalChanges":{}}
+,
 {"version":"0.1.0@f809ca4e","date":"2026-12-18T18:33:45.000Z","localChanges":["chore: work towards a UI any renderer can reuse: how the trade rates share out to 100 is worked out apart from the sliders (#2192)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@195d3a3d","date":"2026-12-18T18:28:51.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a game can be played with no page, its parts put together in one place (#2191)"],"externalChanges":{}}
