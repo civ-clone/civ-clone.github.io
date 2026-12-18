@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@d2af67e2","date":"2026-12-18T21:52:28.000Z","localChanges":["In the modern interface, the question above a list now shows a renamed city's name as it was typed. Taking an advance from a city called O'Brien, for instance, used to show a code in place of the apostrophe (closes #2222)."],"externalChanges":{}}
+,
 {"version":"0.1.0@62a44be4","date":"2026-12-18T21:47:55.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a list to choose from says is data, and each interface draws it (#2184) (#2220)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@57747cee","date":"2026-12-18T21:36:02.000Z","localChanges":["The game's keys now work while one of the round action buttons, such as Revolution, has the keyboard's focus. F2 opens the Military report, for instance, where nothing used to happen (closes #2200).","In the classic city screen, the city's map no longer covers the names of its improvements when the window is narrow or the map is zoomed in (closes #2218)."],"externalChanges":{}}
