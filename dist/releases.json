@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e2c39f86","date":"2026-12-18T18:03:50.000Z","localChanges":["chore: work towards a UI any renderer can reuse: waiting for the other civilizations is decided apart from the page (#2188)"],"externalChanges":{}}
+,
 {"version":"0.1.0@d443c148","date":"2026-12-18T17:54:57.000Z","localChanges":["chore: work towards a UI any renderer can reuse: redraws and the end of the turn are decided apart from the page (#2186)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@ceb32205","date":"2026-12-18T14:51:55.000Z","localChanges":["fix: games with Upgrades on pixel art no longer log a console error about Leonardo's Workshop (#2174)"],"externalChanges":{"base-leonardos-workshop":{"status":"updated","log":[]},"base-unit-action-upgrade":{"status":"updated","log":[]},"leonardos-workshop":{"status":"updated","log":[]},"ui-upgrades":{"status":"updated","log":[]},"upgrades":{"status":"updated","log":[]},"upgrades-civ1":{"status":"updated","log":[]}}}
