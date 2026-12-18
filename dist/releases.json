@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@7dd7d0b4","date":"2026-12-18T10:41:06.000Z","localChanges":["On the 3D map, Old Faithful's steam now billows up from its vent and thins away in the wind, as Krakatoa's smoke does, in place of the solid grey column it had."],"externalChanges":{"models-realistic-cc0":{"status":"updated","log":["Old Faithful's solid column of water and steam is gone. Its pines are moved together so the model's box is centred on the vent, which is 4.7 m up, so the map can lay its own moving steam rising from it, as it lays Krakatoa's smoke. Its stage height follows, so the mound and pines keep their size."]}}}
+,
 {"version":"0.1.0@7ca08f64","date":"2026-12-18T09:43:07.000Z","localChanges":["On the 3D map, a tile's fish, horses, bison and other animals no longer stand evenly round it in the same ring everywhere. Each tile groups them its own way, in ones, pairs and small groups, so wide stretches of sea and plains look more natural. Fish still never stray over the land."],"externalChanges":{}}
 ,
 {"version":"0.1.0@076144e5","date":"2026-12-18T09:33:43.000Z","localChanges":["chore: work towards strategic resources, not offered yet: a deposit with its picture on the tile has its icon only once you press V (#2156)"],"externalChanges":{}}
