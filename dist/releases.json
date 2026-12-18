@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@d72c1dab","date":"2026-12-18T23:38:36.000Z","localChanges":["chore: what a city's screen does is worked out apart from the window that shows it (#2184) (#2231)"],"externalChanges":{}}
+,
 {"version":"0.1.0@c2e98253","date":"2026-12-18T23:16:04.000Z","localChanges":["chore: the screen round the map is one piece with its own contract, made of parts each interface gives it (#2184) (#2230)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@978a2191","date":"2026-12-18T23:10:06.000Z","localChanges":["chore: what the screen round the map shows is worked out apart from the page (#2184) (#2228)"],"externalChanges":{}}
