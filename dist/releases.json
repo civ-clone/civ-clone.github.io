@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@57747cee","date":"2026-12-18T21:36:02.000Z","localChanges":["The game's keys now work while one of the round action buttons, such as Revolution, has the keyboard's focus. F2 opens the Military report, for instance, where nothing used to happen (closes #2200).","In the classic city screen, the city's map no longer covers the names of its improvements when the window is narrow or the map is zoomed in (closes #2218)."],"externalChanges":{}}
+,
 {"version":"0.1.0@dd64a174","date":"2026-12-18T21:28:19.000Z","localChanges":["chore: work towards a UI any renderer can reuse: both maps share one tile queue, and the city screen's parts need no 2D map (#2185) (#2217)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@20259e96","date":"2026-12-18T21:22:42.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a map needn't answer for the 2D art's sizes (#2185) (#2216)"],"externalChanges":{}}
