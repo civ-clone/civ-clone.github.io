@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@47ed6003","date":"2026-12-18T20:18:26.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what each key does in a game is decided apart from the page (#2183) (#2204)"],"externalChanges":{}}
+,
 {"version":"0.1.0@43f36e4c","date":"2026-12-18T20:12:35.000Z","localChanges":["chore: work towards a UI any renderer can reuse: both maps tell water from land the same way (#2182) (#2203)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@32c492ec","date":"2026-12-18T20:02:49.000Z","localChanges":["chore: work towards a UI any renderer can reuse: one place chooses the pictures the 2D map draws a tile with (#2182) (#2202)"],"externalChanges":{}}
