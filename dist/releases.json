@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@5c4b906d","date":"2026-12-18T14:35:38.000Z","localChanges":["docs: the README shows a few screenshots from civ-clone's shared gallery (#2173)"],"externalChanges":{}}
+,
 {"version":"0.1.0@858d7641","date":"2026-12-18T14:20:30.000Z","localChanges":["The main menu has an About link beside the release notes, saying what civ.one is for and how it got here, from its first experiments in 2016 to today."],"externalChanges":{}}
 ,
 {"version":"0.1.0@0b4e3d26","date":"2026-12-18T13:57:46.000Z","localChanges":["Art and sound has moved into Options, where it has a tab of its own, on the main menu and during a game. The Classic interface's main menu has Options now too."],"externalChanges":{}}
