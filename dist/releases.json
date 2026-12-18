@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e08ceb51","date":"2026-12-18T19:09:27.000Z","localChanges":["chore: work towards a UI any renderer can reuse: the turn's events and the game's notices need no page (#2179) (#2195)"],"externalChanges":{}}
+,
 {"version":"0.1.0@01e675f2","date":"2026-12-18T19:04:04.000Z","localChanges":["chore: work towards a UI any renderer can reuse: the active unit and its keys need no page (#2178) (#2194)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@c7990e70","date":"2026-12-18T18:44:49.000Z","localChanges":["chore: work towards a UI any renderer can reuse: when the trade rates can be sent is decided apart from their window (#2177) (#2193)"],"externalChanges":{}}
