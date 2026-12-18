@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@076144e5","date":"2026-12-18T09:33:43.000Z","localChanges":["chore: work towards strategic resources, not offered yet: a deposit with its picture on the tile has its icon only once you press V (#2156)"],"externalChanges":{}}
+,
 {"version":"0.1.0@e8e10c23","date":"2026-12-18T08:51:51.000Z","localChanges":["Swamp pools on the 3D map stay calm, rather than having waves break in them."],"externalChanges":{}}
 ,
 {"version":"0.1.0@d572075a","date":"2026-12-18T08:38:45.000Z","localChanges":["Swamp pools on the 3D map are no longer sliced off in a straight line where the land rose through their water.","The foam behind ships and fish, and the rings where fish leap, now spread out and fade softly into the water as they age, rather than thinning to a hard white line.","Waves now roll in to the shore and break white as they reach it, and each one's foam washes back out, spreading and fading away. Each stretch of coast breaks at its own moment, so they don't all come in at once."],"externalChanges":{}}
