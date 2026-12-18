@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@68ead994","date":"2026-12-18T19:34:41.000Z","localChanges":["chore: work towards a UI any renderer can reuse: reports, build lists and names are worked out once, for both interfaces (#2181) (#2198)"],"externalChanges":{}}
+,
 {"version":"0.1.0@b9d51013","date":"2026-12-18T19:30:46.000Z","localChanges":["chore: work towards a UI any renderer can reuse: both interfaces draw the unit's card from one model (#2181) (#2197)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@3274afbe","date":"2026-12-18T19:17:56.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what each action does is apart from the button that draws it (#2180) (#2196)"],"externalChanges":{}}
