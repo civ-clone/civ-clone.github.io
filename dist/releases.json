@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@195d3a3d","date":"2026-12-18T18:28:51.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a game can be played with no page, its parts put together in one place (#2191)"],"externalChanges":{}}
+,
 {"version":"0.1.0@ef0577bb","date":"2026-12-18T18:17:01.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what follows each update is decided apart from the page (#2190)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@681c7673","date":"2026-12-18T18:13:16.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what the game sends is followed apart from the page (#2189)"],"externalChanges":{}}
