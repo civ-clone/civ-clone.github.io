@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@20259e96","date":"2026-12-18T21:22:42.000Z","localChanges":["chore: work towards a UI any renderer can reuse: a map needn't answer for the 2D art's sizes (#2185) (#2216)"],"externalChanges":{}}
+,
 {"version":"0.1.0@d0742852","date":"2026-12-18T21:13:43.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what a city's label on the map says is data (#2185) (#2215)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@28d7e439","date":"2026-12-18T21:07:14.000Z","localChanges":["chore: work towards a UI any renderer can reuse: what any map needs is out of the 2D map's files (#2185) (#2214)"],"externalChanges":{}}
