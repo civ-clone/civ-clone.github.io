@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@4713fc0c","date":"2026-12-19T12:31:06.000Z","localChanges":["On the 3D map, a city founded on a strategic resource no longer always shows the resource's icon: V shows and hides it there too, as on every other tile."],"externalChanges":{}}
+,
 {"version":"0.1.0@9b431459","date":"2026-12-19T06:12:15.000Z","localChanges":["chore: work towards saves that seat several people: none of them is asked to a computer player's audience by another (#2261)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@37c65d58","date":"2026-12-19T05:47:37.000Z","localChanges":["When another player's offer is waiting for you in a game you've loaded or just joined, your turn no longer ends by itself before you've answered it (closes #2259)."],"externalChanges":{}}
