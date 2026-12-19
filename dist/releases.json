@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@37c65d58","date":"2026-12-19T05:47:37.000Z","localChanges":["When another player's offer is waiting for you in a game you've loaded or just joined, your turn no longer ends by itself before you've answered it (closes #2259)."],"externalChanges":{}}
+,
 {"version":"0.1.0@66df589b","date":"2026-12-19T05:43:15.000Z","localChanges":["chore: work towards deals between people, not offered yet: they can send each other whole deals (#2258)"],"externalChanges":{"base-diplomacy":{"status":"updated","log":["feat: an add-on can say what else players may offer each other (#16)"]}}}
 ,
 {"version":"0.1.0@2af2e627","date":"2026-12-19T05:16:00.000Z","localChanges":["Under the Civilization II rules, the top bar now shows what your treasury gains each turn during Anarchy, as taxes still come in. It said there were none.","Under the Civilization rules, the trade rates window no longer counts taxes during Anarchy, as none are collected.","Under the Civilization II rules, the Trade report and the city screen no longer say that taxes stop during Anarchy, as only research does (closes #2257)."],"externalChanges":{}}
