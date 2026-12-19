@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@c80a5522","date":"2026-12-19T01:20:35.000Z","localChanges":["chore: a plugin can bring a window of its own to the talks, for putting deals together, not offered yet (#2133) (#2239)"],"externalChanges":{}}
+,
 {"version":"0.1.0@be643e5e","date":"2026-12-19T01:13:00.000Z","localChanges":["chore: each interface draws the Civilopedia and the Science Report itself (#2237) (#2241)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@357347f6","date":"2026-12-19T00:46:35.000Z","localChanges":["chore: what the game asks and tells the player is said as data, for each interface to draw (#2236) (#2240)"],"externalChanges":{}}
