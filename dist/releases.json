@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@bdfb2197","date":"2026-12-19T02:37:12.000Z","localChanges":["test: a missing text is found where a condition chooses between two (#2175) (#2250)"],"externalChanges":{}}
+,
 {"version":"0.1.0@4effb8b4","date":"2026-12-19T02:30:06.000Z","localChanges":["chore: what the game says about its own actions comes with it, not with the packages that draw (#2175, closes #2248) (#2249)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@ed251aef","date":"2026-12-19T02:21:17.000Z","localChanges":["chore: what the built-in actions do, and the windows an interface opens, no longer need a package that draws (#2175) (#2247)"],"externalChanges":{}}
