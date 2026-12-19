@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@0f6bc01b","date":"2026-12-19T13:22:19.000Z","localChanges":["docs: how a computer player says what would make a deal work, for an add-on not offered yet (#2263)"],"externalChanges":{}}
+,
 {"version":"0.1.0@1e684e9b","date":"2026-12-19T12:50:36.000Z","localChanges":["Resting the pointer on one of your cities, by its banner or its tile, now shows the details of the tile it stands on under the city's own: its terrain, yields, defense, improvements, and any resource there."],"externalChanges":{}}
 ,
 {"version":"0.1.0@4713fc0c","date":"2026-12-19T12:31:06.000Z","localChanges":["On the 3D map, a city founded on a strategic resource no longer always shows the resource's icon: V shows and hides it there too, as on every other tile."],"externalChanges":{}}
