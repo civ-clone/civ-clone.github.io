@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@9b431459","date":"2026-12-19T06:12:15.000Z","localChanges":["chore: work towards saves that seat several people: none of them is asked to a computer player's audience by another (#2261)"],"externalChanges":{}}
+,
 {"version":"0.1.0@37c65d58","date":"2026-12-19T05:47:37.000Z","localChanges":["When another player's offer is waiting for you in a game you've loaded or just joined, your turn no longer ends by itself before you've answered it (closes #2259)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@66df589b","date":"2026-12-19T05:43:15.000Z","localChanges":["chore: work towards deals between people, not offered yet: they can send each other whole deals (#2258)"],"externalChanges":{"base-diplomacy":{"status":"updated","log":["feat: an add-on can say what else players may offer each other (#16)"]}}}
