@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@8c46281e","date":"2026-12-19T02:14:14.000Z","localChanges":["chore: an add-on can let you ask a leader for talks under Civilization's rules, not offered yet (#2133) (#2246)"],"externalChanges":{"base-diplomacy":{"status":"updated","log":["feat: talks a person opens where only computer players do, for an add-on to allow (#14)"]},"civ1-diplomacy":{"status":"updated","log":["feat: a leader's meeting leaves talks a person opens alone, for an add-on to hold (#34)"]},"core-deal":{"status":"updated","log":["feat: what a term is worth may depend on what else is on the deal (#3)"]}}}
+,
 {"version":"0.1.0@9c4a23ac","date":"2026-12-19T01:56:53.000Z","localChanges":["chore: what an interface opens is kept, closed and heard once, however the interface does it (#2234) (#2245)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@4a7aafdd","date":"2026-12-19T01:50:26.000Z","localChanges":["chore: what a plugin shows on the map, the city map and in the Civilopedia, and its own orders, is said as data (#2238) (#2244)"],"externalChanges":{}}
