@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@4effb8b4","date":"2026-12-19T02:30:06.000Z","localChanges":["chore: what the game says about its own actions comes with it, not with the packages that draw (#2175, closes #2248) (#2249)"],"externalChanges":{}}
+,
 {"version":"0.1.0@ed251aef","date":"2026-12-19T02:21:17.000Z","localChanges":["chore: what the built-in actions do, and the windows an interface opens, no longer need a package that draws (#2175) (#2247)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@8c46281e","date":"2026-12-19T02:14:14.000Z","localChanges":["chore: an add-on can let you ask a leader for talks under Civilization's rules, not offered yet (#2133) (#2246)"],"externalChanges":{"base-diplomacy":{"status":"updated","log":["feat: talks a person opens where only computer players do, for an add-on to allow (#14)"]},"civ1-diplomacy":{"status":"updated","log":["feat: a leader's meeting leaves talks a person opens alone, for an add-on to hold (#34)"]},"core-deal":{"status":"updated","log":["feat: what a term is worth may depend on what else is on the deal (#3)"]}}}
