@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@01e8418f","date":"2026-12-20T20:36:36.000Z","localChanges":["On the 3D map, a city's screen has its own view of the city, so moving, turning or zooming the map behind it no longer takes the city out of sight, and opening a city no longer moves the map (closes #2273).","On the 3D map, city screens can be open side by side, each showing its own city, and over a report such as City Status, which no longer disappears while you look at a city."],"externalChanges":{}}
+,
 {"version":"0.1.0@deca57c9","date":"2026-12-20T17:32:36.000Z","localChanges":["On the 3D map, a city opened from a report, such as City Status, shows the 3D map on its screen rather than the 2D one, as does a second city opened over the first. The report is back once you close the city (closes #2270).","On the 3D map, the title of a city's screen can be read again: it was pale on a pale bar."],"externalChanges":{}}
 ,
 {"version":"0.1.0@155241d6","date":"2026-12-20T14:15:13.000Z","localChanges":["docs: what a computer player would give or want for something, for an add-on not offered yet (#2269)"],"externalChanges":{}}
