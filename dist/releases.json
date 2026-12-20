@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@155241d6","date":"2026-12-20T14:15:13.000Z","localChanges":["docs: what a computer player would give or want for something, for an add-on not offered yet (#2269)"],"externalChanges":{}}
+,
 {"version":"0.1.0@a5546b2a","date":"2026-12-20T13:57:21.000Z","localChanges":["Loading a game saved while another civilization was moving now shows your map straight away, opened on your first city, so a leader waiting to talk is met with your game behind them, not over an empty page (closes #2266)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@95bb8630","date":"2026-12-19T18:40:20.000Z","localChanges":["docs: which advances the Deals table lists, for an add-on not offered yet (#2265)"],"externalChanges":{}}
