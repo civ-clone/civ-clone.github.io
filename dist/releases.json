@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@e36e15e2","date":"2026-12-22T23:16:31.000Z","localChanges":["docs: agents never change a security setting quietly (#2316)"],"externalChanges":{}}
+,
 {"version":"0.1.0@bc0ef50b","date":"2026-12-22T23:04:31.000Z","localChanges":["chore: each deploy can also publish the game to itch.io"],"externalChanges":{}}
 ,
 {"version":"0.1.0@10ffa5a5","date":"2026-12-22T22:49:03.000Z","localChanges":["When two civilizations' colours look too alike, as the Russians' and the Spanish's reds do, or are the same two colours the other way round, as the English's and the Danes' are, the one seated later plays that game in other colours: its own second choice, its colours swapped, or else a colour nobody else is wearing. A civilization joining mid-game never changes anyone else's colours, and one that returns, respawned or in a civil war, has its own back unless someone still playing wears them (#2298)."],"externalChanges":{}}
