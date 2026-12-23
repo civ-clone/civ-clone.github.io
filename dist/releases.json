@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@f855844b","date":"2026-12-23T10:57:00.000Z","localChanges":["docs: problems found during work are fixed as part of it (#2320)"],"externalChanges":{}}
+,
 {"version":"0.1.0@41729c7c","date":"2026-12-23T08:41:54.000Z","localChanges":["chore: packages other than our own wait a day after release before we install them (#2319)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@f43738e1","date":"2026-12-23T08:13:06.000Z","localChanges":["test: a failed map drawing check now names what changed (#2303)"],"externalChanges":{}}
