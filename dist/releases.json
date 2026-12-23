@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@6dbfe6fb","date":"2026-12-23T11:39:09.000Z","localChanges":["chore: newer releases of the city and city-deal engine packages, which the Deals add-on's tests need (#2321)"],"externalChanges":{"base-deal-term-city":{"status":"updated","log":["A treaty never offers a city to a player who couldn't keep it (civ-clone/web-renderer#2299)."]},"core-city":{"status":"updated","log":["Rules can keep a player from being given a city, or gaining one by a revolt or an incitement (civ-clone/web-renderer#2299)."]}}}
+,
 {"version":"0.1.0@f855844b","date":"2026-12-23T10:57:00.000Z","localChanges":["docs: problems found during work are fixed as part of it (#2320)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@41729c7c","date":"2026-12-23T08:41:54.000Z","localChanges":["chore: packages other than our own wait a day after release before we install them (#2319)"],"externalChanges":{}}
