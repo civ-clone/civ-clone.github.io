@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@41729c7c","date":"2026-12-23T08:41:54.000Z","localChanges":["chore: packages other than our own wait a day after release before we install them (#2319)"],"externalChanges":{}}
+,
 {"version":"0.1.0@f43738e1","date":"2026-12-23T08:13:06.000Z","localChanges":["test: a failed map drawing check now names what changed (#2303)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@e36e15e2","date":"2026-12-22T23:16:31.000Z","localChanges":["docs: agents never change a security setting quietly (#2316)"],"externalChanges":{}}
