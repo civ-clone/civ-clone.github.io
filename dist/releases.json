@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@b1c79d64","date":"2026-12-24T08:03:42.000Z","localChanges":["The Civilopedia text beside a list of things to build now says only what applies to you, as the Civilopedia itself does: Barracks no longer lists its upkeep for every difficulty and advance (closes #2335).","Opening one of your cities from the map no longer moves the map to centre on it, so it's where you left it when you close the city (closes #2327)."],"externalChanges":{}}
+,
 {"version":"0.1.0@23db274f","date":"2026-12-23T22:08:35.000Z","localChanges":["test: check that Start Game, choosing what to build and the grant cheats recover when the game doesn't answer (#2311)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@c985f709","date":"2026-12-23T19:11:10.000Z","localChanges":["chore: an add-on's section of the city screen can show a meter, drawn as the food and production meters are (#2331)"],"externalChanges":{}}
