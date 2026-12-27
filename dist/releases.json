@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@1e30aaf3","date":"2026-12-27T23:32:15.000Z","localChanges":["test: more of the 3D map is checked: the Great Wall across chunks, the ways off a tile, gun tips and shipped rigged models (#2342)"],"externalChanges":{}}
+{"version":"0.1.0@f2aa854f","date":"2026-12-27T23:45:32.000Z","localChanges":["Loading saves in two tabs at about the same time no longer gives one tab the other's save, or loses it (closes #1155).","With an add-on that brings its own art, a picture that takes a long time to arrive is now drawn when it does, rather than staying a marker for the rest of the game (closes #1929).","With an add-on that brings pictures for its own buildings, a picture still loading when you open a city now appears there once it arrives (closes #1926).","In a game, pressing Choose… again with the art and sound library already open now brings it forward where you'd scrolled to, rather than back at the top (closes #2172).","In the lists you choose from, such as what to research or build, the window no longer moves up and down as you go through the rows, so they stay under your pointer (closes #2391)."],"externalChanges":{}}
+,
+{"version":"0.1.0@1e30aaf34","date":"2026-12-27T23:32:15.000Z","localChanges":["test: more of the 3D map is checked: the Great Wall across chunks, the ways off a tile, gun tips and shipped rigged models (#2342)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@37f13ed42","date":"2026-12-27T22:32:32.000Z","localChanges":["When a game has very many players, each new one's colours are now the most different we can find from everyone else's. Before, once the clearly different colours ran out, two could end up looking the same."],"externalChanges":{}}
 ,
