@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@f55456cc","date":"2026-12-28T18:25:35.000Z","localChanges":["chore: work towards playing a game with other people by passing a save between you, not offered yet: a file that is older than one this browser has seen, or whose game has split in two, says so as it is opened (#2423)"],"externalChanges":{}}
+{"version":"0.1.0@c2d11a05","date":"2026-12-28T18:38:41.000Z","localChanges":["chore: work towards leaders with finer personalities, not offered yet: under ?leaders=1 a computer player's seat has dials for its personality in the game setup (#2431)"],"externalChanges":{}}
+,
+{"version":"0.1.0@f55456ccb","date":"2026-12-28T18:25:35.000Z","localChanges":["chore: work towards playing a game with other people by passing a save between you, not offered yet: a file that is older than one this browser has seen, or whose game has split in two, says so as it is opened (#2423)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@c34f96feb","date":"2026-12-28T16:03:36.000Z","localChanges":["With Deals, the notice that an agreement has ended says why again: that it ran its course, or was broken. With City states, a gift says what was sent, and the notices for meeting one, for a gift taken or refused, and for your standing changing have their own words again. With Strategic resources, the notice that you are short of a resource has its words again. Since the last update each had only its plainest wording, or none."],"externalChanges":{}}
 ,
