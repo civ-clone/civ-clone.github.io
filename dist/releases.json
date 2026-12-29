@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@4fad9e9b","date":"2026-12-29T16:57:37.000Z","localChanges":["docs: where play with others stands, and what is next (#2507)"],"externalChanges":{}}
+{"version":"0.1.0@ccccf8fd","date":"2026-12-29T17:04:44.000Z","localChanges":["A notice, a tip or a question with a long paragraph, such as an objective's story in a scenario, no longer stretches most of the way across the screen: its window stays narrow enough to read comfortably (closes #2474)."],"externalChanges":{}}
+,
+{"version":"0.1.0@4fad9e9b3","date":"2026-12-29T16:57:37.000Z","localChanges":["docs: where play with others stands, and what is next (#2507)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@2fffefc94","date":"2026-12-29T16:32:42.000Z","localChanges":["chore: play with others, not offered yet: a game that ends with somebody away offers a file of its ending for each of them (#2503)"],"externalChanges":{}}
 ,
