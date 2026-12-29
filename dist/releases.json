@@ -1,5 +1,9 @@
 [
-{"version":"0.1.0@759a00da","date":"2026-12-29T16:18:05.000Z","localChanges":["On a map that doesn't go round, the land along its edges is also drawn again only when it has changed (#1236)."],"externalChanges":{}}
+{"version":"0.1.0@4fad9e9b","date":"2026-12-29T16:57:37.000Z","localChanges":["docs: where play with others stands, and what is next (#2507)"],"externalChanges":{}}
+,
+{"version":"0.1.0@2fffefc94","date":"2026-12-29T16:32:42.000Z","localChanges":["chore: play with others, not offered yet: a game that ends with somebody away offers a file of its ending for each of them (#2503)"],"externalChanges":{}}
+,
+{"version":"0.1.0@759a00dad","date":"2026-12-29T16:18:05.000Z","localChanges":["On a map that doesn't go round, the land along its edges is also drawn again only when it has changed (#1236)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@19480270c","date":"2026-12-29T16:05:01.000Z","localChanges":["On the 3D map, a world with edges, such as a scenario's map, is no longer drawn as if it went round east to west, with the world and its units and cities repeated: the map stops at its left and right edges as it does at the top and bottom, with the same bank of cloud past them (closes #2451)."],"externalChanges":{}}
 ,
