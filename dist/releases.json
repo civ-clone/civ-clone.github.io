@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@02ea91d4","date":"2026-12-29T13:16:35.000Z","localChanges":["Civilization II is no longer marked as a preview in New Game, and games saved with it keep loading as its rules change."],"externalChanges":{}}
+{"version":"0.1.0@cba320ad","date":"2026-12-29T13:23:31.000Z","localChanges":["chore: work towards scenarios, not offered yet: an objective's story is shown in the paragraphs it was written in (#2477)"],"externalChanges":{"plugin-three-kingdoms":{"status":"updated","log":["feat: the Wei storyline's texts are in two paragraphs each (#7)"]}}}
+,
+{"version":"0.1.0@02ea91d4d","date":"2026-12-29T13:16:35.000Z","localChanges":["Civilization II is no longer marked as a preview in New Game, and games saved with it keep loading as its rules change."],"externalChanges":{}}
 ,
 {"version":"0.1.0@b462c8417","date":"2026-12-29T12:42:04.000Z","localChanges":["chore: work towards playing a game with other people, not offered yet: when a guest's connection goes, any of the others can ask for the computer to play (#2491)"],"externalChanges":{}}
 ,
