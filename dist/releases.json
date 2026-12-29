@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@41d99f3b","date":"2026-12-29T08:33:39.000Z","localChanges":["chore: work towards leaders with finer personalities, not offered yet: under ?leaders=1 the finer dials sit under the dial each follows (#2459)"],"externalChanges":{}}
+{"version":"0.1.0@18bf41fa","date":"2026-12-29T08:40:57.000Z","localChanges":["chore: work towards leaders with finer personalities, not offered yet: under ?leaders=1 a seat's personality is also shown as a code, to copy or put in (#2466)"],"externalChanges":{}}
+,
+{"version":"0.1.0@41d99f3b3","date":"2026-12-29T08:33:39.000Z","localChanges":["chore: work towards leaders with finer personalities, not offered yet: under ?leaders=1 the finer dials sit under the dial each follows (#2459)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@72d9fa3d8","date":"2026-12-29T08:25:13.000Z","localChanges":["feat: the Civilopedia has a page for each leader (#2456)"],"externalChanges":{}}
 ,
