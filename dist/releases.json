@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@74fd325b","date":"2026-12-29T00:44:46.000Z","localChanges":["chore: work towards playing a game with other people, not offered yet: everybody keeps a copy of the whole game, sent as changes (#2460)"],"externalChanges":{}}
+{"version":"0.1.0@0e35972b","date":"2026-12-29T01:06:42.000Z","localChanges":["chore: work towards playing a game with other people, not offered yet: the next player can take their turn at the same page (#2463)"],"externalChanges":{}}
+,
+{"version":"0.1.0@74fd325b3","date":"2026-12-29T00:44:46.000Z","localChanges":["chore: work towards playing a game with other people, not offered yet: everybody keeps a copy of the whole game, sent as changes (#2460)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@224467399","date":"2026-12-28T22:31:21.000Z","localChanges":["chore: work towards playing a game with other people, not offered yet: everybody in such a game gives their name, which the host sees beside each seat and the browser remembers for next time (#2442)"],"externalChanges":{}}
 ,
