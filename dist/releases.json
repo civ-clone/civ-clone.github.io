@@ -1,4 +1,6 @@
 [
+{"version":"0.1.0@72d9fa3d","date":"2026-12-29T08:25:13.000Z","localChanges":["feat: the Civilopedia has a page for each leader (#2456)"],"externalChanges":{}}
+,
 {"version":"0.1.0@3e2a8864","date":"2026-12-29T08:19:55.000Z","localChanges":["feat: a computer player's personality can be set in the game setup (#2450)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@0503f812","date":"2026-12-29T08:19:46.000Z","localChanges":["test: the soak proves a leader scale, with one player at each end of it on the same seeds (#2443)"],"externalChanges":{}}
