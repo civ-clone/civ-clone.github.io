@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@ccccf8fd","date":"2026-12-29T17:04:44.000Z","localChanges":["A notice, a tip or a question with a long paragraph, such as an objective's story in a scenario, no longer stretches most of the way across the screen: its window stays narrow enough to read comfortably (closes #2474)."],"externalChanges":{}}
+{"version":"0.1.0@1413160d","date":"2026-12-29T17:12:40.000Z","localChanges":["test: a guest's refused requests are checked without counting everybody's copy of the game (#2509)"],"externalChanges":{}}
+,
+{"version":"0.1.0@ccccf8fd3","date":"2026-12-29T17:04:44.000Z","localChanges":["A notice, a tip or a question with a long paragraph, such as an objective's story in a scenario, no longer stretches most of the way across the screen: its window stays narrow enough to read comfortably (closes #2474)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@4fad9e9b3","date":"2026-12-29T16:57:37.000Z","localChanges":["docs: where play with others stands, and what is next (#2507)"],"externalChanges":{}}
 ,
