@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@cba320ad","date":"2026-12-29T13:23:31.000Z","localChanges":["chore: work towards scenarios, not offered yet: an objective's story is shown in the paragraphs it was written in (#2477)"],"externalChanges":{"plugin-three-kingdoms":{"status":"updated","log":["feat: the Wei storyline's texts are in two paragraphs each (#7)"]}}}
+{"version":"0.1.0@42e6da8e","date":"2026-12-29T13:29:11.000Z","localChanges":["chore: work towards scenarios, not offered yet: a model set can give a city building's model for the 3D map (#2479)"],"externalChanges":{}}
+,
+{"version":"0.1.0@cba320ad5","date":"2026-12-29T13:23:31.000Z","localChanges":["chore: work towards scenarios, not offered yet: an objective's story is shown in the paragraphs it was written in (#2477)"],"externalChanges":{"plugin-three-kingdoms":{"status":"updated","log":["feat: the Wei storyline's texts are in two paragraphs each (#7)"]}}}
 ,
 {"version":"0.1.0@02ea91d4d","date":"2026-12-29T13:16:35.000Z","localChanges":["Civilization II is no longer marked as a preview in New Game, and games saved with it keep loading as its rules change."],"externalChanges":{}}
 ,
