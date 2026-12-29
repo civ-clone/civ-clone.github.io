@@ -79,7 +79,9 @@
           <option value="hex-odd-r">Hex</option>
         </select>
       </label>
-      <label>Width <input name="width" type="number" min="8" max="160" /></label>
+      <label
+        >Width <input name="width" type="number" min="8" max="160"
+      /></label>
       <label
         >Height <input name="height" type="number" min="8" max="160"
       /></label>
@@ -91,13 +93,16 @@
       <p>
         The arrow keys move the map; <kbd>[</kbd> and <kbd>]</kbd> turn it, and
         <kbd>\</kbd> turns it back to north; <kbd>z</kbd> and <kbd>x</kbd> zoom.
+        With <code>landmarks=1</code> in the address the world's ranges, rivers
+        and seas are named, and <kbd>n</kbd> hides and shows the names; with
+        <code>edges=1</code> the world has edges.
       </p>
     </form>
 
     <!-- Versioned by the build, as the game's own scripts are, so a deploy never pairs an old one with a new one. -->
     <canvas id="minimap"></canvas>
 
-    <script src="map3d.js?v=0.1.0%401946467a"></script>
-    <script src="map3d-debug.js?v=0.1.0%401946467a"></script>
+    <script src="map3d.js?v=0.1.0%40a36899ae"></script>
+    <script src="map3d-debug.js?v=0.1.0%40a36899ae"></script>
   </body>
 </html>
