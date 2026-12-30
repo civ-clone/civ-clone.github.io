@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@4ee1a79d","date":"2026-12-30T20:23:19.000Z","localChanges":["In a scenario, an objective with several parts lists each on its own line with a box that is ticked once it's done: \"3/3 cities\", \"Hold until 202 CE\"."],"externalChanges":{"core-objective":{"status":"updated","log":["An active objective whose condition is an `all-of` has `parts` in what its player's client is sent: how far along each of its conditions is, in their order, so a page can tick each off on a line of its own.","docs: objectives: say when a condition type is read, and test parts that can't be"]}}}
+{"version":"0.1.0@abe6117f","date":"2026-12-30T20:31:45.000Z","localChanges":["chore: play with others, not offered yet: Multiplayer on the main menu, with each way to play (#2540)"],"externalChanges":{}}
+,
+{"version":"0.1.0@4ee1a79d5","date":"2026-12-30T20:23:19.000Z","localChanges":["In a scenario, an objective with several parts lists each on its own line with a box that is ticked once it's done: \"3/3 cities\", \"Hold until 202 CE\"."],"externalChanges":{"core-objective":{"status":"updated","log":["An active objective whose condition is an `all-of` has `parts` in what its player's client is sent: how far along each of its conditions is, in their order, so a page can tick each off on a line of its own.","docs: objectives: say when a condition type is read, and test parts that can't be"]}}}
 ,
 {"version":"0.1.0@8bdfa855f","date":"2026-12-30T18:03:23.000Z","localChanges":["Scenarios are now on the main menu, and the first is the Three Kingdoms: China in 200 CE, on a map of its own, as Wei, Hebei, Shu or Wu. Each has a storyline of its own, told step by step with a picture, and rewards you as you go (closes #2353, closes #2476)."],"externalChanges":{}}
 ,
