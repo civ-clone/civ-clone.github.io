@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@88d00906","date":"2026-12-30T15:45:55.000Z","localChanges":["chore: play with others, not offered yet: a game on a server can be any size, on Earth, with city states and more players (#2532)"],"externalChanges":{}}
+{"version":"0.1.0@af3bb9eb","date":"2026-12-30T17:24:01.000Z","localChanges":["In a scenario, each new objective is told as a story, with a picture, in the scenario's own colours (closes #2475)."],"externalChanges":{"plugin-three-kingdoms":{"status":"updated","log":["Twenty original ink and colour landscapes, one for each step, painted by `tools/stories/paint.js`, with a seal for each of the four powers. They are registered as `storyStyles`, for the story windows web-renderer is getting (civ-clone/web-renderer#2475).","The tests may take ten seconds each rather than two, as several start whole games and ran past it on a busy machine.","fix: the pictures' fine lines are whole, and three scenes suit their stories better","fix: the last points from the review of the storylines: Wu's lost city is told whoever took it, and who plays a loaded game is documented and tested","fix: Chenliu's fall is told whoever took it, and the loaded game's test seats its players first, as the page does"]}}}
+,
+{"version":"0.1.0@88d009063","date":"2026-12-30T15:45:55.000Z","localChanges":["chore: play with others, not offered yet: a game on a server can be any size, on Earth, with city states and more players (#2532)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@36e9d9181","date":"2026-12-30T11:12:14.000Z","localChanges":["chore: play with others, not offered yet: scripts that set up a server and put a version on it (#2531)"],"externalChanges":{}}
 ,
