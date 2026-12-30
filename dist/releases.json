@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@976b3392","date":"2026-12-30T17:39:36.000Z","localChanges":["On the 3D map, when you turn the view beside a pole or an edge of the world and then turn it back, it comes back to where you were looking (closes #2496).","On the 3D map, a landmark's name no longer shows through a unit or a city standing in front of it, and keeps clear of the middle of a city however far off you look from (closes #2523)."],"externalChanges":{}}
+{"version":"0.1.0@8bdfa855","date":"2026-12-30T18:03:23.000Z","localChanges":["Scenarios are now on the main menu, and the first is the Three Kingdoms: China in 200 CE, on a map of its own, as Wei, Hebei, Shu or Wu. Each has a storyline of its own, told step by step with a picture, and rewards you as you go (closes #2353, closes #2476)."],"externalChanges":{}}
+,
+{"version":"0.1.0@976b33929","date":"2026-12-30T17:39:36.000Z","localChanges":["On the 3D map, when you turn the view beside a pole or an edge of the world and then turn it back, it comes back to where you were looking (closes #2496).","On the 3D map, a landmark's name no longer shows through a unit or a city standing in front of it, and keeps clear of the middle of a city however far off you look from (closes #2523)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@a0e05cee2","date":"2026-12-30T17:32:57.000Z","localChanges":["test: a scenario's own pictures are really loaded and drawn, on every set of art (closes #2487) (#2533)"],"externalChanges":{}}
 ,
