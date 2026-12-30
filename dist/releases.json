@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@abe6117f","date":"2026-12-30T20:31:45.000Z","localChanges":["chore: play with others, not offered yet: Multiplayer on the main menu, with each way to play (#2540)"],"externalChanges":{}}
+{"version":"0.1.0@4b8a0a0a","date":"2026-12-30T22:40:04.000Z","localChanges":["chore: play with others, not offered yet: a game can be made on a server from its own page, with its key (#2542)"],"externalChanges":{}}
+,
+{"version":"0.1.0@abe6117f5","date":"2026-12-30T20:31:45.000Z","localChanges":["chore: play with others, not offered yet: Multiplayer on the main menu, with each way to play (#2540)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@4ee1a79d5","date":"2026-12-30T20:23:19.000Z","localChanges":["In a scenario, an objective with several parts lists each on its own line with a box that is ticked once it's done: \"3/3 cities\", \"Hold until 202 CE\"."],"externalChanges":{"core-objective":{"status":"updated","log":["An active objective whose condition is an `all-of` has `parts` in what its player's client is sent: how far along each of its conditions is, in their order, so a page can tick each off on a line of its own.","docs: objectives: say when a condition type is read, and test parts that can't be"]}}}
 ,
