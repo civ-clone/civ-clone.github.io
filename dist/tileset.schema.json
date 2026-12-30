@@ -218,6 +218,47 @@
             "under": {
               "description": "By terrain, the terrain whose base is drawn under it, such as Forest: Grassland.",
               "allOf": [{ "$ref": "#/$defs/words" }]
+            },
+            "corners": {
+              "description": "A ground drawn by corners, on the staggered-iso grid: pictures a tile's size whose four corners are the middles of four tiles, each picked by the ground of all four. It has the coast in it, so there is no families.coast. land and ocean are then each terrain's whole tile, for a tile shown on its own. A ground is a terrain's word, as in {terrain}, or one of water.",
+              "type": "object",
+              "properties": {
+                "sprite": {
+                  "description": "A picture, with {sheet}, and {digits} for the grounds to its north, west, east and south, each a place in the sheet's list.",
+                  "allOf": [{ "$ref": "#/$defs/sprite" }]
+                },
+                "sheets": {
+                  "description": "By sheet, its grounds in the order of their digits. A sheet has a picture of every way they can meet. One with a ground twice is only used as a uniform one. A ground has no - in it.",
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": { "type": "string", "minLength": 1 }
+                  },
+                  "x-message": "{path} must list each sheet's grounds."
+                },
+                "uniform": {
+                  "description": "By ground, the one sheet it is drawn from where it is at all four corners, for one that keeps to a sheet.",
+                  "allOf": [{ "$ref": "#/$defs/words" }]
+                },
+                "composed": {
+                  "description": "A picture put together as the set is imported, for grounds that no sheet has together, with {grounds} for the four of them with - between.",
+                  "allOf": [{ "$ref": "#/$defs/sprite" }]
+                },
+                "water": {
+                  "description": "The grounds of water that touches land, at a corner or an edge, and of the rest.",
+                  "type": "object",
+                  "properties": {
+                    "coast": { "type": "string", "minLength": 1 },
+                    "open": { "type": "string", "minLength": 1 }
+                  },
+                  "required": ["coast", "open"],
+                  "x-message": "{path} must name the coast's ground and the open water's."
+                }
+              },
+              "required": ["sprite", "sheets", "composed", "water"],
+              "additionalProperties": false,
+              "x-message": "families.base.corners must have a sprite, sheets, composed and water."
             }
           },
           "required": ["land", "ocean"],
@@ -368,7 +409,6 @@
       "required": [
         "base",
         "terrain",
-        "coast",
         "riverMouth",
         "irrigation",
         "mine",

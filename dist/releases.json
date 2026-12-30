@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@4b8a0a0a","date":"2026-12-30T22:40:04.000Z","localChanges":["chore: play with others, not offered yet: a game can be made on a server from its own page, with its key (#2542)"],"externalChanges":{}}
+{"version":"0.1.0@fd6ab3fa","date":"2026-12-30T22:54:41.000Z","localChanges":["chore: a map's ground can be drawn from pictures that meet at the middles of its tiles, not used by any art yet (#2546)"],"externalChanges":{}}
+,
+{"version":"0.1.0@4b8a0a0aa","date":"2026-12-30T22:40:04.000Z","localChanges":["chore: play with others, not offered yet: a game can be made on a server from its own page, with its key (#2542)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@abe6117f5","date":"2026-12-30T20:31:45.000Z","localChanges":["chore: play with others, not offered yet: Multiplayer on the main menu, with each way to play (#2540)"],"externalChanges":{}}
 ,
