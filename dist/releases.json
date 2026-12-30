@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@725058a7","date":"2026-12-30T00:42:22.000Z","localChanges":["chore: play with others, not offered yet: a server can hold the game, so that no player's page has to (#2512)"],"externalChanges":{}}
+{"version":"0.1.0@8c4c81bf","date":"2026-12-30T09:24:45.000Z","localChanges":["chore: work towards scenarios, not offered yet: in the Three Kingdoms, each of the four powers has a storyline of its own (#2529)"],"externalChanges":{"plugin-three-kingdoms":{"status":"updated","log":["A person playing Hebei, Shu or Wu is now set five steps from that power's history, as one playing Wei is: Hebei's war to win the plains south of the Yellow River, Shu's plan to hold the west and win back Luoyang, and Wu's defence of the Yangtze and its fleet."]}}}
+,
+{"version":"0.1.0@725058a7c","date":"2026-12-30T00:42:22.000Z","localChanges":["chore: play with others, not offered yet: a server can hold the game, so that no player's page has to (#2512)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@30eefce30","date":"2026-12-29T23:30:47.000Z","localChanges":["On the 3D map, the name of a mountain range or other rough ground now lies flat among its ridges, still following the range's line, instead of being draped over every peak and gully where its letters were bent out of shape. Units and the middle of a city are drawn over such a name rather than under it, and it is laid further from cities and other names where there is room (closes #2520)."],"externalChanges":{}}
 ,
