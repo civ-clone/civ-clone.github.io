@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@cbcdeaf5","date":"2026-12-30T23:30:24.000Z","localChanges":["chore: play with others, not offered yet: two people in a game can't have the same name (#2551)"],"externalChanges":{}}
+{"version":"0.1.0@397366cb","date":"2026-12-31T00:02:15.000Z","localChanges":["You can now change what your cities build while the others are taking their turns. It used to be ignored, and your next turn could end on its own before you had the chance to ask again."],"externalChanges":{}}
+,
+{"version":"0.1.0@cbcdeaf54","date":"2026-12-30T23:30:24.000Z","localChanges":["chore: play with others, not offered yet: two people in a game can't have the same name (#2551)"],"externalChanges":{}}
 ,
 {"version":"0.1.0@c158b18b5","date":"2026-12-30T23:22:50.000Z","localChanges":["chore: play with others, not offered yet: setting up a server shows how to print its key alone (#2550)"],"externalChanges":{}}
 ,
