@@ -1,5 +1,7 @@
 [
-{"version":"0.1.0@e4caa5bd","date":"2026-12-31T12:18:58.000Z","localChanges":["Leaders set trait by trait, not offered yet: when customizing a game you can keep a computer player's personality under a name, choose it again for another, and copy a link that passes it to somebody else (#2361)."],"externalChanges":{}}
+{"version":"0.1.0@78cee166","date":"2026-12-31T12:33:22.000Z","localChanges":["chore: Civilization III, not offered yet: whoever founded the United Nations chooses whether to call a vote (#2574)"],"externalChanges":{"civ3":{"status":"updated","log":["Whoever founded the United Nations chooses whether to hold an election","It's held on the turn after, so that everybody else can be asked for their vote as that starts. Another may be called 11 turns later, or 20 if they would rather not. A computer player always holds it. Members of an army can't be upgraded in the game, as here, so that needed nothing.","An unanswered question about an election holds nobody else up","Holding no election is offered first, and nobody there to say is asked again (#27)"]}}}
+,
+{"version":"0.1.0@e4caa5bdb","date":"2026-12-31T12:18:58.000Z","localChanges":["Leaders set trait by trait, not offered yet: when customizing a game you can keep a computer player's personality under a name, choose it again for another, and copy a link that passes it to somebody else (#2361)."],"externalChanges":{}}
 ,
 {"version":"0.1.0@155fe586b","date":"2026-12-31T11:58:23.000Z","localChanges":["chore: the Culture add-on shares some of its code with Civilization III, which is not offered yet, and nothing plays differently (#2572)"],"externalChanges":{"plugin-culture":{"status":"updated","log":["refactor: what follows from a tile changing hands comes from base-territory (#55)"]}}}
 ,
