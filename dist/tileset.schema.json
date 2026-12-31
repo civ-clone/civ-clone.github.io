@@ -250,7 +250,11 @@
                   "type": "object",
                   "properties": {
                     "coast": { "type": "string", "minLength": 1 },
-                    "open": { "type": "string", "minLength": 1 }
+                    "open": { "type": "string", "minLength": 1 },
+                    "named": {
+                      "description": "By terrain, the ground of open water of more than one kind, where it isn't open.",
+                      "allOf": [{ "$ref": "#/$defs/words" }]
+                    }
                   },
                   "required": ["coast", "open"],
                   "x-message": "{path} must name the coast's ground and the open water's."
@@ -276,6 +280,10 @@
             },
             "variants": {
               "description": "Other pictures of a terrain fully joined, so a stretch of it isn't one tile over and over: counts gives how many, by engine name, and sprite names them with {terrain} and {variant}, 1 to the count. A square picks one, or the usual sprite, by a stable hash of its position.",
+              "allOf": [{ "$ref": "#/$defs/terrainPictures" }]
+            },
+            "scattered": {
+              "description": "Pictures of a terrain that doesn't join its neighbours, in place of the family's own: counts gives how many, by engine name, and sprite names them with {terrain} and {variant}, 1 to the count. Every tile picks one by a stable hash of its position.",
               "allOf": [{ "$ref": "#/$defs/terrainPictures" }]
             },
             "flavour": {
@@ -441,6 +449,16 @@
           "description": "Where the copy that shows a stack is drawn, from the unit. Left out, a stack is shown by its colouring's stack alone.",
           "allOf": [{ "$ref": "#/$defs/point" }]
         },
+        "window": {
+          "description": "The box a window shows a unit in, for sprites that leave much of themselves empty: what's drawn of it, made smaller where it doesn't fit. Left out, a window shows the sprite as the map does.",
+          "type": "object",
+          "properties": {
+            "width": { "$ref": "#/$defs/px" },
+            "height": { "$ref": "#/$defs/px" }
+          },
+          "required": ["width", "height"],
+          "additionalProperties": false
+        },
         "status": {
           "description": "The busy unit's letter: across at x of the tile, on a baseline at baseline of it, fontSize native px.",
           "type": "object",
@@ -528,6 +546,10 @@
             },
             "eras": {
               "description": "The style a city of a later era is drawn in, whatever its civilization's, by the era the engine sends (Civ2's industrial and modern).",
+              "$ref": "#/$defs/words"
+            },
+            "eraWords": {
+              "description": "The word {era} is filled with, by the era the engine sends, for a pack whose every style has a picture for each era. A city sent without an era, or with one left out, has the first of them.",
               "$ref": "#/$defs/words"
             },
             "sizesByStyle": {
@@ -924,6 +946,12 @@
           "type": "array",
           "items": { "type": "integer", "minimum": 0 },
           "x-message": "{path} must give a player's colour, by whole index, for each key."
+        },
+        "shades": {
+          "description": "For replaceColours, a sprite shaded in its player's colours: how light each key is beside the colour that replaces it, from -1, black, through 0, that colour, to 1, white.",
+          "type": "array",
+          "items": { "type": "number", "minimum": -1, "maximum": 1 },
+          "x-message": "{path} must give a shade from -1 to 1 for each key."
         }
       },
       "required": ["mode", "keys"],
