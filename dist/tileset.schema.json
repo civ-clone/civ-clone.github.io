@@ -391,7 +391,13 @@
         },
         "fog": {
           "description": "The edge of what a player has seen. Left out, that edge is drawn without one.",
-          "allOf": [{ "$ref": "#/$defs/joiningFamily" }]
+          "allOf": [{ "$ref": "#/$defs/joiningFamily" }],
+          "properties": {
+            "unseen": {
+              "description": "What covers a tile not seen beside one that is, for a set whose pictures reach above their tiles into it. Left out, they show there.",
+              "allOf": [{ "$ref": "#/$defs/sprite" }]
+            }
+          }
         },
         "special": {
           "description": "Special resources: one sprite each. Its names may have {special}.",
@@ -437,7 +443,7 @@
           "allOf": [{ "$ref": "#/$defs/sprite" }]
         },
         "fortified": {
-          "description": "Drawn over a fortified unit.",
+          "description": "Drawn over a fortified unit. Left out, its F says so alone.",
           "allOf": [{ "$ref": "#/$defs/sprite" }]
         },
         "anchor": {
@@ -477,7 +483,7 @@
           "x-message": "units.status.fontSize must be a whole number of px, 1 or more."
         }
       },
-      "required": ["sprite", "fortified", "colouring", "status"],
+      "required": ["sprite", "colouring", "status"],
       "x-message": "units must be an object."
     },
     "cities": {
