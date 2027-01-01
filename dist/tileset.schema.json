@@ -638,6 +638,14 @@
         "small": {
           "description": "The face without an era, with {face} as for sprite, for a pack whose era rows aren't imported.",
           "allOf": [{ "$ref": "#/$defs/sprite" }]
+        },
+        "culture": {
+          "description": "A worker's face for a city whose rules send its citizens' culture, with {era}, {culture} and {face}. A culture whose faces aren't there has sprite's.",
+          "allOf": [{ "$ref": "#/$defs/sprite" }]
+        },
+        "woman": {
+          "description": "The face of a specialist who is a woman, with {era} and {face}, for a pack with one. Left out, or not there, sprite's is drawn.",
+          "allOf": [{ "$ref": "#/$defs/sprite" }]
         }
       },
       "required": ["sprite"],
